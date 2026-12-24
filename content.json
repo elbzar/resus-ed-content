@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "contentVersion": "approved-2026-12-24-rev6",
- "contentRevision": 6,
+ "contentVersion": "approved-2026-12-25-rev7",
+ "contentRevision": 7,
  "cards": [
   {
    "title": "Chest Pain",
@@ -8160,6 +8160,1278 @@
     }
    ],
    "id": "tranexamic-acid-major-trauma-bleeding"
+  },
+  {
+   "category": "resus",
+   "name": "Lidocaine — refractory VF / pulseless VT",
+   "subtitle": "IV / IO",
+   "keywords": "lidocaine lignocaine vf vt arrest ليدوكايين",
+   "source": "AHA ACLS / PALS",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Reduce in liver disease / heart failure / shock; CNS toxicity, seizures, hypotension in excess. Alternative to amiodarone, not routinely combined."
+   ],
+   "id": "lidocaine-refractory-vf",
+   "child": {
+    "perKg": 1,
+    "note": "1 mg/kg IV/IO, max 100 mg; repeat 0.5–0.75 mg/kg q5–10 min, max total 3 mg/kg",
+    "cap": 100
+   },
+   "adult": {
+    "perKg": 1,
+    "note": "1–1.5 mg/kg IV/IO; repeat 0.5–0.75 mg/kg q5–10 min, max total 3 mg/kg; infusion 1–4 mg/min if ROSC/stable VT",
+    "perKgHigh": 1.5
+   }
+  },
+  {
+   "category": "cardio",
+   "name": "Procainamide — stable wide-complex tachycardia",
+   "subtitle": "IV infusion",
+   "keywords": "procainamide vt wpw wide complex بروكايناميد",
+   "source": "AHA ACLS",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Avoid prolonged QT and decompensated heart failure; stop for hypotension or QRS widening >50%. Renal adjustment."
+   ],
+   "id": "procainamide-stable-wide-complex",
+   "child": {
+    "fixed": "—",
+    "note": "Specialist protocol only"
+   },
+   "adult": {
+    "perKg": 17,
+    "note": "20–50 mg/min IV until suppressed, hypotension, QRS widens >50%, or total 17 mg/kg; then 1–4 mg/min"
+   }
+  },
+  {
+   "category": "cardio",
+   "name": "Diltiazem — AF / flutter rate control",
+   "subtitle": "IV",
+   "keywords": "diltiazem afib atrial fibrillation rate ديلتيازيم رفرفة",
+   "source": "AHA AF Guideline · Lexicomp",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Avoid hypotension, decompensated heart failure, pre-excited AF (WPW), sick sinus / high-grade block without pacing. Caution with beta-blockers."
+   ],
+   "id": "diltiazem-af-rate-control",
+   "child": {
+    "fixed": "—",
+    "note": "Specialist protocol only"
+   },
+   "adult": {
+    "perKg": 0.25,
+    "note": "0.25 mg/kg IV over 2 min (usual 15–20 mg); may repeat 0.35 mg/kg after 15 min; infusion 5–15 mg/h",
+    "cap": 25,
+    "decimals": 1
+   }
+  },
+  {
+   "category": "cardio",
+   "name": "Metoprolol — rate control / ACS",
+   "subtitle": "IV",
+   "keywords": "metoprolol beta blocker afib svt ميتوبرولول",
+   "source": "AHA · Lexicomp",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Avoid asthma/bronchospasm, bradycardia, heart block, decompensated heart failure, hypotension, pre-excited AF."
+   ],
+   "id": "metoprolol-rate-control",
+   "child": {
+    "fixed": "—",
+    "note": "Specialist protocol only"
+   },
+   "adult": {
+    "fixed": "2.5–5",
+    "note": "2.5–5 mg IV over 2 min, repeat q5 min to max 15 mg if BP/HR allow"
+   }
+  },
+  {
+   "category": "cardio",
+   "name": "Esmolol infusion",
+   "subtitle": "IV infusion",
+   "keywords": "esmolol beta blocker infusion إسمولول",
+   "source": "Lexicomp",
+   "unit": "mcg/kg/min",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Avoid asthma, bradycardia, heart block, decompensated heart failure; very short acting — hypotension usually resolves on stopping."
+   ],
+   "id": "esmolol-infusion",
+   "all": {
+    "perKg": 50,
+    "note": "Infusion 50–200 mcg/kg/min titrated; optional loading 500 mcg/kg over 1 min if BP allows (often omitted)",
+    "perKgHigh": 200
+   }
+  },
+  {
+   "category": "cardio",
+   "name": "Dopamine infusion",
+   "subtitle": "IV infusion",
+   "keywords": "dopamine vasopressor bradycardia shock دوبامين",
+   "source": "Surviving Sepsis · AHA",
+   "unit": "mcg/kg/min",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Arrhythmia and extravasation necrosis; noradrenaline preferred in septic shock. Correct hypovolemia/hypoxia first."
+   ],
+   "id": "dopamine-infusion",
+   "all": {
+    "perKg": 5,
+    "note": "5–20 mcg/kg/min IV infusion titrated to perfusion / heart rate",
+    "perKgHigh": 20
+   }
+  },
+  {
+   "category": "cardio",
+   "name": "Dobutamine infusion",
+   "subtitle": "IV infusion",
+   "keywords": "dobutamine inotrope cardiogenic shock دوبوتامين",
+   "source": "ESC Heart Failure · Lexicomp",
+   "unit": "mcg/kg/min",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Hypotension, tachyarrhythmia, increased myocardial oxygen demand; caution outflow obstruction."
+   ],
+   "id": "dobutamine-infusion",
+   "all": {
+    "perKg": 2.5,
+    "note": "2.5–20 mcg/kg/min IV infusion titrated to perfusion; combine with vasopressor if hypotensive",
+    "perKgHigh": 20,
+    "decimals": 1
+   }
+  },
+  {
+   "category": "cardio",
+   "name": "Adrenaline (epinephrine) infusion — shock",
+   "subtitle": "IV infusion",
+   "keywords": "adrenaline epinephrine infusion shock أدرينالين تنقيط صدمة",
+   "source": "Surviving Sepsis · Lexicomp",
+   "unit": "mcg/kg/min",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Arrhythmia, hyperlactatemia, hyperglycemia, extravasation necrosis; check pump library and concentration."
+   ],
+   "id": "adrenaline-infusion-shock",
+   "all": {
+    "perKg": 0.05,
+    "note": "Start 0.05–0.1 mcg/kg/min IV infusion, titrate to MAP/perfusion; higher doses per ICU protocol",
+    "perKgHigh": 0.1,
+    "decimals": 2
+   }
+  },
+  {
+   "category": "cardio",
+   "name": "Vasopressin infusion — septic shock",
+   "subtitle": "IV infusion",
+   "keywords": "vasopressin septic shock فازوبريسين",
+   "source": "Surviving Sepsis 2021",
+   "unit": "units/min",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Ischemia of digits/gut/skin, hyponatremia; not titrated like catecholamines — follow ICU protocol."
+   ],
+   "id": "vasopressin-infusion-septic-shock",
+   "child": {
+    "fixed": "—",
+    "note": "Specialist protocol only"
+   },
+   "adult": {
+    "fixed": "0.03",
+    "note": "0.03 units/min IV infusion as second vasopressor in septic shock (usual range 0.01–0.03 units/min)"
+   }
+  },
+  {
+   "category": "cardio",
+   "name": "Phenylephrine — hypotension",
+   "subtitle": "IV bolus / infusion",
+   "keywords": "phenylephrine hypotension pressor فينيليفرين",
+   "source": "Lexicomp",
+   "unit": "mcg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Reflex bradycardia, hypertension, extravasation necrosis; pure vasoconstrictor — caution low cardiac output."
+   ],
+   "id": "phenylephrine-bolus-infusion",
+   "child": {
+    "perKg": 1,
+    "note": "1 mcg/kg IV bolus (usual range 0.5–2 mcg/kg) titrated; infusion per specialist protocol",
+    "cap": 200,
+    "decimals": 1
+   },
+   "adult": {
+    "fixed": "50–200",
+    "note": "50–200 mcg IV bolus titrated; infusion per local pump protocol"
+   }
+  },
+  {
+   "category": "cardio",
+   "name": "Heparin (unfractionated) — PE / ACS bolus",
+   "subtitle": "IV",
+   "keywords": "heparin anticoagulant pe acs هيبارين جلطة",
+   "source": "ESC PE / ACS Guidelines",
+   "unit": "units",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Bleeding; check platelets/HIT history; protamine reverses. Do not delay reperfusion pathway decisions."
+   ],
+   "id": "heparin-bolus-pe-acs",
+   "child": {
+    "fixed": "—",
+    "note": "Specialist protocol only"
+   },
+   "adult": {
+    "perKg": 80,
+    "note": "PE: 80 units/kg IV bolus then 18 units/kg/h infusion per aPTT protocol. ACS/PCI dose differs by pathway (often 70–100 units/kg) — follow local protocol",
+    "cap": 10000
+   }
+  },
+  {
+   "category": "cardio",
+   "name": "Clopidogrel — ACS loading",
+   "subtitle": "PO",
+   "keywords": "clopidogrel plavix acs stemi كلوبيدوجريل",
+   "source": "ESC ACS Guidelines 2023",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Bleeding; avoid if active major bleeding or imminent surgery per cardiology; interacts with some PPIs (omeprazole)."
+   ],
+   "id": "clopidogrel-loading-acs",
+   "child": {
+    "fixed": "—",
+    "note": "Specialist protocol only"
+   },
+   "adult": {
+    "fixed": "300–600",
+    "note": "Loading 300–600 mg PO per ACS/PCI pathway (300 mg if fibrinolysis; 75 mg no load if age ≥75 with fibrinolysis), then 75 mg daily"
+   }
+  },
+  {
+   "category": "cardio",
+   "name": "Ticagrelor — ACS loading",
+   "subtitle": "PO",
+   "keywords": "ticagrelor brilinta acs stemi تيكاجريلور",
+   "source": "ESC ACS Guidelines 2023",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Bleeding; avoid prior intracranial haemorrhage, severe liver disease; dyspnea and bradyarrhythmia occur. Not with fibrinolysis."
+   ],
+   "id": "ticagrelor-loading-acs",
+   "child": {
+    "fixed": "—",
+    "note": "Specialist protocol only"
+   },
+   "adult": {
+    "fixed": "180",
+    "note": "Loading 180 mg PO, then 90 mg twice daily, per ACS/PCI pathway"
+   }
+  },
+  {
+   "category": "resus",
+   "name": "Tenecteplase — STEMI fibrinolysis",
+   "subtitle": "IV single bolus",
+   "keywords": "tenecteplase tnk stemi thrombolysis تينكتيبلاز جلطة قلب",
+   "source": "ESC ACS Guidelines 2023",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Bleeding including intracranial; screen absolute contraindications, BP, recent stroke/surgery/trauma before giving. Only when PCI not timely and pathway criteria met."
+   ],
+   "id": "tenecteplase-stemi",
+   "child": {
+    "fixed": "—",
+    "note": "Specialist protocol only"
+   },
+   "adult": {
+    "fixed": "30–50",
+    "note": "Weight bands: <60 kg 30 mg; 60–69 kg 35 mg; 70–79 kg 40 mg; 80–89 kg 45 mg; ≥90 kg 50 mg single IV bolus. Half dose if age ≥75. Stroke dose is different (0.25 mg/kg, max 25 mg) — never use STEMI dose in stroke"
+   }
+  },
+  {
+   "category": "resus",
+   "name": "Alteplase — ischemic stroke / high-risk PE",
+   "subtitle": "IV",
+   "keywords": "alteplase tpa stroke pe thrombolysis ألتيبلاز سكتة",
+   "source": "AHA/ASA Stroke · ESC PE",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Bleeding including intracranial; strict eligibility, BP and glucose checks, no anticoagulant/antiplatelet after stroke dose per protocol."
+   ],
+   "id": "alteplase-stroke-pe",
+   "child": {
+    "fixed": "—",
+    "note": "Specialist protocol only"
+   },
+   "adult": {
+    "perKg": 0.9,
+    "note": "Stroke: 0.9 mg/kg IV, max 90 mg — 10% bolus over 1 min, rest over 60 min, within window and criteria. High-risk PE: 100 mg IV over 2 h. STEMI regimen differs",
+    "cap": 90,
+    "decimals": 1
+   }
+  },
+  {
+   "category": "common",
+   "name": "Ketorolac — analgesia",
+   "subtitle": "IV / IM",
+   "keywords": "ketorolac nsaid pain كيتورولاك مسكن",
+   "source": "BNF · Lexicomp",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Avoid renal impairment, dehydration, GI bleeding risk, pregnancy, NSAID allergy, active bleeding; do not combine with other NSAIDs."
+   ],
+   "id": "ketorolac-analgesia",
+   "child": {
+    "perKg": 0.5,
+    "note": "0.5 mg/kg IV/IM q6h, max 15 mg/dose in children (short course only)",
+    "cap": 15,
+    "decimals": 1
+   },
+   "adult": {
+    "fixed": "15–30",
+    "note": "15–30 mg IV/IM q6h; max 120 mg/day (60 mg/day if elderly, low weight or renal impairment); shortest course"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Diclofenac — analgesia",
+   "subtitle": "PO / PR / IM",
+   "keywords": "diclofenac voltaren nsaid pain ديكلوفيناك",
+   "source": "BNF · BNFc",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Avoid renal impairment, dehydration, GI bleeding risk, pregnancy (especially 3rd trimester), NSAID allergy, ischemic heart disease caution."
+   ],
+   "id": "diclofenac-analgesia",
+   "child": {
+    "perKg": 1,
+    "note": "1 mg/kg PO/PR per dose, max 50 mg/dose; max 3 mg/kg/day; avoid under 6 months unless specialist",
+    "cap": 50
+   },
+   "adult": {
+    "fixed": "50–75",
+    "note": "50 mg PO/PR or 75 mg IM per dose; max 150 mg/day"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Fentanyl — analgesia",
+   "subtitle": "IV / IN",
+   "keywords": "fentanyl opioid pain analgesia فنتانيل مسكن",
+   "source": "Tintinalli 9th ed · Lexicomp",
+   "unit": "mcg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Respiratory depression and hypotension; chest-wall rigidity with rapid high dose; naloxone available."
+   ],
+   "id": "fentanyl-analgesia",
+   "child": {
+    "perKg": 1,
+    "note": "1 mcg/kg IV titrated (range 0.5–2 mcg/kg); intranasal per local protocol",
+    "cap": 100,
+    "perKgHigh": 2
+   },
+   "adult": {
+    "fixed": "25–100",
+    "note": "25–100 mcg IV titrated in small aliquots to pain and breathing"
+   }
+  },
+  {
+   "category": "rsi",
+   "name": "Propofol — procedural sedation / induction",
+   "subtitle": "IV",
+   "keywords": "propofol sedation induction بروبوفول تخدير",
+   "source": "Tintinalli 9th ed · Lexicomp",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Hypotension and apnea — airway-trained clinician, monitoring and resuscitation equipment mandatory. Egg/soy allergy caution per label; pain on injection."
+   ],
+   "id": "propofol-sedation-induction",
+   "all": {
+    "perKg": 0.5,
+    "note": "Procedural sedation: 0.5–1 mg/kg IV then 0.5 mg/kg aliquots. Induction: 1.5–2.5 mg/kg; reduce dose in elderly, shock, hypovolemia",
+    "perKgHigh": 1,
+    "decimals": 1
+   }
+  },
+  {
+   "category": "common",
+   "name": "Diazepam — seizure / agitation",
+   "subtitle": "IV / PR",
+   "keywords": "diazepam seizure status agitation ديازيبام تشنج",
+   "source": "BNF · Lexicomp",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Respiratory depression, especially with opioids/alcohol; long half-life and active metabolites."
+   ],
+   "id": "diazepam-seizure-agitation",
+   "child": {
+    "perKg": 0.3,
+    "note": "IV 0.3 mg/kg, max 10 mg/dose; rectal 0.5 mg/kg, max 10 mg (age-banded per label)",
+    "cap": 10,
+    "decimals": 1
+   },
+   "adult": {
+    "fixed": "5–10",
+    "note": "5–10 mg IV for ongoing seizure, may repeat per status protocol; agitation titrated lower"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Haloperidol — acute agitation",
+   "subtitle": "IM / IV",
+   "keywords": "haloperidol agitation psychosis هالوبيريدول هياج",
+   "source": "BNF · Lexicomp",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "QT prolongation/torsades — ECG and electrolytes; extrapyramidal effects, neuroleptic malignant syndrome; avoid Parkinson disease / Lewy body dementia."
+   ],
+   "id": "haloperidol-agitation",
+   "child": {
+    "fixed": "—",
+    "note": "Specialist protocol only"
+   },
+   "adult": {
+    "fixed": "2.5–5",
+    "note": "2.5–5 mg IM (IV only with ECG monitoring); lower dose in elderly/frail; repeat per local rapid-tranquillisation protocol"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Metoclopramide — nausea / vomiting",
+   "subtitle": "IV / IM / PO",
+   "keywords": "metoclopramide vomiting nausea ميتوكلوبراميد قيء",
+   "source": "BNF · Lexicomp",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Extrapyramidal effects (higher in children/young adults), QT prolongation; avoid GI obstruction/perforation, Parkinson disease."
+   ],
+   "id": "metoclopramide-antiemetic",
+   "child": {
+    "perKg": 0.1,
+    "note": "0.1 mg/kg IV/IM, max 10 mg/dose; specialist caution in infants/young children",
+    "cap": 10,
+    "decimals": 1
+   },
+   "adult": {
+    "fixed": "10",
+    "note": "10 mg IV/IM/PO up to three times daily, short course"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Prochlorperazine — vomiting / vertigo",
+   "subtitle": "IV / IM / PO / PR",
+   "keywords": "prochlorperazine vomiting vertigo بروكلوربيرازين دوخة",
+   "source": "BNF · Lexicomp",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Extrapyramidal effects, sedation, hypotension, QT prolongation; caution elderly and Parkinson disease."
+   ],
+   "id": "prochlorperazine-antiemetic-vertigo",
+   "child": {
+    "fixed": "—",
+    "note": "Specialist protocol only"
+   },
+   "adult": {
+    "fixed": "10",
+    "note": "10 mg IV/IM or 25 mg PR / 5–10 mg PO per indication and local protocol"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Pantoprazole — upper GI bleeding / acid suppression",
+   "subtitle": "IV",
+   "keywords": "pantoprazole ppi gi bleed بانتوبرازول نزيف معدة",
+   "source": "ACG Upper GI Bleeding · BNF",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Do not delay resuscitation/endoscopy for PPI; hypomagnesemia and interactions with prolonged use."
+   ],
+   "id": "pantoprazole-gi-bleed",
+   "child": {
+    "perKg": 1,
+    "note": "1 mg/kg IV daily, max 40 mg (specialist for GI bleeding infusion)",
+    "cap": 40
+   },
+   "adult": {
+    "fixed": "40–80",
+    "note": "40 mg IV daily; high-risk ulcer bleeding after endoscopy: 80 mg IV bolus then 8 mg/h infusion per protocol"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Octreotide — variceal bleeding",
+   "subtitle": "IV",
+   "keywords": "octreotide variceal bleed أوكتريوتيد دوالي",
+   "source": "Baveno VII · Lexicomp",
+   "unit": "mcg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Hyper/hypoglycemia, bradycardia, abdominal cramps; adjunct only — airway, transfusion and endoscopy pathway first."
+   ],
+   "id": "octreotide-variceal-bleeding",
+   "child": {
+    "fixed": "—",
+    "note": "Specialist protocol only"
+   },
+   "adult": {
+    "fixed": "50",
+    "note": "50 mcg IV bolus then 50 mcg/h infusion for suspected variceal bleeding, with antibiotics and urgent endoscopy pathway"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Hyoscine butylbromide — colic / spasm",
+   "subtitle": "IV / IM",
+   "keywords": "hyoscine buscopan colic spasm هيوسين مغص",
+   "source": "BNF · BNFc",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Tachycardia, dry mouth, urinary retention; avoid GI obstruction, myasthenia gravis, unstable tachycardia. Does not treat surgical abdomen."
+   ],
+   "id": "hyoscine-butylbromide-colic",
+   "child": {
+    "perKg": 0.3,
+    "note": "0.3–0.5 mg/kg IV/IM, max 20 mg/dose; avoid in infants unless specialist",
+    "cap": 20,
+    "perKgHigh": 0.5,
+    "decimals": 1
+   },
+   "adult": {
+    "fixed": "20",
+    "note": "20 mg IV/IM, may repeat; max 100 mg/day"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Chlorphenamine — allergy adjunct",
+   "subtitle": "IV / IM",
+   "keywords": "chlorphenamine antihistamine allergy كلورفينامين حساسية",
+   "source": "BNF · Resuscitation Council",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Adjunct only — never delays IM adrenaline in anaphylaxis. Sedation, anticholinergic effects."
+   ],
+   "id": "chlorphenamine-allergy-adjunct",
+   "child": {
+    "perKg": 0.1,
+    "note": "Age bands IV/IM: <6 months 0.25 mg/kg; 6 months–6 years 2.5 mg; 6–12 years 5 mg; >12 years 10 mg",
+    "cap": 10,
+    "decimals": 1
+   },
+   "adult": {
+    "fixed": "10",
+    "note": "10 mg slow IV/IM as adjunct in allergy"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Ipratropium nebulizer — bronchospasm",
+   "subtitle": "Nebulized",
+   "keywords": "ipratropium atrovent asthma copd إبراتروبيوم ربو",
+   "source": "GINA · BNFc",
+   "unit": "mcg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Dry mouth, tachycardia, urinary retention; avoid eye exposure (glaucoma risk)."
+   ],
+   "id": "ipratropium-nebulizer",
+   "child": {
+    "fixed": "250",
+    "note": "250 mcg nebulized in children (500 mcg in older/heavier children per local protocol), with salbutamol in severe asthma"
+   },
+   "adult": {
+    "fixed": "500",
+    "note": "500 mcg nebulized, repeat per severe asthma/COPD protocol"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Hydrocortisone — adrenal crisis / severe asthma",
+   "subtitle": "IV / IM",
+   "keywords": "hydrocortisone steroid adrenal asthma هيدروكورتيزون",
+   "source": "BNF · BSPED",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Hyperglycemia, hypertension, fluid retention, infection masking; do not stop chronic steroids abruptly. Adjunct only in anaphylaxis."
+   ],
+   "id": "hydrocortisone-adrenal-asthma",
+   "child": {
+    "perKg": 2,
+    "note": "Adrenal crisis severe illness: 2 mg/kg IV/IM, max 100 mg, then q4–6h; age bands <1 y 25 mg, 1–5 y 50 mg, ≥6 y 100 mg. Severe asthma 4 mg/kg q6h max 100 mg per BNFc",
+    "cap": 100
+   },
+   "adult": {
+    "fixed": "100",
+    "note": "Adrenal crisis: 100 mg IV/IM then 200 mg/24 h infusion or 50 mg q6h. Severe asthma per protocol"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Prednisolone — asthma / COPD exacerbation",
+   "subtitle": "PO",
+   "keywords": "prednisolone steroid asthma copd بريدنيزولون ربو",
+   "source": "GINA · GOLD · BNFc",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Hyperglycemia, hypertension, mood/sleep disturbance; caution diabetes, infection, peptic ulcer."
+   ],
+   "id": "prednisolone-asthma-copd",
+   "child": {
+    "perKg": 1,
+    "note": "Asthma 1 mg/kg PO daily, max 40 mg (some protocols 1–2 mg/kg, max 60 mg) for 3–5 days",
+    "cap": 40
+   },
+   "adult": {
+    "fixed": "40–50",
+    "note": "40–50 mg PO daily for 5 days in asthma/COPD exacerbation per protocol"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Adrenaline nebulized — croup",
+   "subtitle": "Nebulized",
+   "keywords": "adrenaline nebulized croup epinephrine أدرينالين بخاخ خناق",
+   "source": "AAP Croup · Lexicomp",
+   "unit": "mL",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Tachycardia, hypertension, tremor; observe for rebound stridor after wearing off. Give dexamethasone."
+   ],
+   "id": "adrenaline-nebulized-croup",
+   "child": {
+    "perKg": 0.5,
+    "note": "0.5 mL/kg of 1 mg/mL nebulized, max 5 mL; observe at least 2–4 h for rebound",
+    "cap": 5,
+    "decimals": 1
+   },
+   "adult": {
+    "fixed": "—",
+    "note": "Specialist protocol only"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Thiamine — Wernicke prophylaxis / treatment",
+   "subtitle": "IV",
+   "keywords": "thiamine wernicke alcohol ثيامين فيتامين",
+   "source": "NICE NG115 · BNF",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Rare anaphylaxis with IV thiamine — resuscitation available; oral absorption unreliable in alcohol dependence."
+   ],
+   "id": "thiamine-wernicke",
+   "child": {
+    "fixed": "—",
+    "note": "Specialist protocol only"
+   },
+   "adult": {
+    "fixed": "200–500",
+    "note": "Suspected Wernicke: 200–500 mg IV three times daily per local protocol; prophylaxis lower dose. Give before/with glucose when possible — do not delay glucose in hypoglycemia"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Insulin infusion — DKA",
+   "subtitle": "IV infusion",
+   "keywords": "insulin dka ketoacidosis infusion إنسولين حموضة كيتونية",
+   "source": "JBDS DKA · ISPAD",
+   "unit": "units/kg/h",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Hypokalemia and hypoglycemia — hourly glucose, potassium-guided replacement; cerebral edema vigilance in children. Follow full DKA protocol, not insulin alone."
+   ],
+   "id": "insulin-infusion-dka",
+   "all": {
+    "perKg": 0.05,
+    "note": "0.05–0.1 units/kg/h IV infusion per DKA protocol with fluids and potassium; children usually 0.05–0.1 after initial fluid, no IV bolus in children",
+    "perKgHigh": 0.1,
+    "decimals": 2
+   }
+  },
+  {
+   "category": "common",
+   "name": "Potassium chloride — hypokalemia replacement",
+   "subtitle": "PO / IV",
+   "keywords": "potassium chloride hypokalemia بوتاسيوم",
+   "source": "BNF · Lexicomp",
+   "unit": "mmol",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Never IV push. Hyperkalemia, extravasation, cardiac arrest if too fast/concentrated; check renal function, magnesium, ECG."
+   ],
+   "id": "potassium-chloride-replacement",
+   "child": {
+    "perKg": 0.5,
+    "note": "IV correction per specialist/monitoring: commonly 0.5 mmol/kg over 1–2 h, max 20 mmol/dose; recheck level and ECG",
+    "cap": 20,
+    "decimals": 1
+   },
+   "adult": {
+    "fixed": "10–20 /h",
+    "note": "Peripheral IV max 10 mmol/h usually; up to 20 mmol/h only central/monitored per protocol. Oral preferred if gut works and deficit mild"
+   }
+  },
+  {
+   "category": "resus",
+   "name": "Hypertonic saline 3% — raised ICP / symptomatic hyponatremia",
+   "subtitle": "IV",
+   "keywords": "hypertonic saline 3% icp hyponatremia محلول ملحي مركز",
+   "source": "Neurocritical Care · Lexicomp",
+   "unit": "mL",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Hypernatremia, volume overload, osmotic demyelination if chronic hyponatremia corrected too fast; frequent sodium checks."
+   ],
+   "id": "hypertonic-saline-3-raised-icp",
+   "child": {
+    "perKg": 3,
+    "note": "3–5 mL/kg IV over 10–20 min for raised ICP, max 250 mL, specialist guided",
+    "cap": 250,
+    "perKgHigh": 5
+   },
+   "adult": {
+    "fixed": "100–250",
+    "note": "Raised ICP: 250 mL 3% IV over 15–20 min (or 100–150 mL bolus per protocol). Symptomatic hyponatremia: 100–150 mL bolus, recheck sodium — specialist protocol"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Ceftriaxone — sepsis / meningitis",
+   "subtitle": "IV / IM",
+   "keywords": "ceftriaxone antibiotic sepsis meningitis سيفترياكسون مضاد حيوي",
+   "source": "Surviving Sepsis · BNFc",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Allergy cross-reactivity caution; biliary sludge; avoid calcium-containing IV co-infusion in neonates. Follow local antibiogram."
+   ],
+   "id": "ceftriaxone-sepsis-meningitis",
+   "child": {
+    "perKg": 50,
+    "note": "50 mg/kg IV daily, max 2 g; meningitis 100 mg/kg/day divided q12h, max 4 g/day",
+    "cap": 2000
+   },
+   "adult": {
+    "fixed": "1000–2000",
+    "note": "1–2 g IV daily; meningitis 2 g IV q12h per local antimicrobial policy"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Cefotaxime — meningitis / sepsis",
+   "subtitle": "IV",
+   "keywords": "cefotaxime antibiotic meningitis sepsis سيفوتاكسيم",
+   "source": "BNF · BNFc",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Allergy caution; renal adjustment; follow local antimicrobial policy and cultures before antibiotics if no delay."
+   ],
+   "id": "cefotaxime-meningitis-sepsis",
+   "child": {
+    "perKg": 50,
+    "note": "50 mg/kg IV q6h in meningitis/severe infection, max 2 g/dose (max 12 g/day)",
+    "cap": 2000
+   },
+   "adult": {
+    "fixed": "2000",
+    "note": "2 g IV q6–8h in meningitis/severe infection; renal adjustment"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Piperacillin–tazobactam — severe sepsis",
+   "subtitle": "IV",
+   "keywords": "piperacillin tazobactam tazocin sepsis بيبيراسيلين",
+   "source": "Surviving Sepsis · BNF",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Allergy, sodium load, hypokalemia, renal injury with vancomycin; follow local antibiogram."
+   ],
+   "id": "piperacillin-tazobactam-sepsis",
+   "child": {
+    "perKg": 100,
+    "note": "100 mg/kg piperacillin component IV q6–8h, max 4 g piperacillin/dose; renal adjustment",
+    "cap": 4000
+   },
+   "adult": {
+    "fixed": "4500",
+    "note": "4.5 g IV q6–8h (extended infusion per local policy); renal adjustment"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Meropenem — severe / resistant sepsis",
+   "subtitle": "IV",
+   "keywords": "meropenem carbapenem sepsis ميروبينيم",
+   "source": "Surviving Sepsis · BNF",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Seizure risk at high dose/renal failure; allergy caution; stewardship — follow local policy."
+   ],
+   "id": "meropenem-severe-sepsis",
+   "child": {
+    "perKg": 20,
+    "note": "20 mg/kg IV q8h, max 1 g/dose; meningitis 40 mg/kg q8h, max 2 g/dose",
+    "cap": 1000
+   },
+   "adult": {
+    "fixed": "1000",
+    "note": "1 g IV q8h; meningitis 2 g q8h; renal adjustment, extended infusion per policy"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Vancomycin — MRSA / severe sepsis",
+   "subtitle": "IV infusion",
+   "keywords": "vancomycin mrsa sepsis فانكومايسين",
+   "source": "ASHP Vancomycin Guideline · BNF",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Nephrotoxicity, ototoxicity, red-man syndrome if infused fast; levels, renal function, weight basis per pharmacy."
+   ],
+   "id": "vancomycin-mrsa-sepsis",
+   "child": {
+    "perKg": 15,
+    "note": "15 mg/kg IV q6h typical severe infection (levels/AUC guided), max 1.5 g/dose; slow infusion",
+    "cap": 1500
+   },
+   "adult": {
+    "perKg": 15,
+    "note": "Loading 25–30 mg/kg in critically ill (max 3 g), then 15–20 mg/kg q8–12h AUC/level guided; infuse slowly",
+    "perKgHigh": 20
+   }
+  },
+  {
+   "category": "common",
+   "name": "Gentamicin — Gram-negative sepsis",
+   "subtitle": "IV / IM",
+   "keywords": "gentamicin aminoglycoside sepsis جنتاميسين",
+   "source": "BNF · BNFc",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Nephrotoxicity and ototoxicity; avoid / specialist in renal failure, myasthenia, pregnancy caution; level before second dose per protocol."
+   ],
+   "id": "gentamicin-sepsis",
+   "all": {
+    "perKg": 5,
+    "note": "Once-daily 5–7 mg/kg IV (children commonly 7 mg/kg); use adjusted body weight and renal function, levels per protocol",
+    "perKgHigh": 7
+   }
+  },
+  {
+   "category": "common",
+   "name": "Acyclovir — suspected HSV encephalitis",
+   "subtitle": "IV infusion",
+   "keywords": "acyclovir hsv encephalitis أسيكلوفير التهاب دماغ",
+   "source": "IDSA Encephalitis · BNF",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Crystal nephropathy and neurotoxicity — hydration, slow infusion, renal dose adjustment; do not delay when encephalitis suspected."
+   ],
+   "id": "acyclovir-encephalitis",
+   "child": {
+    "perKg": 20,
+    "note": "HSV encephalitis in children: 20 mg/kg IV q8h (age/renal adjusted, specialist), max per pharmacy; hydrate and infuse slowly",
+    "cap": 1000
+   },
+   "adult": {
+    "perKg": 10,
+    "note": "10 mg/kg IV q8h using adjusted body weight in obesity; renal adjustment, hydration, slow infusion"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Metronidazole — anaerobic infection",
+   "subtitle": "IV / PO",
+   "keywords": "metronidazole flagyl anaerobic ميترونيدازول",
+   "source": "BNF · BNFc",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Alcohol reaction, peripheral neuropathy, seizures at high dose; interacts with warfarin."
+   ],
+   "id": "metronidazole-anaerobic-sepsis",
+   "child": {
+    "perKg": 7.5,
+    "note": "7.5 mg/kg IV/PO q8h, max 500 mg/dose",
+    "cap": 500,
+    "decimals": 1
+   },
+   "adult": {
+    "fixed": "500",
+    "note": "500 mg IV/PO q8h"
+   }
+  },
+  {
+   "category": "antidotes",
+   "name": "Protamine — heparin reversal",
+   "subtitle": "IV slow",
+   "keywords": "protamine heparin reversal بروتامين هيبارين",
+   "source": "BNF · Lexicomp",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Hypotension, bradycardia, anaphylaxis (fish allergy / prior protamine caution); excess protamine itself anticoagulant."
+   ],
+   "id": "protamine-heparin-reversal",
+   "child": {
+    "fixed": "—",
+    "note": "Specialist protocol only"
+   },
+   "adult": {
+    "fixed": "≤50",
+    "note": "1 mg IV neutralises about 100 units unfractionated heparin given in previous 2–3 h; max 50 mg, slow IV over 10 min"
+   }
+  },
+  {
+   "category": "antidotes",
+   "name": "Vitamin K — warfarin reversal",
+   "subtitle": "IV slow / PO",
+   "keywords": "vitamin k warfarin bleeding فيتامين ك وارفارين",
+   "source": "BNF · CHEST Antithrombotic",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Anaphylactoid reaction with IV — slow infusion; takes hours, so PCC needed for immediate major-bleed reversal."
+   ],
+   "id": "vitamin-k-warfarin-bleeding",
+   "child": {
+    "perKg": 0.3,
+    "note": "0.3 mg/kg IV slow, max 10 mg, hematology guided in major bleeding",
+    "cap": 10,
+    "decimals": 1
+   },
+   "adult": {
+    "fixed": "5–10",
+    "note": "Major bleeding: 5–10 mg slow IV with PCC. Non-major / high INR without bleeding: lower oral dose per protocol"
+   }
+  },
+  {
+   "category": "antidotes",
+   "name": "4-factor PCC — warfarin major bleeding",
+   "subtitle": "IV",
+   "keywords": "pcc prothrombin complex warfarin bleed مركز بروثرومبين",
+   "source": "CHEST Antithrombotic · BNF",
+   "unit": "units",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Thrombosis risk; product-specific dosing — check local major-haemorrhage protocol. Not for DOAC reversal routinely."
+   ],
+   "id": "pcc-warfarin-major-bleeding",
+   "child": {
+    "fixed": "—",
+    "note": "Specialist protocol only"
+   },
+   "adult": {
+    "perKg": 25,
+    "note": "25–50 units/kg IV by INR and product protocol (commonly max 5000 units), with vitamin K; hematology guided",
+    "cap": 5000,
+    "perKgHigh": 50
+   }
+  },
+  {
+   "category": "antidotes",
+   "name": "Idarucizumab — dabigatran reversal",
+   "subtitle": "IV",
+   "keywords": "idarucizumab praxbind dabigatran إيداروسيزوماب",
+   "source": "Product label · CHEST",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Thrombotic risk once reversed; recheck coagulation tests; only reverses dabigatran, not other DOACs."
+   ],
+   "id": "idarucizumab-dabigatran-reversal",
+   "child": {
+    "fixed": "—",
+    "note": "Specialist protocol only"
+   },
+   "adult": {
+    "fixed": "5000",
+    "note": "5 g IV as two 2.5 g infusions/injections for life-threatening bleeding or urgent surgery on dabigatran"
+   }
+  },
+  {
+   "category": "antidotes",
+   "name": "Digoxin immune Fab — digoxin toxicity",
+   "subtitle": "IV",
+   "keywords": "digoxin fab digibind toxicity ديجوكسين ترياق",
+   "source": "Goldfrank · Product label",
+   "unit": "vials",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Hypokalemia after reversal, heart-failure worsening, allergy; digoxin levels uninterpretable after Fab. Toxicology consult."
+   ],
+   "id": "digoxin-immune-fab",
+   "all": {
+    "fixed": "By level / ingestion",
+    "note": "Vials ≈ (serum digoxin ng/mL × weight kg) ÷ 100, or by amount ingested; life-threatening toxicity often 10–20 vials empirically — toxicology consult immediately"
+   }
+  },
+  {
+   "category": "antidotes",
+   "name": "Hydroxocobalamin — cyanide poisoning",
+   "subtitle": "IV",
+   "keywords": "hydroxocobalamin cyanokit cyanide هيدروكسوكوبالامين سيانيد",
+   "source": "AHA Poisoning 2023 · Goldfrank",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Red skin/urine, interferes with colorimetric labs and co-oximetry; hypertension. Draw labs before if no delay."
+   ],
+   "id": "hydroxocobalamin-cyanide",
+   "child": {
+    "perKg": 70,
+    "note": "70 mg/kg IV, max 5 g",
+    "cap": 5000
+   },
+   "adult": {
+    "fixed": "5000",
+    "note": "5 g IV over 15 min; may repeat 5 g (max 10 g) in severe poisoning"
+   }
+  },
+  {
+   "category": "antidotes",
+   "name": "Pralidoxime — organophosphate poisoning",
+   "subtitle": "IV",
+   "keywords": "pralidoxime 2-pam organophosphate براليدوكسيم مبيد",
+   "source": "AHA Poisoning 2023 · Goldfrank",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Rapid injection: tachycardia, laryngospasm, rigidity. Adjunct to atropine, never instead of it; early use before ageing."
+   ],
+   "id": "pralidoxime-organophosphate",
+   "child": {
+    "perKg": 25,
+    "note": "25–50 mg/kg IV over 30 min, max 2 g/dose; infusion 10–20 mg/kg/h per toxicology",
+    "cap": 2000,
+    "perKgHigh": 50
+   },
+   "adult": {
+    "fixed": "1000–2000",
+    "note": "1–2 g IV over 30 min, then infusion 400–600 mg/h per toxicology; always with atropine titrated to dry chest"
+   }
+  },
+  {
+   "category": "antidotes",
+   "name": "Atropine — organophosphate poisoning",
+   "subtitle": "IV",
+   "keywords": "atropine organophosphate cholinergic أتروبين مبيد",
+   "source": "AHA Poisoning 2023 · Goldfrank",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Endpoint is dry chest and oxygenation, not pupil size or tachycardia alone; may need very large total doses."
+   ],
+   "id": "atropine-organophosphate",
+   "child": {
+    "perKg": 0.02,
+    "note": "0.02–0.05 mg/kg IV, double q3–5 min until chest dry and HR/BP age-appropriate; then infusion 10–20% of loading dose/h",
+    "decimals": 2
+   },
+   "adult": {
+    "fixed": "1–2 doubling",
+    "note": "1–2 mg IV, double q3–5 min until bronchial secretions dry and oxygenation improves; then infusion 10–20% of total loading dose/h"
+   }
+  },
+  {
+   "category": "antidotes",
+   "name": "Lipid emulsion 20% — local anaesthetic toxicity",
+   "subtitle": "IV",
+   "keywords": "lipid emulsion intralipid last local anesthetic دهون وريدية",
+   "source": "ASRA LAST Checklist · AHA Poisoning 2023",
+   "unit": "mL",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Continue CPR and airway/oxygenation; reduce adrenaline dose in LAST arrest per checklist; avoid vasopressin, calcium-channel blockers, beta-blockers and further local anaesthetic."
+   ],
+   "id": "lipid-emulsion-last",
+   "all": {
+    "perKg": 1.5,
+    "note": "1.5 mL/kg IV bolus over 2–3 min, max 100 mL, then 0.25 mL/kg/min infusion; repeat bolus / double infusion if unstable; max about 12 mL/kg",
+    "cap": 100,
+    "decimals": 1
+   }
+  },
+  {
+   "category": "antidotes",
+   "name": "Fomepizole — methanol / ethylene glycol",
+   "subtitle": "IV",
+   "keywords": "fomepizole methanol ethylene glycol فومبيزول ميثانول",
+   "source": "Goldfrank · Lexicomp",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Headache, nausea, transaminase rise; do not delay dialysis assessment, bicarbonate, cofactors per toxicology."
+   ],
+   "id": "fomepizole-toxic-alcohol",
+   "all": {
+    "perKg": 15,
+    "note": "Loading 15 mg/kg IV, then 10 mg/kg q12h ×4, then 15 mg/kg q12h until toxic alcohol cleared; dialysis dosing differs — toxicology consult"
+   }
+  },
+  {
+   "category": "antidotes",
+   "name": "Pyridoxine — isoniazid-induced seizure",
+   "subtitle": "IV",
+   "keywords": "pyridoxine isoniazid seizure بيريدوكسين",
+   "source": "Goldfrank · Lexicomp",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Seizures refractory to phenytoin without pyridoxine; rapid IV pyridoxine itself can cause seizures/neuropathy — slow infusion."
+   ],
+   "id": "pyridoxine-isoniazid-seizure",
+   "child": {
+    "perKg": 70,
+    "note": "70 mg/kg IV, max 5 g, given slowly with benzodiazepine; toxicology consult",
+    "cap": 5000
+   },
+   "adult": {
+    "fixed": "≤5000",
+    "note": "Gram-for-gram with isoniazid ingested, max 5 g IV slowly (about 1 g per 10 min) with benzodiazepine; if amount unknown give 5 g"
+   }
+  },
+  {
+   "category": "antidotes",
+   "name": "Methylene blue — methaemoglobinaemia",
+   "subtitle": "IV",
+   "keywords": "methylene blue methemoglobin ميثيلين أزرق",
+   "source": "Goldfrank · Lexicomp",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Avoid / ineffective in G6PD deficiency; serotonin syndrome with serotonergic drugs; blue urine, interferes with pulse oximetry."
+   ],
+   "id": "methylene-blue-methaemoglobinaemia",
+   "all": {
+    "perKg": 1,
+    "note": "1–2 mg/kg IV over 5 min for symptomatic methaemoglobinaemia; may repeat 1 mg/kg after 30–60 min, max cumulative about 5–7 mg/kg",
+    "perKgHigh": 2
+   }
+  },
+  {
+   "category": "antidotes",
+   "name": "High-dose insulin — beta-blocker / CCB toxicity",
+   "subtitle": "IV infusion",
+   "keywords": "high dose insulin beta blocker calcium channel toxicity إنسولين جرعة عالية",
+   "source": "AHA Poisoning 2023 · Goldfrank",
+   "unit": "units/kg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Hypoglycemia and hypokalemia for many hours; large dextrose volumes — central access, hourly glucose/potassium, toxicology/ICU."
+   ],
+   "id": "high-dose-insulin-bb-ccb-toxicity",
+   "all": {
+    "perKg": 1,
+    "note": "Bolus 1 unit/kg IV regular insulin with dextrose, then infusion 1 unit/kg/h titrated up to 10 units/kg/h per toxicology; concentrated dextrose and potassium monitoring essential"
+   }
+  },
+  {
+   "category": "resus",
+   "name": "Oxytocin — postpartum haemorrhage",
+   "subtitle": "IM / IV",
+   "keywords": "oxytocin pph postpartum أوكسيتوسين نزيف ولادة",
+   "source": "WHO PPH · RCOG",
+   "unit": "units",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Rapid IV bolus causes hypotension/tachycardia; fluid overload with prolonged infusion in dextrose."
+   ],
+   "id": "oxytocin-postpartum-haemorrhage",
+   "child": {
+    "fixed": "—",
+    "note": "Specialist protocol only"
+   },
+   "adult": {
+    "fixed": "10 IM / 5 IV",
+    "note": "10 units IM, or 5 units slow IV; infusion 40 units in 500 mL per local PPH protocol, with TXA within 3 h and major-haemorrhage pathway"
+   }
+  },
+  {
+   "category": "resus",
+   "name": "Misoprostol — postpartum haemorrhage",
+   "subtitle": "SL / PR / PO",
+   "keywords": "misoprostol pph postpartum ميزوبروستول نزيف ولادة",
+   "source": "WHO PPH · RCOG",
+   "unit": "mcg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Fever, shivering, diarrhea; uterotonic adjunct — do not delay oxytocin, TXA, transfusion and source control."
+   ],
+   "id": "misoprostol-postpartum-haemorrhage",
+   "child": {
+    "fixed": "—",
+    "note": "Specialist protocol only"
+   },
+   "adult": {
+    "fixed": "800",
+    "note": "800 mcg sublingual (or rectal) for PPH treatment when oxytocin unavailable/adjunct per protocol; 600 mcg PO for prevention where used"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Lidocaine local infiltration — maximum dose",
+   "subtitle": "Local infiltration",
+   "keywords": "lidocaine local anesthetic max dose ليدوكايين موضعي",
+   "source": "BNF · Product label",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "Intravascular injection / excess: seizures, arrhythmia, LAST — aspirate, incremental injection, lipid emulsion available. Reduce in liver disease, heart failure, elderly, pregnancy."
+   ],
+   "id": "lidocaine-local-infiltration-max",
+   "all": {
+    "perKg": 4.5,
+    "note": "Plain lidocaine max 4.5 mg/kg, max 300 mg. With adrenaline max 7 mg/kg, max 500 mg. Use lowest effective dose; 1% = 10 mg/mL",
+    "cap": 300,
+    "decimals": 1
+   }
+  },
+  {
+   "category": "common",
+   "name": "Bupivacaine — maximum dose",
+   "subtitle": "Local / regional",
+   "keywords": "bupivacaine local anesthetic max بوبيفاكايين موضعي",
+   "source": "BNF · Product label",
+   "unit": "mg",
+   "status": "Approved 2026-12-25",
+   "warnings": [
+    "High cardiotoxicity in LAST and long duration; never IV for regional block, incremental injection with aspiration, lipid emulsion available. Specialist blocks only."
+   ],
+   "id": "bupivacaine-local-max",
+   "all": {
+    "perKg": 2,
+    "note": "Max about 2 mg/kg, max 150 mg single dose in adults (product/local protocol may differ); use lowest effective dose; 0.5% = 5 mg/mL",
+    "cap": 150,
+    "decimals": 1
+   }
   }
  ],
  "legacyDoses": [],
