@@ -1,0 +1,3305 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12 approved cards + draft drugs/scores rev2",
+ "contentRevision": 2,
+ "cards": [
+  {
+   "title": "Chest Pain",
+   "subtitle": "ACS ? aortic dissection ? PE",
+   "source": "Tintinalli ? Rosen ? ESC ACS Guidelines",
+   "status": "Reviewed and approved 2026-12",
+   "keywords": "chest pain acs stemi nstemi dissection pe mi heart ألم صدر وجع صدر ذبحة جلطة قلب",
+   "icon": "heart",
+   "iconColor": "#FB6F73",
+   "iconBackground": "#26E5484D",
+   "sections": [
+    {
+     "title": "Can't miss",
+     "items": [
+      "Acute coronary syndrome: STEMI or NSTEMI",
+      "Aortic dissection",
+      "Pulmonary embolism",
+      "Tension pneumothorax",
+      "Esophageal rupture after forceful vomiting",
+      "Myocarditis or pericarditis with instability"
+     ]
+    },
+    {
+     "title": "First 10 minutes",
+     "items": [
+      "12-lead ECG within 10 minutes of arrival, compared with any previous tracing",
+      "Cardiac monitor, blood pressure, oxygen saturation, and IV access",
+      "Aspirin 300 mg chewed if ACS is suspected and no allergy",
+      "Blood pressure in both arms and pulse check if dissection is suspected",
+      "Oxygen only if saturation is below 90%",
+      "Sublingual nitroglycerin for ongoing pain if blood pressure allows; avoid if right-ventricular infarction is suspected or PDE5 inhibitors were used recently"
+     ]
+    },
+    {
+     "title": "History & exam that change the decision",
+     "items": [
+      "Character of the pain, radiation to arm, jaw, or back, and relation to exertion",
+      "Associated sweating, nausea, breathlessness, palpitations, or syncope",
+      "Tearing pain radiating to the back points to dissection; pleuritic pain with a swollen leg points to pulmonary embolism",
+      "Forceful vomiting before the pain points to esophageal rupture",
+      "Risk factors: diabetes, hypertension, smoking, cholesterol, family history, cocaine",
+      "Exam: pulses and blood pressure in both arms, heart murmurs, lung sounds, leg swelling"
+     ]
+    },
+    {
+     "title": "Investigations that drive the decision",
+     "items": [
+      "High-sensitivity troponin on a 0/1-hour or 0/2-hour protocol per local lab",
+      "Repeat ECG if pain persists or the picture changes",
+      "Chest X-ray, and immediate CT aortogram with contrast if dissection is suspected",
+      "D-dimer or CT pulmonary angiography according to clinical probability of embolism",
+      "HEART score to support the discharge-versus-admit decision in undifferentiated pain"
+     ]
+    },
+    {
+     "title": "Management",
+     "items": [
+      "STEMI: activate primary PCI immediately; investigations must not delay it",
+      "Second antiplatelet and anticoagulation per local cath-lab protocol",
+      "Thrombolysis if PCI cannot be achieved in the target time and no contraindications",
+      "Dissection: lower heart rate and blood pressure with beta-blockade first, before any vasodilator; urgent cardiothoracic surgery consult; avoid anticoagulation",
+      "Pulmonary embolism: early anticoagulation, thrombolysis if shocked",
+      "Morphine in small titrated doses for severe pain only, as it may delay antiplatelet absorption",
+      "PCI target: first medical contact to wire crossing within 90 minutes at a PCI center, 120 minutes if transferred; if PCI cannot be achieved in target time, thrombolysis within 10 minutes of STEMI diagnosis if no contraindications",
+      "High-risk / shock pulmonary embolism: thrombolysis if shocked and no contraindication; catheter or surgical embolectomy if thrombolysis fails or is contraindicated"
+     ]
+    },
+    {
+     "title": "Disposition",
+     "items": [
+      "Admit with monitoring: confirmed or likely ACS, abnormal ECG, raised troponin, or instability",
+      "Discharge only with: low HEART score, serial negative troponin, non-concerning ECG, and close follow-up arranged",
+      "Clear return advice: recurrent pain, breathlessness, or syncope means come back immediately"
+     ]
+    },
+    {
+     "title": "Common pitfalls",
+     "items": [
+      "A normal ECG does not exclude ACS",
+      "Atypical presentations are common in women, older adults, and diabetics: breathlessness, epigastric pain, or fatigue",
+      "Epigastric pain may be an inferior-wall infarction: always do an ECG",
+      "A very early negative troponin alone is not enough for discharge",
+      "Anticoagulating a dissection is a catastrophe: think of it before you inject",
+      "Nitrates are avoided in severe hypotension, shock, or suspected right-ventricular infarction, and after recent PDE5 inhibitor use"
+     ]
+    },
+    {
+     "title": "Safety & governance",
+     "items": [
+      "Maximum doses and age-specific cutoffs apply where adult and pediatric pathways overlap ? check weight and age before every dose",
+      "Caution in renal impairment, pregnancy/lactation, and with interacting drugs",
+      "Follow local clinical pharmacy, blood bank, and poison control protocols before publication and in practice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dyspnea",
+   "subtitle": "Asthma ? COPD ? pulmonary edema",
+   "source": "Tintinalli ? GINA ? GOLD ? ESC Heart Failure",
+   "status": "Reviewed and approved 2026-12",
+   "keywords": "dyspnea breath asthma copd edema anaphylaxis sob ضيق نفس نهجان كرشة نفس ربو",
+   "icon": "lungs",
+   "iconColor": "#7DB4FB",
+   "iconBackground": "#2660A5FA",
+   "sections": [
+    {
+     "title": "Can't miss",
+     "items": [
+      "Acute pulmonary edema",
+      "Severe or life-threatening asthma",
+      "Upper-airway obstruction or anaphylaxis",
+      "Tension pneumothorax",
+      "Massive pulmonary embolism",
+      "Severe metabolic acidosis: DKA, poisoning, or renal failure"
+     ]
+    },
+    {
+     "title": "First 10 minutes",
+     "items": [
+      "ABC and immediate oxygen saturation; sit the patient up",
+      "Target saturation 94?98%, and 88?92% in COPD at risk of CO2 retention",
+      "Nebulized bronchodilator and early steroids in asthma; do not wait for full recovery",
+      "Early CPAP in pulmonary edema unless contraindicated",
+      "IM adrenaline immediately in anaphylaxis: 0.5 mg in adults, repeated every 5 minutes",
+      "IV access and neck/chest exam: wheeze or silent chest, crackles, tracheal deviation",
+      "Adult IM adrenaline in anaphylaxis: 0.3?0.5 mg per weight/protocol, repeated every 5?15 minutes based on response"
+     ]
+    },
+    {
+     "title": "History & exam that change the decision",
+     "items": [
+      "Sudden or gradual onset; orthopnea or nocturnal waking",
+      "Wheeze, cough, fever, sputum, triggers, or recent infection",
+      "Chest pain, palpitations, leg swelling, or recent long journey",
+      "Inhaler use at home, previous admissions, or previous intubation",
+      "Smoking, known heart or lung disease, and current medications",
+      "Exam: accessory muscles, ability to speak, chest sounds, neck veins, peripheral edema"
+     ]
+    },
+    {
+     "title": "Investigations that drive the decision",
+     "items": [
+      "Venous blood gas with lactate, and CO2 if retention is suspected",
+      "Chest X-ray and bedside ultrasound of lungs, heart, and fluid status",
+      "ECG: breathlessness may be the presentation of silent ACS",
+      "BNP and troponin if a cardiac cause is suspected; selective D-dimer by probability",
+      "Peak expiratory flow in asthma if the patient can perform it",
+      "POCUS: cardiogenic edema shows B-lines with a plethoric IVC and impaired LV; non-cardiogenic edema lacks the cardiac and IVC signs"
+     ]
+    },
+    {
+     "title": "Management",
+     "items": [
+      "Asthma: nebulized salbutamol and ipratropium, prednisolone 40?50 mg, and IV magnesium 2 g in severe non-responders",
+      "COPD: controlled oxygen, bronchodilators, steroids, antibiotic if signs of infection, and NIV for persistent respiratory acidosis",
+      "Pulmonary edema: CPAP, nitrates and diuretic if congested and hypertensive, and treat the cause such as infarction or arrhythmia",
+      "Anaphylaxis: IM adrenaline is the treatment; steroids and antihistamines are additions, not substitutes",
+      "Respiratory exhaustion or deteriorating consciousness: prepare for early intubation by an experienced operator",
+      "CPAP/NIV contraindications: severely depressed consciousness, vomiting, or airway obstruction ? protect the airway first"
+     ]
+    },
+    {
+     "title": "Disposition",
+     "items": [
+      "ICU or high-dependency care: NIV, exhaustion, acidosis, or saturation not improving",
+      "Asthma discharge only with: clear improvement, peak flow above 75% of expected, inhaler plan, and follow-up",
+      "Any unexplained breathlessness with red flags is admitted for observation"
+     ]
+    },
+    {
+     "title": "Common pitfalls",
+     "items": [
+      "A silent chest in asthma is a danger sign, not improvement",
+      "Normal saturation on oxygen can hide hypoventilation and rising CO2",
+      "Delaying adrenaline in anaphylaxis is the fatal error",
+      "Beta-blockers can worsen asthma; review recent medications",
+      "Do not forget metabolic acidosis: fast, deep breathing with diabetes or poisoning"
+     ]
+    },
+    {
+     "title": "Safety & governance",
+     "items": [
+      "Maximum doses and age-specific cutoffs apply where adult and pediatric pathways overlap ? check weight and age before every dose",
+      "Caution in renal impairment, pregnancy/lactation, and with interacting drugs",
+      "Follow local clinical pharmacy, blood bank, and poison control protocols before publication and in practice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Abdominal Pain",
+   "subtitle": "Appendicitis ? ectopic ? ischemia",
+   "source": "Tintinalli ? Rosen",
+   "status": "Reviewed and approved 2026-12",
+   "keywords": "abdominal pain abdomen appendicitis ectopic ischemia ألم بطن وجع بطن مغص",
+   "icon": "abdomen",
+   "iconColor": "#F5B544",
+   "iconBackground": "#26F5B544",
+   "sections": [
+    {
+     "title": "Can't miss",
+     "items": [
+      "Ruptured abdominal aortic aneurysm",
+      "Ruptured ectopic pregnancy",
+      "Perforated viscus with peritonitis",
+      "Mesenteric ischemia: severe pain, unimpressive exam",
+      "Severe pancreatitis",
+      "Testicular or ovarian torsion masquerading as abdominal pain",
+      "Pain out of proportion to exam is the early red flag for mesenteric ischemia: severe pain, soft abdomen, often atrial fibrillation or vascular disease"
+     ]
+    },
+    {
+     "title": "First 10 minutes",
+     "items": [
+      "Full vital signs and a pregnancy test for every woman of childbearing age",
+      "Early titrated analgesia: it does not delay diagnosis or mask surgical signs",
+      "IV access and fluids if shocked or dehydrated",
+      "Complete abdominal exam including hernias, and testes in men",
+      "Nil by mouth if surgery is likely",
+      "ECG in older adults or epigastric pain"
+     ]
+    },
+    {
+     "title": "History & exam that change the decision",
+     "items": [
+      "Onset and migration of pain, especially periumbilical to right lower quadrant in appendicitis",
+      "Vomiting, diarrhea or constipation, flatus, blood in stool, or hematemesis",
+      "Urinary symptoms, last menstrual period, and contraception",
+      "Fever, jaundice, alcohol, and medications: NSAIDs and anticoagulants",
+      "Previous surgery and known hernias",
+      "Exam: rigidity and rebound, distension, bowel sounds, Murphy sign, pulsatile mass"
+     ]
+    },
+    {
+     "title": "Investigations that drive the decision",
+     "items": [
+      "CBC, renal and liver function, lipase, lactate, and blood gas as needed",
+      "Urinalysis, and never forget the pregnancy test",
+      "Ultrasound for gallbladder, pelvis, and free fluid",
+      "CT abdomen/pelvis with contrast for suspected surgical pathology or unexplained pain in an older adult",
+      "Blood group and crossmatch if bleeding or shocked",
+      "Contrast CT limits: check renal function and contrast allergy first; do not delay resuscitation or surgical consult for imaging"
+     ]
+    },
+    {
+     "title": "Management",
+     "items": [
+      "Early antibiotics and fluids if intra-abdominal sepsis is suspected, while hunting the source",
+      "Early surgical consult for peritonism or suspected perforation or ischemia",
+      "Proton-pump inhibitor if ulcer is suspected; antiemetic and electrolyte correction",
+      "Testicular torsion: immediate urology consult ? time is testicle",
+      "Unstable ectopic pregnancy: blood, urgent gynecology, and theater immediately"
+     ]
+    },
+    {
+     "title": "Disposition",
+     "items": [
+      "Surgical admission: peritonism, obstruction, bleeding, or unexplained pain in an older or immunocompromised patient",
+      "Discharge only with: reassuring exam, tolerating orally, improving pain, follow-up, and specific return advice",
+      "Re-examine before discharge: the abdomen changes with time",
+      "Timed reassessment before discharge: re-examine after analgesia and observation; discharge only if pain is improving, exam stays reassuring, and return advice is explicit"
+     ]
+    },
+    {
+     "title": "Common pitfalls",
+     "items": [
+      "Older and immunocompromised patients have muted signs and silent catastrophes",
+      "Pain out of proportion to exam means mesenteric ischemia until proven otherwise",
+      "A normal white cell count does not exclude appendicitis",
+      "Forgetting the pregnancy test or testicular exam are classic errors",
+      "Strong analgesia without re-assessment hides deterioration"
+     ]
+    },
+    {
+     "title": "Safety & governance",
+     "items": [
+      "Maximum doses and age-specific cutoffs apply where adult and pediatric pathways overlap ? check weight and age before every dose",
+      "Caution in renal impairment, pregnancy/lactation, and with interacting drugs",
+      "Follow local clinical pharmacy, blood bank, and poison control protocols before publication and in practice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Headache",
+   "subtitle": "SAH ? meningitis ? temporal arteritis",
+   "source": "Tintinalli ? Rosen",
+   "status": "Reviewed and approved 2026-12",
+   "keywords": "headache sah meningitis migraine thunderclap صداع ألم رأس",
+   "icon": "head",
+   "iconColor": "#B79FFA",
+   "iconBackground": "#29A78BFA",
+   "sections": [
+    {
+     "title": "Can't miss",
+     "items": [
+      "Subarachnoid hemorrhage",
+      "Bacterial meningitis",
+      "Cerebral venous sinus thrombosis",
+      "Temporal arteritis with risk of vision loss",
+      "Carbon monoxide poisoning",
+      "Eclampsia in pregnancy with hypertension"
+     ]
+    },
+    {
+     "title": "First 10 minutes",
+     "items": [
+      "Red-flag questions first: worst headache of your life? Thunderclap onset? Fever and neck stiffness?",
+      "Full neurological exam with pupils, fundoscopy, blood pressure, temperature, and glucose",
+      "Fever, headache, and neck stiffness: antibiotics within an hour; do not wait for lumbar puncture",
+      "Early analgesia and antiemetic",
+      "Ask about pregnancy and measure blood pressure in every woman of childbearing age"
+     ]
+    },
+    {
+     "title": "History & exam that change the decision",
+     "items": [
+      "Speed to peak: seconds means hemorrhage until proven otherwise",
+      "Fever, rash, neck stiffness, and photophobia",
+      "Weakness, numbness, speech or vision disturbance, or seizure",
+      "Headache with exertion, sex, or cough, or waking from sleep",
+      "Anticoagulants, recent head injury, alcohol, and new medications",
+      "Exam: consciousness, pupils, focal deficit, non-blanching rash, red eye with a fixed dilated pupil"
+     ]
+    },
+    {
+     "title": "Investigations that drive the decision",
+     "items": [
+      "CT head without contrast for any red flag; CT angiography/venography if hemorrhage or venous thrombosis is suspected",
+      "Lumbar puncture after excluding contraindications if meningitis is suspected, or hemorrhage with a negative CT",
+      "ESR and CRP if temporal arteritis is suspected over age 50",
+      "Carboxyhemoglobin level if carbon monoxide is suspected",
+      "Urinalysis and protein in a pregnant patient with hypertension",
+      "Non-contrast head CT sensitivity for SAH is highest within the first 6 hours; if suspicion persists after a negative CT, lumbar puncture or CTA decides",
+      "Lumbar puncture contraindications: papilledema, focal neurological deficit, coagulopathy, or depressed consciousness ? image first"
+     ]
+    },
+    {
+     "title": "Management",
+     "items": [
+      "Meningitis: broad-spectrum antibiotics and dexamethasone before lumbar puncture if delay is expected",
+      "Subarachnoid hemorrhage: urgent neurosurgery consult, blood-pressure control, reverse anticoagulation, nimodipine per protocol",
+      "Confirmed migraine: antiemetic such as metoclopramide and a triptan if no contraindications",
+      "Temporal arteritis with visual symptoms: immediate steroids before biopsy",
+      "Eclampsia: IV magnesium, blood-pressure control, and urgent obstetric consult"
+     ]
+    },
+    {
+     "title": "Disposition",
+     "items": [
+      "Admit: any red flag, abnormal neurological exam, or a first severe unexplained headache",
+      "Discharge: a known primary headache in its usual pattern, normal exam, and explicit return advice",
+      "Document the red-flag questions, eye exam, and blood pressure before discharge"
+     ]
+    },
+    {
+     "title": "Common pitfalls",
+     "items": [
+      "A late negative CT does not exclude subarachnoid hemorrhage as strongly as an early one",
+      "High blood pressure is usually the result of pain, not its cause ? do not treat it and discharge",
+      "A first severe headache in a lifetime is not migraine until dangerous causes are excluded",
+      "Delaying antibiotics while waiting for lumbar puncture is a fatal error in meningitis",
+      "A painful red eye with headache and nausea may be acute glaucoma, not migraine"
+     ]
+    },
+    {
+     "title": "Safety & governance",
+     "items": [
+      "Maximum doses and age-specific cutoffs apply where adult and pediatric pathways overlap ? check weight and age before every dose",
+      "Caution in renal impairment, pregnancy/lactation, and with interacting drugs",
+      "Follow local clinical pharmacy, blood bank, and poison control protocols before publication and in practice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Child Fever",
+   "subtitle": "Sepsis ? meningitis ? UTI",
+   "source": "Harriet Lane ? Surviving Sepsis Children",
+   "status": "Reviewed and approved 2026-12",
+   "keywords": "child fever infant sepsis pediatric baby حرارة طفل سخونية رضيع",
+   "icon": "fever",
+   "iconColor": "#F48EC4",
+   "iconBackground": "#26F472B6",
+   "sections": [
+    {
+     "title": "Can't miss",
+     "items": [
+      "Sepsis and septic shock",
+      "Meningitis",
+      "Urinary tract infection in an infant",
+      "Non-blanching purpuric rash",
+      "Kawasaki disease",
+      "Severe dehydration or septic arthritis"
+     ]
+    },
+    {
+     "title": "First 10 minutes",
+     "items": [
+      "ABCDE and the pediatric assessment triangle: appearance, breathing, circulation",
+      "Age under 3 months with fever: full workup and usually admission",
+      "Glucose, capillary refill time, pulse, and respiratory rate",
+      "Systematic source hunt: ears, chest, urine, skin, joints, abdomen",
+      "Ask about immunizations and the last antipyretic dose",
+      "Infant pathways differ: under 28 days means full workup and admission; 1?3 months is risk-stratified by appearance, urinalysis, and inflammatory markers"
+     ]
+    },
+    {
+     "title": "History & exam that change the decision",
+     "items": [
+      "Age in days for an infant; duration and peak of fever",
+      "Feeding, activity, crying, sleep, and number of wet diapers",
+      "Rash, cough, breathlessness, vomiting, diarrhea, ear or joint pain",
+      "Sick contacts, recent travel, and recent antibiotics",
+      "Immunizations complete or incomplete; chronic disease or immunodeficiency",
+      "Exam: alertness and interaction, fontanelle, rash with glass test, chest, abdomen, joints"
+     ]
+    },
+    {
+     "title": "Investigations that drive the decision",
+     "items": [
+      "Urinalysis and culture before antibiotics, especially under age 2 with no source",
+      "CBC, CRP, and blood culture according to age and appearance",
+      "Lumbar puncture for a toxic-looking infant, meningeal signs, or very young age",
+      "Chest X-ray for respiratory signs or low saturation",
+      "Stool studies and cultures according to the suspected source"
+     ]
+    },
+    {
+     "title": "Management",
+     "items": [
+      "Paracetamol 15 mg/kg for comfort, not for the temperature number; ibuprofen 10 mg/kg over 6 months with good hydration",
+      "Suspected sepsis: antibiotics within an hour after cultures; investigations must not delay them",
+      "Fluids 10 mL/kg with re-assessment after each bolus in shock",
+      "Oxygen for low saturation or increased work of breathing",
+      "Treat the source ? urine, chest, ear, or skin ? with weight-based doses",
+      "Fluid bolus in septic shock: 10?20 mL/kg with reassessment after each bolus, up to 40?60 mL/kg in the first hour"
+     ]
+    },
+    {
+     "title": "Disposition",
+     "items": [
+      "Admit: under 3 months, toxic appearance, dehydration, purpuric rash, or a source needing IV therapy",
+      "Discharge: an older, alert, interactive child with a minor source or no red flags, and parents able to follow up",
+      "Written return advice: lethargy, non-blanching rash, reduced urine, or breathlessness"
+     ]
+    },
+    {
+     "title": "Common pitfalls",
+     "items": [
+      "Fever height alone does not measure danger; appearance matters more",
+      "Response of fever to an antipyretic does not exclude serious infection",
+      "Parental concern is a sign to respect and document",
+      "Incomplete immunizations raise the probability of invasive infection",
+      "Do not forget urine as a silent source in infants",
+      "Avoid ibuprofen in severe dehydration or impaired renal perfusion"
+     ]
+    },
+    {
+     "title": "Safety & governance",
+     "items": [
+      "Maximum doses and age-specific cutoffs apply where adult and pediatric pathways overlap ? check weight and age before every dose",
+      "Caution in renal impairment, pregnancy/lactation, and with interacting drugs",
+      "Follow local clinical pharmacy, blood bank, and poison control protocols before publication and in practice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Trauma",
+   "subtitle": "ATLS ? hemorrhage control",
+   "source": "ATLS ? Tintinalli",
+   "status": "Reviewed and approved 2026-12",
+   "keywords": "trauma injury atls bleeding hemorrhage accident إصابة حادث نزيف كسر",
+   "icon": "trauma",
+   "iconColor": "#FB6F73",
+   "iconBackground": "#26E5484D",
+   "sections": [
+    {
+     "title": "Can't miss",
+     "items": [
+      "Uncontrolled external or internal bleeding",
+      "Airway obstruction or hypoxia",
+      "Tension pneumothorax or hemothorax",
+      "Brain injury with raised intracranial pressure",
+      "Pelvic fracture with hemorrhagic shock",
+      "Spinal injury with neurogenic shock"
+     ]
+    },
+    {
+     "title": "First 10 minutes",
+     "items": [
+      "xABCDE in ATLS order: catastrophic bleeding first ? direct pressure, tourniquet, or wound packing",
+      "Airway, oxygen, chest exam, and seal an open chest wound",
+      "Pelvic binder for suspected pelvic fracture with instability",
+      "Tranexamic acid 1 g IV within 3 hours of injury",
+      "Two large-bore IV lines or intraosseous access; early blood instead of large-volume fluids",
+      "Warm the patient and prevent hypothermia from the first minute",
+      "Pelvic binder: apply at the greater trochanters for suspected pelvic fracture with instability or shock; do not remove until imaging and specialist review"
+     ]
+    },
+    {
+     "title": "History & exam that change the decision",
+     "items": [
+      "Mechanism: speed, ejection, rollover, death at scene, fall from height",
+      "Time of injury, estimated blood loss at scene, and prehospital treatments",
+      "Anticoagulants, allergies, tetanus, and last meal",
+      "Pain and its sites; new numbness or weakness",
+      "Previous injuries and heart or lung disease",
+      "Exam: complete primary survey, pupils and GCS, chest, pelvis, long bones, back and both sides"
+     ]
+    },
+    {
+     "title": "Investigations that drive the decision",
+     "items": [
+      "eFAST at the bedside and chest/pelvis X-ray in the resuscitation bay",
+      "Blood gas, lactate, base deficit, group and crossmatch, and calcium",
+      "Whole-body CT only for the stable high-risk patient; the unstable patient does not enter the tunnel of death",
+      "Serial hemoglobin and coagulation during massive transfusion"
+     ]
+    },
+    {
+     "title": "Management",
+     "items": [
+      "Early balanced transfusion with plasma and platelets in near-equal ratio per massive-hemorrhage protocol",
+      "Calcium with transfusion; correct acidosis, hypothermia, and coagulopathy",
+      "Permissive hypotension until surgical control ? except with brain injury, where cerebral perfusion is protected",
+      "Antibiotics and tetanus for open wounds and open fractures; splinting and analgesia",
+      "Early activation: general surgery, orthopedics, neurosurgery, and interventional radiology as the injury demands",
+      "Permissive hypotension is contraindicated in traumatic brain injury: protect cerebral perfusion pressure",
+      "During massive transfusion: calcium with blood products, active warming, and coagulation monitoring (viscoelastic testing where available)"
+     ]
+    },
+    {
+     "title": "Disposition",
+     "items": [
+      "Theater, interventional radiology, or ICU for the unstable or bleeding patient",
+      "Early transfer to a trauma center if beyond local capability; a full workup must not delay it",
+      "Observation and a complete secondary survey before any discharge",
+      "Transfer early to a trauma center if injuries exceed local capability; transfusion and TXA within 3 hours must not wait for transfer"
+     ]
+    },
+    {
+     "title": "Common pitfalls",
+     "items": [
+      "A young patient can lose a lot of blood before the blood pressure falls",
+      "Hidden injuries: back, axilla, perineum, and a scalp that bleeds heavily",
+      "One episode of hypoxia or hypotension worsens secondary brain injury",
+      "CT for an unstable patient is a fatal delay to hemorrhage control",
+      "Forgetting tranexamic acid, warming, or calcium in massive bleeding"
+     ]
+    },
+    {
+     "title": "Safety & governance",
+     "items": [
+      "Maximum doses and age-specific cutoffs apply where adult and pediatric pathways overlap ? check weight and age before every dose",
+      "Caution in renal impairment, pregnancy/lactation, and with interacting drugs",
+      "Follow local clinical pharmacy, blood bank, and poison control protocols before publication and in practice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Poisoning",
+   "subtitle": "Overdose ? antidotes ? toxidromes",
+   "source": "Goldfrank Toxicology",
+   "status": "Reviewed and approved 2026-12",
+   "keywords": "poisoning overdose antidote toxicology toxidrome تسمم سم جرعة زائدة",
+   "icon": "poison",
+   "iconColor": "#2DD4BF",
+   "iconBackground": "#242DD4BF",
+   "sections": [
+    {
+     "title": "Can't miss",
+     "items": [
+      "Respiratory depression from opioids or sedatives",
+      "Arrhythmia from tricyclic antidepressants or beta-/calcium-channel blockers",
+      "Paracetamol: silent at first, then liver failure",
+      "Organophosphate pesticides",
+      "Carbon monoxide and toxic alcohols"
+     ]
+    },
+    {
+     "title": "First 10 minutes",
+     "items": [
+      "ABCDE, immediate glucose for any altered consciousness, temperature, and ECG",
+      "Agent, amount, and time, plus co-ingestants; call the poison center early",
+      "Naloxone for suspected opioid with respiratory depression, titrated to breathing, not full alertness",
+      "Benzodiazepine for toxic agitation or seizure; avoid phenytoin in toxic seizures",
+      "Never induce vomiting, and no activated charcoal with an unprotected airway",
+      "Coordinate early with the local poison control center for antidote dosing and observation duration"
+     ]
+    },
+    {
+     "title": "History & exam that change the decision",
+     "items": [
+      "What, when, and how much; intentional or accidental; empty packets or witnesses",
+      "Available household medications, alcohol, and co-ingested substances",
+      "Symptoms: vomiting, sweating, palpitations, seizure, vision changes",
+      "Psychiatric history, previous attempts, and a safety plan after medical stabilization",
+      "Exam: toxidrome from pupils, skin, bowel sounds, temperature, and consciousness"
+     ]
+    },
+    {
+     "title": "Investigations that drive the decision",
+     "items": [
+      "ECG: QRS width, QT length, rate, and rhythm",
+      "Blood gas, electrolytes, anion gap, and osmolality as needed",
+      "Paracetamol level 4 hours after ingestion in every intentional overdose",
+      "Targeted levels: salicylates, lithium, digoxin, valproate, carbamazepine",
+      "Liver and renal function and coagulation for agents that affect them"
+     ]
+    },
+    {
+     "title": "Management",
+     "items": [
+      "Activated charcoal within an hour if the agent adsorbs and the airway is protected",
+      "N-acetylcysteine by the paracetamol nomogram; do not wait for symptoms",
+      "Sodium bicarbonate for tricyclic toxicity with a wide QRS",
+      "High-dose insulin with glucose for beta-/calcium-channel blocker shock, per poison center",
+      "Targeted antidotes: atropine and pralidoxime for organophosphates, fomepizole for toxic alcohols, hydroxocobalamin for cyanide",
+      "Dialysis for indications such as lithium, salicylates, toxic alcohols, and severe acidosis",
+      "Activated charcoal: generally within 1 hour of ingestion, adsorbable agents only, protected airway",
+      "Sodium bicarbonate for TCA toxicity: monitor QRS/QT, target serum alkalinization per poison center, watch potassium"
+     ]
+    },
+    {
+     "title": "Disposition",
+     "items": [
+      "ICU: threatened airway, instability, or a continuous antidote infusion",
+      "Observation duration set by the agent, especially modified-release preparations",
+      "Psychiatric assessment and safety plan after medical clearance in intentional overdose"
+     ]
+    },
+    {
+     "title": "Common pitfalls",
+     "items": [
+      "Modified-release preparations deteriorate late after apparent improvement",
+      "Co-ingested paracetamol gets forgotten: always measure it in intentional overdose",
+      "Flumazenil can precipitate seizures: generally avoid it",
+      "Normal initial tests do not mean early discharge is safe",
+      "Antidotes never replace ABCDE and the poison center"
+     ]
+    },
+    {
+     "title": "Safety & governance",
+     "items": [
+      "Maximum doses and age-specific cutoffs apply where adult and pediatric pathways overlap ? check weight and age before every dose",
+      "Caution in renal impairment, pregnancy/lactation, and with interacting drugs",
+      "Follow local clinical pharmacy, blood bank, and poison control protocols before publication and in practice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Syncope",
+   "subtitle": "Cardiac vs vasovagal",
+   "source": "Tintinalli ? ESC Syncope",
+   "status": "Reviewed and approved 2026-12",
+   "keywords": "syncope faint collapse vasovagal إغماء دوخة فقدان وعي",
+   "icon": "faint",
+   "iconColor": "#7DB4FB",
+   "iconBackground": "#2660A5FA",
+   "sections": [
+    {
+     "title": "Can't miss",
+     "items": [
+      "Brady- or tachyarrhythmia",
+      "Structural disease: aortic stenosis or hypertrophic cardiomyopathy",
+      "Pulmonary embolism",
+      "Internal bleeding or ectopic pregnancy",
+      "Aortic dissection or subarachnoid hemorrhage in disguise"
+     ]
+    },
+    {
+     "title": "First 10 minutes",
+     "items": [
+      "Immediate ECG: the single most important test in syncope",
+      "Lie flat, legs raised; vital signs, lying and standing blood pressure, and glucose",
+      "Monitor and IV access for any red flag",
+      "Get the witness account before the details scatter"
+     ]
+    },
+    {
+     "title": "History & exam that change the decision",
+     "items": [
+      "Prodrome of nausea, sweating, pallor, and tunnel vision points to vasovagal",
+      "Syncope on exertion, while supine, or without prodrome points to cardiac",
+      "Palpitations, chest pain, or breathlessness before the fall",
+      "Triggers: prolonged standing, pain, fear, micturition, or cough",
+      "Antihypertensives, diuretics, and QT-prolonging drugs; family history of sudden death",
+      "Exam: heart murmur, pulse, blood pressure, signs of bleeding, neurological exam",
+      "Risk stratification: family history of sudden cardiac death, exertional or supine syncope, and high-risk ECG findings (long QT, Brugada, WPW, bifascicular block, ischemia)"
+     ]
+    },
+    {
+     "title": "Investigations that drive the decision",
+     "items": [
+      "Hemoglobin and pregnancy test as needed",
+      "Troponin and BNP selectively, not routinely for everyone",
+      "Continuous monitoring for an abnormal ECG or exertional syncope",
+      "Echocardiogram for a murmur, abnormal ECG, or suspected structural disease",
+      "CT head only for injury or neurological signs, not routinely",
+      "Routine labs are limited: pregnancy test and hemoglobin are context-driven; postural BP alone does not diagnose the cause"
+     ]
+    },
+    {
+     "title": "Management",
+     "items": [
+      "Treat the cause first: bleeding, arrhythmia, or dehydration",
+      "Fluids for clear volume depletion; review antihypertensive medications",
+      "Atropine or temporary pacing for symptomatic bradycardia, with cardiology consult",
+      "Driving and occupational safety advice according to cause and local law"
+     ]
+    },
+    {
+     "title": "Disposition",
+     "items": [
+      "Admit with monitoring: abnormal ECG, exertional or prodrome-free syncope, heart disease, or high age/risk",
+      "Discharge: typical vasovagal syncope in a healthy young patient with a normal ECG and follow-up arranged",
+      "Document the ECG, witness account, and red flags excluded",
+      "Continuous cardiac monitoring for abnormal ECG, exertional syncope, structural heart disease, or high-risk features"
+     ]
+    },
+    {
+     "title": "Common pitfalls",
+     "items": [
+      "Brief jerking movements are common in syncope and do not mean epilepsy",
+      "Syncope while supine or on exertion is cardiac until proven otherwise",
+      "Abnormal postural blood pressure alone does not explain every syncope",
+      "Forgetting the pregnancy test or hemoglobin in occult bleeding",
+      "Discharge without an ECG is an unforgivable error"
+     ]
+    },
+    {
+     "title": "Safety & governance",
+     "items": [
+      "Maximum doses and age-specific cutoffs apply where adult and pediatric pathways overlap ? check weight and age before every dose",
+      "Caution in renal impairment, pregnancy/lactation, and with interacting drugs",
+      "Follow local clinical pharmacy, blood bank, and poison control protocols before publication and in practice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Seizure",
+   "subtitle": "Status epilepticus ? eclampsia",
+   "source": "Tintinalli ? Rosen ? Neurocritical Care Status Epilepticus",
+   "status": "Reviewed and approved 2026-12",
+   "keywords": "seizure epilepsy status epilepticus eclampsia fit تشنج صرع نوبة",
+   "icon": "seizure",
+   "iconColor": "#F5B544",
+   "iconBackground": "#26F5B544",
+   "sections": [
+    {
+     "title": "Can't miss",
+     "items": [
+      "Status epilepticus lasting over 5 minutes",
+      "Hypoglycemia or severe hyponatremia",
+      "Meningitis or encephalitis",
+      "Intracranial hemorrhage or stroke",
+      "Eclampsia in pregnancy or postpartum",
+      "Alcohol or benzodiazepine withdrawal, or poisoning"
+     ]
+    },
+    {
+     "title": "First 10 minutes",
+     "items": [
+      "Protect the airway, recovery position, oxygen, suction as needed, and time the seizure",
+      "Immediate glucose, temperature, and blood pressure; pregnancy test as needed",
+      "Seizure continuing at 5 minutes: lorazepam 0.1 mg/kg IV (max 4 mg), or IM/buccal midazolam without IV access",
+      "Repeat the benzodiazepine once if it continues, and prepare second-line therapy without delay",
+      "Nothing in the mouth and no restraining the limbs"
+     ]
+    },
+    {
+     "title": "History & exam that change the decision",
+     "items": [
+      "Duration, movement type, loss of consciousness, lateral tongue bite, incontinence",
+      "Known epilepsy, medications, adherence, last dose, and triggers: sleep deprivation, infection, alcohol",
+      "Fever, headache, neck stiffness, head injury, and anticoagulants",
+      "Pregnancy or recent delivery with hypertension",
+      "Alcohol or sedative withdrawal and stimulant use",
+      "Exam: consciousness, focal deficit, injuries, rash, blood pressure, temperature"
+     ]
+    },
+    {
+     "title": "Investigations that drive the decision",
+     "items": [
+      "Glucose, sodium, calcium, magnesium, and renal function",
+      "Antiepileptic drug levels if adherent or toxicity is suspected",
+      "CT head for a first seizure, persistent deficit, injury, anticoagulation, or failure to regain consciousness",
+      "Lumbar puncture if meningitis is suspected, after stabilization and excluding contraindications",
+      "EEG later, and urgently if non-convulsive status is suspected"
+     ]
+    },
+    {
+     "title": "Management",
+     "items": [
+      "Second line if it continues: levetiracetam 60 mg/kg (max 4500 mg), valproate, or phenytoin per protocol",
+      "Refractory status: ICU, continuous anesthesia, and EEG monitoring",
+      "Eclampsia: magnesium 4 g IV and urgent obstetric consult",
+      "Thiamine before glucose if malnutrition or alcohol use is suspected",
+      "Treat the cause ? sodium, infection, or withdrawal ? and avoid phenytoin in toxic or withdrawal seizures",
+      "Second-line maximum doses and rates: levetiracetam 60 mg/kg (max 4500 mg) IV over 15 minutes; valproate and phenytoin per protocol with rate limits",
+      "Eclampsia: IV magnesium sulfate loading then infusion per protocol, blood-pressure control, urgent obstetric consultation"
+     ]
+    },
+    {
+     "title": "Disposition",
+     "items": [
+      "Admit: first seizure, status epilepticus, failure to return to baseline, or a cause needing treatment",
+      "Discharge: known epilepsy back to baseline, trigger treated, follow-up and medication plan clear",
+      "Driving, swimming, and heights safety advice documented before discharge"
+     ]
+    },
+    {
+     "title": "Common pitfalls",
+     "items": [
+      "Postictal Todd paresis can mimic stroke; time and imaging decide",
+      "Failure to wake after movements stop may be non-convulsive status",
+      "An under-dosed benzodiazepine is a common reason status continues",
+      "Glucose and pregnancy are two checks never to forget",
+      "A functional seizure diagnosis needs caution and exclusion, not a quick impression",
+      "Monitor respiration closely after benzodiazepine administration; be ready to support the airway"
+     ]
+    },
+    {
+     "title": "Safety & governance",
+     "items": [
+      "Maximum doses and age-specific cutoffs apply where adult and pediatric pathways overlap ? check weight and age before every dose",
+      "Caution in renal impairment, pregnancy/lactation, and with interacting drugs",
+      "Follow local clinical pharmacy, blood bank, and poison control protocols before publication and in practice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "GI Bleeding",
+   "subtitle": "Upper & lower ? varices",
+   "source": "Tintinalli ? Rosen ? ESGE / ACG GI Bleeding",
+   "status": "Reviewed and approved 2026-12",
+   "keywords": "gi bleeding hematemesis melena varices ulcer blood نزيف معدة قيء دم براز دم",
+   "icon": "bleed",
+   "iconColor": "#FB6F73",
+   "iconBackground": "#26E5484D",
+   "sections": [
+    {
+     "title": "Can't miss",
+     "items": [
+      "Hemorrhagic shock",
+      "Bleeding esophageal varices in cirrhosis",
+      "Bleeding ulcer with a visible vessel",
+      "Bleeding on anticoagulants or antiplatelets",
+      "Aortoenteric fistula after previous aortic surgery"
+     ]
+    },
+    {
+     "title": "First 10 minutes",
+     "items": [
+      "Two large-bore IV lines, group and crossmatch from the first minute",
+      "Shock assessment: pulse, blood pressure, consciousness, lactate, urine output",
+      "Nil by mouth and IV proton-pump inhibitor if an upper source is suspected",
+      "Glasgow-Blatchford score to support admission and endoscopy decisions",
+      "Reverse anticoagulation in life-threatening bleeding, according to the agent"
+     ]
+    },
+    {
+     "title": "History & exam that change the decision",
+     "items": [
+      "Hematemesis or coffee-ground vomit, melena or hematochezia; amount and timing",
+      "NSAIDs, alcohol, cirrhosis, previous ulcer or varices",
+      "Anticoagulants and antiplatelets, and the last dose",
+      "Dizziness, syncope, chest pain, or breathlessness with the bleeding",
+      "Previous aortic surgery or recent endoscopy",
+      "Exam: shock signs, chronic liver disease, abdomen, and rectal exam for stool color"
+     ]
+    },
+    {
+     "title": "Investigations that drive the decision",
+     "items": [
+      "Serial CBC: the first may be normal before hemodilution",
+      "Urea, creatinine, liver function, coagulation, and lactate",
+      "ECG in older adults, chest pain, or shock",
+      "Upper endoscopy within 24 hours, sooner after resuscitation if unstable or variceal",
+      "CT angiography for brisk unstable lower bleeding or failed endoscopy"
+     ]
+    },
+    {
+     "title": "Management",
+     "items": [
+      "Restrictive transfusion targeting hemoglobin around 70 g/L, higher with ischemic heart disease",
+      "Suspected varices: octreotide, prophylactic antibiotics, and urgent banding endoscopy after resuscitation",
+      "Ulcer: endoscopic hemostasis, then high-dose proton-pump inhibitor",
+      "Failed endoscopy: interventional radiology or surgery without delay",
+      "Targeted correction of coagulopathy and platelets; calcium during massive transfusion",
+      "Anticoagulant reversal by agent: warfarin ? vitamin K plus PCC; DOACs ? specific reversal agent or PCC per local protocol",
+      "Urgent endoscopy timing follows hemodynamic stabilization after resuscitation; resuscitate first, scope second"
+     ]
+    },
+    {
+     "title": "Disposition",
+     "items": [
+      "High-dependency or ICU care: instability, varices, or serious comorbidity",
+      "Discharge only with: very low Blatchford score, stability, outpatient endoscopy arranged, and return advice",
+      "Admit for observation with falling hemoglobin, ongoing bleeding, or anticoagulation"
+     ]
+    },
+    {
+     "title": "Common pitfalls",
+     "items": [
+      "A normal first hemoglobin does not exclude a large recent bleed",
+      "Brisk hematochezia may come from a fast upper source",
+      "Over-transfusion in varices raises portal pressure and worsens bleeding",
+      "Tranexamic acid is not routinely recommended in GI bleeding",
+      "Delaying resuscitation while waiting for endoscopy reverses the priorities",
+      "Tranexamic acid is not routinely recommended in GI bleeding (HALT-IT)"
+     ]
+    },
+    {
+     "title": "Safety & governance",
+     "items": [
+      "Maximum doses and age-specific cutoffs apply where adult and pediatric pathways overlap ? check weight and age before every dose",
+      "Caution in renal impairment, pregnancy/lactation, and with interacting drugs",
+      "Follow local clinical pharmacy, blood bank, and poison control protocols before publication and in practice"
+     ]
+    }
+   ]
+  }
+ ],
+ "doseCategories": [
+  {
+   "id": "all",
+   "label": "All"
+  },
+  {
+   "id": "resus",
+   "label": "Resuscitation"
+  },
+  {
+   "id": "rsi",
+   "label": "RSI"
+  },
+  {
+   "id": "common",
+   "label": "Common"
+  },
+  {
+   "id": "antidotes",
+   "label": "Antidotes"
+  },
+  {
+   "id": "cardio",
+   "label": "Cardio / infusions"
+  }
+ ],
+ "doses": [
+  {
+   "category": "resus",
+   "name": "Adrenaline — cardiac arrest",
+   "subtitle": "IV / IO",
+   "keywords": "adrenaline epinephrine arrest cpr",
+   "source": "AHA ACLS / PALS",
+   "unit": "mg",
+   "child": {
+    "perKg": 0.01,
+    "cap": 1,
+    "decimals": 2,
+    "note": "0.01 mg/kg · 0.1 mL/kg of 0.1 mg/mL · every 3–5 min"
+   },
+   "adult": {
+    "fixed": "1",
+    "note": "Fixed adult dose · every 3–5 min"
+   },
+   "status": "approved"
+  },
+  {
+   "category": "resus",
+   "name": "Shock energy — first",
+   "subtitle": "Defibrillation",
+   "keywords": "defibrillation shock joules vf",
+   "source": "AHA ACLS / PALS",
+   "unit": "J",
+   "child": {
+    "perKg": 2,
+    "note": "2 J/kg first, then 4 J/kg"
+   },
+   "adult": {
+    "fixed": "200",
+    "note": "Biphasic · per device recommendation (120–200)"
+   },
+   "status": "approved"
+  },
+  {
+   "category": "resus",
+   "name": "Amiodarone — refractory VF",
+   "subtitle": "IV",
+   "keywords": "amiodarone vf arrest",
+   "source": "AHA ACLS / PALS",
+   "unit": "mg",
+   "child": {
+    "perKg": 5,
+    "cap": 300,
+    "note": "5 mg/kg · max 300 mg"
+   },
+   "adult": {
+    "fixed": "300",
+    "note": "Adult: 300 mg, then 150 mg"
+   },
+   "warnings": [
+    "Hypotension, bradycardia; interacts with warfarin/digoxin; caution thyroid/liver disease."
+   ],
+   "status": "approved"
+  },
+  {
+   "category": "resus",
+   "name": "Adenosine — SVT",
+   "subtitle": "IV rapid push",
+   "keywords": "adenosine svt tachycardia",
+   "source": "AHA ACLS / PALS",
+   "unit": "mg",
+   "child": {
+    "perKg": 0.1,
+    "cap": 6,
+    "decimals": 1,
+    "note": "0.1 mg/kg first (max 6), then 0.2 mg/kg (max 12) · rapid push"
+   },
+   "adult": {
+    "fixed": "6",
+    "note": "Adult: 6 mg rapid push, then 12 mg"
+   },
+   "warnings": [
+    "Avoid/caution in asthma (bronchospasm); interacts with caffeine/theophylline and dipyridamole."
+   ],
+   "status": "approved"
+  },
+  {
+   "category": "resus",
+   "name": "Fluid bolus — shock",
+   "subtitle": "Balanced crystalloid",
+   "keywords": "fluid bolus saline shock sepsis",
+   "source": "Surviving Sepsis",
+   "unit": "mL",
+   "all": {
+    "perKg": 10,
+    "note": "10 mL/kg balanced crystalloid · re-assess after each bolus"
+   },
+   "warnings": [
+    "Reassess for overload — caution heart failure, renal failure."
+   ],
+   "status": "approved"
+  },
+  {
+   "category": "resus",
+   "name": "Dextrose 10% — hypoglycemia",
+   "subtitle": "IV",
+   "keywords": "dextrose glucose hypoglycemia sugar",
+   "source": "Harriet Lane",
+   "unit": "mL",
+   "all": {
+    "perKg": 5,
+    "cap": 250,
+    "note": "5 mL/kg (0.5 g/kg) IV"
+   },
+   "status": "approved"
+  },
+  {
+   "category": "rsi",
+   "name": "Ketamine — RSI induction",
+   "subtitle": "IV",
+   "keywords": "ketamine rsi intubation induction",
+   "source": "Tintinalli · Lexicomp",
+   "unit": "mg",
+   "all": {
+    "perKg": 1.5,
+    "note": "1–2 mg/kg · shown at 1.5 mg/kg"
+   },
+   "warnings": [
+    "Caution: raised intracranial pressure concerns are debated; laryngospasm, hypersalivation; emergence reactions."
+   ],
+   "status": "approved"
+  },
+  {
+   "category": "rsi",
+   "name": "Rocuronium — RSI",
+   "subtitle": "IV",
+   "keywords": "rocuronium rsi paralysis intubation",
+   "source": "Tintinalli · Lexicomp",
+   "unit": "mg",
+   "all": {
+    "perKg": 1.2,
+    "note": "1.2 mg/kg for rapid sequence intubation"
+   },
+   "status": "approved"
+  },
+  {
+   "category": "rsi",
+   "name": "Etomidate — induction",
+   "subtitle": "IV",
+   "keywords": "etomidate rsi induction intubation",
+   "source": "Tintinalli · Lexicomp",
+   "unit": "mg",
+   "all": {
+    "perKg": 0.3,
+    "note": "0.3 mg/kg"
+   },
+   "warnings": [
+    "Adrenal suppression after single dose — caution in septic shock; myoclonus."
+   ],
+   "status": "approved"
+  },
+  {
+   "category": "rsi",
+   "name": "Fentanyl — pre-induction",
+   "subtitle": "IV",
+   "keywords": "fentanyl rsi premedication",
+   "source": "Tintinalli · Lexicomp",
+   "unit": "mcg",
+   "all": {
+    "perKg": 1,
+    "note": "1–2 mcg/kg · shown at 1 · caution with hypotension"
+   },
+   "warnings": [
+    "Chest-wall rigidity with rapid high dose; respiratory depression; caution hypotension."
+   ],
+   "status": "approved"
+  },
+  {
+   "category": "rsi",
+   "name": "Succinylcholine — RSI",
+   "subtitle": "IV",
+   "keywords": "succinylcholine suxamethonium rsi paralysis",
+   "source": "Tintinalli · Lexicomp",
+   "unit": "mg",
+   "all": {
+    "perKg": 1.5,
+    "note": "1.5 mg/kg · avoid with old burns and hyperkalemia"
+   },
+   "warnings": [
+    "Avoid: hyperkalemia, old burns, crush injury, malignant hyperthermia history, neuromuscular disease."
+   ],
+   "status": "approved"
+  },
+  {
+   "category": "common",
+   "name": "Paracetamol",
+   "subtitle": "PO / IV",
+   "keywords": "paracetamol acetaminophen fever pain analgesia",
+   "source": "Harriet Lane · Lexicomp",
+   "unit": "mg",
+   "all": {
+    "perKg": 15,
+    "cap": 1000,
+    "note": "15 mg/kg · max 1 g per dose"
+   },
+   "warnings": [
+    "Hepatotoxicity in overdose / liver disease — check total daily dose from all sources."
+   ],
+   "status": "approved"
+  },
+  {
+   "category": "common",
+   "name": "Ibuprofen",
+   "subtitle": "PO",
+   "keywords": "ibuprofen nsaid pain fever",
+   "source": "Harriet Lane · Lexicomp",
+   "unit": "mg",
+   "all": {
+    "perKg": 10,
+    "cap": 400,
+    "note": "10 mg/kg · max 400 mg · avoid with dehydration or renal impairment"
+   },
+   "warnings": [
+    "Avoid in pregnancy (especially 3rd trimester), dehydration, renal impairment, GI bleeding risk."
+   ],
+   "status": "approved"
+  },
+  {
+   "category": "common",
+   "name": "Morphine",
+   "subtitle": "IV",
+   "keywords": "morphine opioid pain analgesia",
+   "source": "Lexicomp",
+   "unit": "mg",
+   "all": {
+    "perKg": 0.1,
+    "cap": 10,
+    "decimals": 1,
+    "note": "0.1 mg/kg · titrate in small doses, monitor breathing"
+   },
+   "warnings": [
+    "Respiratory depression — monitor breathing; caution in pregnancy/neonates and renal impairment (active metabolite)."
+   ],
+   "status": "approved"
+  },
+  {
+   "category": "common",
+   "name": "Ondansetron",
+   "subtitle": "IV",
+   "keywords": "ondansetron vomiting nausea antiemetic",
+   "source": "Lexicomp",
+   "unit": "mg",
+   "all": {
+    "perKg": 0.15,
+    "cap": 4,
+    "decimals": 1,
+    "note": "0.15 mg/kg · max 4 mg · mind QT prolongation"
+   },
+   "warnings": [
+    "QT prolongation — caution with other QT-prolonging drugs, hypokalemia, hypomagnesemia."
+   ],
+   "status": "approved"
+  },
+  {
+   "category": "resus",
+   "name": "Adrenaline IM — anaphylaxis",
+   "subtitle": "IM anterolateral thigh",
+   "keywords": "adrenaline epinephrine anaphylaxis im allergy",
+   "source": "Resuscitation Council / WAO",
+   "unit": "mg",
+   "child": {
+    "perKg": 0.01,
+    "cap": 0.5,
+    "decimals": 2,
+    "note": "0.01 mg/kg IM · max 0.5 mg · repeat every 5–15 min per response"
+   },
+   "adult": {
+    "fixed": "0.3–0.5",
+    "note": "Adult IM dose per weight/protocol · repeat every 5–15 min per response"
+   },
+   "status": "approved"
+  },
+  {
+   "category": "common",
+   "name": "Levetiracetam — status epilepticus",
+   "subtitle": "IV second line",
+   "keywords": "levetiracetam seizure status epilepticus second line",
+   "source": "Neurocritical Care · Lexicomp",
+   "unit": "mg",
+   "all": {
+    "perKg": 60,
+    "cap": 4500,
+    "note": "60 mg/kg IV over about 15 min · max 4500 mg"
+   },
+   "warnings": [
+    "Adjust in renal impairment."
+   ],
+   "status": "approved"
+  },
+  {
+   "category": "common",
+   "name": "Lorazepam — ongoing seizure",
+   "subtitle": "IV",
+   "keywords": "lorazepam seizure status epilepticus benzodiazepine",
+   "source": "Tintinalli · Lexicomp",
+   "unit": "mg",
+   "all": {
+    "perKg": 0.1,
+    "cap": 4,
+    "decimals": 1,
+    "note": "0.1 mg/kg · max 4 mg per dose"
+   },
+   "warnings": [
+    "Respiratory depression, especially with opioids/alcohol; caution pregnancy."
+   ],
+   "status": "approved"
+  },
+  {
+   "category": "antidotes",
+   "name": "Naloxone — opioid overdose",
+   "subtitle": "IV / IM / IN",
+   "keywords": "naloxone narcan opioid overdose نالوكسون أفيون مسودة",
+   "source": "Goldfrank · Lexicomp",
+   "unit": "mg",
+   "status": "draft — for review",
+   "warnings": [
+    "May precipitate acute withdrawal; short half-life — observe for re-sedation."
+   ],
+   "child": {
+    "perKg": 0.1,
+    "cap": 2,
+    "decimals": 2,
+    "note": "0.1 mg/kg IV/IM/IO, max 2 mg — titrate to breathing"
+   },
+   "adult": {
+    "fixed": "0.4–2",
+    "note": "Titrate to ventilation; infusion may be needed for long-acting opioids"
+   }
+  },
+  {
+   "category": "antidotes",
+   "name": "N-acetylcysteine — paracetamol",
+   "subtitle": "IV (per local protocol)",
+   "keywords": "nac acetylcysteine paracetamol overdose اسيتيل سيستين مسودة",
+   "source": "Goldfrank · Lexicomp",
+   "unit": "mg/kg",
+   "status": "draft — for review",
+   "warnings": [
+    "Anaphylactoid reactions — slow/stop infusion per protocol; dosing by weight bands and time since ingestion."
+   ],
+   "child": {
+    "fixed": "150",
+    "note": "Loading 150 mg/kg over 1 h, then per protocol (draft — verify local regimen)"
+   },
+   "adult": {
+    "fixed": "150",
+    "note": "Loading 150 mg/kg over 1 h, then per protocol (draft — verify local regimen)"
+   }
+  },
+  {
+   "category": "antidotes",
+   "name": "Sodium bicarbonate — TCA / QRS widening",
+   "subtitle": "IV",
+   "keywords": "bicarbonate tca tricyclic qrs بيكربونات مسودة",
+   "source": "Goldfrank",
+   "unit": "mEq/kg",
+   "status": "draft — for review",
+   "warnings": [
+    "Hypokalemia, hypernatremia, volume overload; monitor pH, potassium, QRS."
+   ],
+   "all": {
+    "perKg": 1,
+    "decimals": 1,
+    "note": "1–2 mEq/kg IV bolus for QRS widening; target pH 7.45–7.55, monitor K+"
+   }
+  },
+  {
+   "category": "antidotes",
+   "name": "Calcium gluconate — hyperkalemia / CCB",
+   "subtitle": "IV",
+   "keywords": "calcium gluconate hyperkalemia كالسيوم بوتاسيوم مسودة",
+   "source": "Tintinalli · Lexicomp",
+   "unit": "mg",
+   "status": "draft — for review",
+   "warnings": [
+    "Extravasation injury; caution digoxin toxicity (consult toxicology)."
+   ],
+   "child": {
+    "perKg": 60,
+    "cap": 3000,
+    "note": "60 mg/kg IV (0.6 mL/kg of 10%), max 3 g, slow IV with monitoring"
+   },
+   "adult": {
+    "fixed": "3000",
+    "note": "3 g IV over 10 min with cardiac monitoring; may repeat per ECG"
+   }
+  },
+  {
+   "category": "antidotes",
+   "name": "Glucagon — beta-blocker / hypoglycemia",
+   "subtitle": "IV / IM",
+   "keywords": "glucagon beta blocker جلوكاجون مسودة",
+   "source": "Goldfrank · Lexicomp",
+   "unit": "mg",
+   "status": "draft — for review",
+   "warnings": [
+    "Vomiting — protect airway; limited effect if glycogen depleted."
+   ],
+   "child": {
+    "perKg": 0.05,
+    "cap": 1,
+    "decimals": 2,
+    "note": "0.05 mg/kg IM/IV, max 1 mg (hypoglycemia)"
+   },
+   "adult": {
+    "fixed": "3–10",
+    "note": "Beta-blocker toxicity: 3–10 mg IV bolus then infusion per toxicology"
+   }
+  },
+  {
+   "category": "antidotes",
+   "name": "Flumazenil — benzodiazepine (selected cases)",
+   "subtitle": "IV",
+   "keywords": "flumazenil benzodiazepine فلومازينيل مسودة",
+   "source": "Goldfrank",
+   "unit": "mg",
+   "status": "draft — for review",
+   "warnings": [
+    "AVOID in chronic benzodiazepine use, TCA co-ingestion, seizure risk — may precipitate seizures. Toxicology consult first."
+   ],
+   "child": {
+    "perKg": 0.01,
+    "cap": 0.2,
+    "decimals": 2,
+    "note": "0.01 mg/kg IV, max 0.2 mg — only in selected cases"
+   },
+   "adult": {
+    "fixed": "0.2",
+    "note": "0.2 mg IV titrated — only in selected cases, toxicology consult"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Atropine — symptomatic bradycardia",
+   "subtitle": "IV",
+   "keywords": "atropine bradycardia أتروبين بطء قلب مسودة",
+   "source": "AHA ACLS / PALS",
+   "unit": "mg",
+   "status": "draft — for review",
+   "warnings": [
+    "May worsen ischemia by raising heart rate; ineffective in Mobitz II / third-degree block — prepare pacing."
+   ],
+   "child": {
+    "perKg": 0.02,
+    "cap": 0.5,
+    "decimals": 2,
+    "note": "0.02 mg/kg IV, min 0.1 mg, max 0.5 mg"
+   },
+   "adult": {
+    "fixed": "1",
+    "note": "1 mg IV every 3–5 min, max 3 mg"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Magnesium sulfate — severe asthma / eclampsia",
+   "subtitle": "IV",
+   "keywords": "magnesium asthma eclampsia مغنيسيوم ربو تسمم حمل مسودة",
+   "source": "Tintinalli · Lexicomp",
+   "unit": "g",
+   "status": "draft — for review",
+   "warnings": [
+    "Hypotension, respiratory depression in overdose/renal failure; monitor reflexes in eclampsia."
+   ],
+   "child": {
+    "perKg": 0.05,
+    "cap": 2,
+    "decimals": 2,
+    "note": "25–50 mg/kg IV over 20 min, max 2 g (severe asthma)"
+   },
+   "adult": {
+    "fixed": "2",
+    "note": "Severe asthma 2 g IV over 20 min; eclampsia 4–6 g loading per obstetric protocol"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Midazolam — seizure / sedation",
+   "subtitle": "IV / IM / buccal",
+   "keywords": "midazolam seizure sedation ميدازولام تشنج مسودة",
+   "source": "Tintinalli · Lexicomp",
+   "unit": "mg",
+   "status": "draft — for review",
+   "warnings": [
+    "Respiratory depression — monitor airway, especially with opioids."
+   ],
+   "child": {
+    "perKg": 0.15,
+    "cap": 10,
+    "decimals": 1,
+    "note": "0.15–0.2 mg/kg IM/buccal for seizure, max 10 mg"
+   },
+   "adult": {
+    "fixed": "5–10",
+    "note": "IM 10 mg for status epilepticus if no IV access; IV titrated for sedation"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Dexamethasone — croup / asthma",
+   "subtitle": "PO / IV / IM",
+   "keywords": "dexamethasone croup asthma ديكساميثازون مسودة",
+   "source": "Harriet Lane · Lexicomp",
+   "unit": "mg",
+   "status": "draft — for review",
+   "warnings": [
+    "Hyperglycemia; caution diabetes, hypertension, infection masking."
+   ],
+   "all": {
+    "perKg": 0.6,
+    "cap": 16,
+    "decimals": 1,
+    "note": "Croup 0.6 mg/kg, max 16 mg; asthma per protocol"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Salbutamol nebulizer — bronchospasm",
+   "subtitle": "Nebulized",
+   "keywords": "salbutamol albuterol asthma nebulizer سالبوتامول ربو بخاخ مسودة",
+   "source": "GINA · Lexicomp",
+   "unit": "mg",
+   "status": "draft — for review",
+   "warnings": [
+    "Tachycardia, tremor, hypokalemia, lactic acidosis with repeated doses."
+   ],
+   "child": {
+    "perKg": 0.15,
+    "cap": 5,
+    "decimals": 1,
+    "note": "0.15 mg/kg nebulized, min 2.5 mg, max 5 mg"
+   },
+   "adult": {
+    "fixed": "2.5–5",
+    "note": "2.5–5 mg nebulized, repeat per response"
+   }
+  },
+  {
+   "category": "cardio",
+   "name": "Nitroglycerin — ACS / pulmonary edema",
+   "subtitle": "SL / IV infusion",
+   "keywords": "nitroglycerin gtn acs edema نيتروجليسرين مسودة",
+   "source": "AHA · Lexicomp",
+   "unit": "mcg/min",
+   "status": "draft — for review",
+   "warnings": [
+    "Avoid: hypotension, RV infarction, recent PDE5 inhibitor (sildenafil etc.)."
+   ],
+   "child": {
+    "fixed": "—",
+    "note": "Pediatric infusion per specialist protocol only"
+   },
+   "adult": {
+    "fixed": "5–200",
+    "note": "SL 0.4 mg or IV infusion titrated to pain/BP (draft range)"
+   }
+  },
+  {
+   "category": "cardio",
+   "name": "Furosemide — acute pulmonary edema",
+   "subtitle": "IV",
+   "keywords": "furosemide edema heart failure فوروسيميد وذمة مسودة",
+   "source": "ESC · Lexicomp",
+   "unit": "mg",
+   "status": "draft — for review",
+   "warnings": [
+    "Hypokalemia, renal injury, ototoxicity with rapid high dose; caution sulfa allergy."
+   ],
+   "child": {
+    "perKg": 1,
+    "cap": 40,
+    "note": "0.5–1 mg/kg IV"
+   },
+   "adult": {
+    "fixed": "40–80",
+    "note": "40–80 mg IV (higher if chronic diuretic use) per response"
+   }
+  },
+  {
+   "category": "cardio",
+   "name": "Labetalol — hypertensive emergency",
+   "subtitle": "IV",
+   "keywords": "labetalol hypertension لابيتالول ضغط مسودة",
+   "source": "Tintinalli · Lexicomp",
+   "unit": "mg",
+   "status": "draft — for review",
+   "warnings": [
+    "Avoid: asthma, bradycardia, heart block, acute heart failure."
+   ],
+   "child": {
+    "perKg": 0.2,
+    "cap": 20,
+    "decimals": 1,
+    "note": "0.2–1 mg/kg IV, max 20 mg per dose"
+   },
+   "adult": {
+    "fixed": "10–20",
+    "note": "10–20 mg IV over 2 min, repeat/escalate per protocol"
+   }
+  },
+  {
+   "category": "cardio",
+   "name": "Noradrenaline (norepinephrine) infusion",
+   "subtitle": "IV infusion",
+   "keywords": "noradrenaline norepinephrine vasopressor نورأدرينالين صدمة مسودة",
+   "source": "Surviving Sepsis · Lexicomp",
+   "unit": "mcg/min",
+   "status": "draft — for review",
+   "warnings": [
+    "Extravasation necrosis; arrhythmia; titrate to MAP target, central access preferred."
+   ],
+   "child": {
+    "fixed": "0.05–0.1 mcg/kg/min",
+    "note": "Start low, titrate per protocol (draft)"
+   },
+   "adult": {
+    "fixed": "5–30",
+    "note": "Start ~5 mcg/min, titrate to MAP ≥65 (draft range, local protocol governs)"
+   }
+  },
+  {
+   "category": "common",
+   "name": "Insulin regular — hyperkalemia (with dextrose)",
+   "subtitle": "IV",
+   "keywords": "insulin hyperkalemia glucose إنسولين بوتاسيوم مسودة",
+   "source": "Tintinalli · Lexicomp",
+   "unit": "units",
+   "status": "draft — for review",
+   "warnings": [
+    "Hypoglycemia — give dextrose and monitor glucose for hours; monitor potassium."
+   ],
+   "child": {
+    "perKg": 0.1,
+    "cap": 10,
+    "decimals": 1,
+    "note": "0.1 unit/kg IV with dextrose, max 10 units"
+   },
+   "adult": {
+    "fixed": "10",
+    "note": "10 units IV with 25 g dextrose, monitor glucose/K+"
+   }
+  }
+ ],
+ "legacyDoses": [
+  {
+   "name": "Adrenaline IV (arrest)",
+   "note": "Every 3-5 min in arrest",
+   "child": {
+    "perKg": 0.01,
+    "suffix": " mg (0.01 mg/kg)"
+   },
+   "adult": {
+    "fixed": "1 mg"
+   }
+  },
+  {
+   "name": "Adrenaline IM (anaphylaxis)",
+   "note": "Repeat every 5-15 min by response",
+   "child": {
+    "perKg": 0.01,
+    "cap": 0.5,
+    "suffix": " mg (0.01 mg/kg, max 0.5)"
+   },
+   "adult": {
+    "fixed": "0.3-0.5 mg"
+   }
+  },
+  {
+   "name": "Defibrillation energy",
+   "note": "Escalate per protocol",
+   "child": {
+    "perKg": 4,
+    "suffix": " J (4 J/kg)"
+   },
+   "adult": {
+    "fixed": "120-200 J biphasic"
+   }
+  },
+  {
+   "name": "Lorazepam IV (seizure)",
+   "note": "Repeat once if seizure continues",
+   "all": {
+    "perKg": 0.1,
+    "cap": 4,
+    "suffix": " mg (0.1 mg/kg, max 4)"
+   }
+  },
+  {
+   "name": "Levetiracetam IV (status)",
+   "note": "Over 15 minutes",
+   "all": {
+    "perKg": 60,
+    "cap": 4500,
+    "suffix": " mg (60 mg/kg, max 4500)"
+   }
+  },
+  {
+   "name": "Paracetamol",
+   "note": "Every 4-6 h, max daily dose applies",
+   "all": {
+    "perKg": 15,
+    "cap": 1000,
+    "suffix": " mg (15 mg/kg, max 1 g)"
+   }
+  },
+  {
+   "name": "Ibuprofen",
+   "note": "Avoid in dehydration / renal impairment",
+   "all": {
+    "perKg": 10,
+    "cap": 400,
+    "suffix": " mg (10 mg/kg, max 400)",
+    "avoidBelowAge": 0.5,
+    "avoidText": "Avoid under 6 months"
+   }
+  },
+  {
+   "name": "Fluid bolus",
+   "note": "Reassess after each bolus",
+   "child": {
+    "perKg": 10,
+    "perKgHigh": 20,
+    "suffix": " mL (10-20 mL/kg)"
+   },
+   "adult": {
+    "fixed": "250-500 mL, reassess"
+   }
+  },
+  {
+   "name": "Magnesium IV (severe asthma)",
+   "note": "Severe asthma not responding",
+   "child": {
+    "perKg": 50,
+    "cap": 2000,
+    "suffix": " mg (50 mg/kg, max 2 g)"
+   },
+   "adult": {
+    "fixed": "2 g over 20 min"
+   }
+  },
+  {
+   "name": "Aspirin (ACS)",
+   "note": "If ACS suspected, no allergy",
+   "child": {
+    "fixed": "Not routine in children"
+   },
+   "adult": {
+    "fixed": "300 mg chewed"
+   }
+  },
+  {
+   "name": "Tranexamic acid (trauma)",
+   "note": "Within 3 hours of injury",
+   "child": {
+    "perKg": 15,
+    "cap": 1000,
+    "suffix": " mg (15 mg/kg, max 1 g)"
+   },
+   "adult": {
+    "fixed": "1 g IV"
+   }
+  },
+  {
+   "name": "Naloxone",
+   "note": "Titrate to breathing, not alertness",
+   "child": {
+    "perKg": 0.01,
+    "suffix": " mg IV titrated"
+   },
+   "adult": {
+    "fixed": "0.04-0.4 mg IV titrated"
+   }
+  }
+ ],
+ "calculators": [
+  {
+   "id": "news2",
+   "name": "NEWS2 — early warning",
+   "subtitle": "National Early Warning Score 2",
+   "keywords": "news2 early warning score vitals deterioration",
+   "fields": [
+    {
+     "key": "rr",
+     "label": "Respiratory rate /min",
+     "default": "16"
+    },
+    {
+     "key": "spo2",
+     "label": "Oxygen saturation %",
+     "default": "98"
+    },
+    {
+     "key": "sbp",
+     "label": "Systolic BP",
+     "default": "120"
+    },
+    {
+     "key": "hr",
+     "label": "Pulse /min",
+     "default": "80"
+    },
+    {
+     "key": "temp",
+     "label": "Temperature °C",
+     "default": "37"
+    },
+    {
+     "key": "o2",
+     "label": "Supplemental oxygen?",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "Room air"
+      },
+      {
+       "value": "2",
+       "label": "On oxygen"
+      }
+     ]
+    },
+    {
+     "key": "cons",
+     "label": "Consciousness",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "Alert"
+      },
+      {
+       "value": "3",
+       "label": "New confusion / voice / pain / unresponsive"
+      }
+     ]
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "gcs",
+   "name": "GCS — Glasgow Coma Scale",
+   "subtitle": "Eye · verbal · motor",
+   "keywords": "gcs glasgow coma consciousness head injury",
+   "fields": [
+    {
+     "key": "eye",
+     "label": "Eye opening",
+     "default": "4",
+     "options": [
+      {
+       "value": "4",
+       "label": "Spontaneous (4)"
+      },
+      {
+       "value": "3",
+       "label": "To speech (3)"
+      },
+      {
+       "value": "2",
+       "label": "To pain (2)"
+      },
+      {
+       "value": "1",
+       "label": "None (1)"
+      }
+     ]
+    },
+    {
+     "key": "verbal",
+     "label": "Verbal response",
+     "default": "5",
+     "options": [
+      {
+       "value": "5",
+       "label": "Orientated (5)"
+      },
+      {
+       "value": "4",
+       "label": "Confused (4)"
+      },
+      {
+       "value": "3",
+       "label": "Inappropriate words (3)"
+      },
+      {
+       "value": "2",
+       "label": "Sounds (2)"
+      },
+      {
+       "value": "1",
+       "label": "None (1)"
+      }
+     ]
+    },
+    {
+     "key": "motor",
+     "label": "Motor response",
+     "default": "6",
+     "options": [
+      {
+       "value": "6",
+       "label": "Obeys commands (6)"
+      },
+      {
+       "value": "5",
+       "label": "Localizes pain (5)"
+      },
+      {
+       "value": "4",
+       "label": "Withdrawal (4)"
+      },
+      {
+       "value": "3",
+       "label": "Abnormal flexion (3)"
+      },
+      {
+       "value": "2",
+       "label": "Extension (2)"
+      },
+      {
+       "value": "1",
+       "label": "None (1)"
+      }
+     ]
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "vitals",
+   "name": "Blood pressure & pulse — MAP, shock index",
+   "subtitle": "MAP · Shock Index",
+   "keywords": "map shock index mean arterial pressure hypotension",
+   "fields": [
+    {
+     "key": "sbp",
+     "label": "Systolic",
+     "default": "120"
+    },
+    {
+     "key": "dbp",
+     "label": "Diastolic",
+     "default": "80"
+    },
+    {
+     "key": "hr",
+     "label": "Pulse /min",
+     "default": "80"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "labs",
+   "name": "Anion gap & corrected sodium",
+   "subtitle": "Anion Gap · Corrected Na",
+   "keywords": "anion gap sodium corrected acidosis electrolytes",
+   "fields": [
+    {
+     "key": "na",
+     "label": "Sodium",
+     "default": "140"
+    },
+    {
+     "key": "cl",
+     "label": "Chloride",
+     "default": "104"
+    },
+    {
+     "key": "hco3",
+     "label": "Bicarbonate",
+     "default": "24"
+    },
+    {
+     "key": "glu",
+     "label": "Glucose mg/dL",
+     "default": "100"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "curb65",
+   "name": "CURB-65 — pneumonia severity",
+   "subtitle": "Confusion, urea, RR, BP, age · Draft — for review",
+   "keywords": "curb pneumonia التهاب رئوي مسودة",
+   "fields": [
+    {
+     "key": "conf",
+     "label": "Confusion (new)",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "urea",
+     "label": "Urea > 7 mmol/L",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "rr",
+     "label": "Respiratory rate ≥ 30",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "bp",
+     "label": "SBP < 90 or DBP ≤ 60",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "age",
+     "label": "Age ≥ 65",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    }
+   ],
+   "status": "draft — for review"
+  },
+  {
+   "id": "qsofa",
+   "name": "qSOFA — sepsis screen",
+   "subtitle": "RR, SBP, mentation · Draft — for review",
+   "keywords": "qsofa sepsis إنتان تسمم دم مسودة",
+   "fields": [
+    {
+     "key": "rr",
+     "label": "Respiratory rate ≥ 22",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "sbp",
+     "label": "Systolic BP ≤ 100",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "gcs",
+     "label": "GCS < 15",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    }
+   ],
+   "status": "draft — for review"
+  },
+  {
+   "id": "heart",
+   "name": "HEART — chest pain risk",
+   "subtitle": "History, ECG, age, risk factors, troponin · Draft — for review",
+   "keywords": "heart score chest pain ألم صدر مسودة",
+   "fields": [
+    {
+     "key": "hist",
+     "label": "History",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "Slightly suspicious"
+      },
+      {
+       "value": "1",
+       "label": "Moderately suspicious"
+      },
+      {
+       "value": "2",
+       "label": "Highly suspicious"
+      }
+     ]
+    },
+    {
+     "key": "ecg",
+     "label": "ECG",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "Normal"
+      },
+      {
+       "value": "1",
+       "label": "Non-specific repolarization"
+      },
+      {
+       "value": "2",
+       "label": "Significant ST deviation"
+      }
+     ]
+    },
+    {
+     "key": "age",
+     "label": "Age",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "< 45"
+      },
+      {
+       "value": "1",
+       "label": "45–64"
+      },
+      {
+       "value": "2",
+       "label": "≥ 65"
+      }
+     ]
+    },
+    {
+     "key": "risk",
+     "label": "Risk factors",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "None"
+      },
+      {
+       "value": "1",
+       "label": "1–2 factors"
+      },
+      {
+       "value": "2",
+       "label": "≥ 3 or atherosclerotic disease"
+      }
+     ]
+    },
+    {
+     "key": "trop",
+     "label": "Troponin",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "≤ normal limit"
+      },
+      {
+       "value": "1",
+       "label": "1–3× normal"
+      },
+      {
+       "value": "2",
+       "label": "> 3× normal"
+      }
+     ]
+    }
+   ],
+   "status": "draft — for review"
+  },
+  {
+   "id": "timi",
+   "name": "TIMI — UA / NSTEMI",
+   "subtitle": "7-item risk score · Draft — for review",
+   "keywords": "timi nstemi جلطة مسودة",
+   "fields": [
+    {
+     "key": "age",
+     "label": "Age ≥ 65",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "cad",
+     "label": "Known CAD (stenosis ≥ 50%)",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "asa",
+     "label": "Aspirin in last 7 days",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "angina",
+     "label": "≥ 2 angina episodes in 24 h",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "st",
+     "label": "ST deviation ≥ 0.5 mm",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "marker",
+     "label": "Elevated cardiac marker",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "risk",
+     "label": "≥ 3 CAD risk factors",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    }
+   ],
+   "status": "draft — for review"
+  },
+  {
+   "id": "cha2ds2vasc",
+   "name": "CHA2DS2-VASc — AF stroke risk",
+   "subtitle": "Anticoagulation decision support · Draft — for review",
+   "keywords": "cha2ds2vasc atrial fibrillation رجفان أذيني مسودة",
+   "fields": [
+    {
+     "key": "chf",
+     "label": "Heart failure / LV dysfunction",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "htn",
+     "label": "Hypertension",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "age",
+     "label": "Age",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "< 65"
+      },
+      {
+       "value": "1",
+       "label": "65–74"
+      },
+      {
+       "value": "2",
+       "label": "≥ 75"
+      }
+     ]
+    },
+    {
+     "key": "dm",
+     "label": "Diabetes",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "stroke",
+     "label": "Stroke / TIA / thromboembolism",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "2",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "vasc",
+     "label": "Vascular disease",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "sex",
+     "label": "Female sex",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    }
+   ],
+   "status": "draft — for review"
+  },
+  {
+   "id": "wellspe",
+   "name": "Wells — pulmonary embolism",
+   "subtitle": "Clinical probability of PE · Draft — for review",
+   "keywords": "wells pe pulmonary embolism جلطة رئة مسودة",
+   "fields": [
+    {
+     "key": "dvt",
+     "label": "Clinical DVT signs",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "3",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "alt",
+     "label": "PE is top diagnosis",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "3",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "hr",
+     "label": "Heart rate > 100",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1.5",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "immob",
+     "label": "Immobilization / surgery ≤ 4 wk",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1.5",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "prev",
+     "label": "Previous DVT / PE",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1.5",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "hemo",
+     "label": "Hemoptysis",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "malig",
+     "label": "Active malignancy",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    }
+   ],
+   "status": "draft — for review"
+  },
+  {
+   "id": "perc",
+   "name": "PERC — PE rule-out",
+   "subtitle": "All must be negative to rule out · Draft — for review",
+   "keywords": "perc pe rule out جلطة رئة مسودة",
+   "fields": [
+    {
+     "key": "age",
+     "label": "Age ≥ 50",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "hr",
+     "label": "Heart rate ≥ 100",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "spo2",
+     "label": "SpO2 < 95%",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "leg",
+     "label": "Unilateral leg swelling",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "hemo",
+     "label": "Hemoptysis",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "surg",
+     "label": "Recent surgery / trauma",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "prev",
+     "label": "Previous DVT / PE",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "horm",
+     "label": "Hormone use",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "1",
+       "label": "Yes"
+      }
+     ]
+    }
+   ],
+   "status": "draft — for review"
+  },
+  {
+   "id": "nihss",
+   "name": "NIHSS — stroke severity",
+   "subtitle": "Enter total from full NIHSS exam · Draft — for review",
+   "keywords": "nihss stroke سكتة جلطة مخ مسودة",
+   "fields": [
+    {
+     "key": "total",
+     "label": "NIHSS total (0–42)",
+     "default": "0"
+    }
+   ],
+   "status": "draft — for review"
+  },
+  {
+   "id": "pesi",
+   "name": "PESI — PE severity",
+   "subtitle": "Mortality risk in confirmed PE · Draft — for review",
+   "keywords": "pesi pe pulmonary embolism جلطة رئة مسودة",
+   "fields": [
+    {
+     "key": "age",
+     "label": "Age (years)",
+     "default": "50"
+    },
+    {
+     "key": "male",
+     "label": "Male sex",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "10",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "cancer",
+     "label": "Cancer",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "30",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "hf",
+     "label": "Heart failure",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "10",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "lung",
+     "label": "Chronic lung disease",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "10",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "hr",
+     "label": "Heart rate ≥ 110",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "20",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "sbp",
+     "label": "Systolic BP < 100",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "30",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "rr",
+     "label": "Respiratory rate ≥ 30",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "20",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "temp",
+     "label": "Temperature < 36 °C",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "20",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "ams",
+     "label": "Altered mental status",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "60",
+       "label": "Yes"
+      }
+     ]
+    },
+    {
+     "key": "spo2",
+     "label": "SpO2 < 90%",
+     "default": "0",
+     "options": [
+      {
+       "value": "0",
+       "label": "No"
+      },
+      {
+       "value": "20",
+       "label": "Yes"
+      }
+     ]
+    }
+   ],
+   "status": "draft — for review"
+  }
+ ],
+ "documentation": {
+  "complaints": [
+   "Chest pain",
+   "Dyspnea",
+   "Abdominal pain",
+   "Headache",
+   "Fever",
+   "Trauma",
+   "Syncope",
+   "Seizure"
+  ],
+  "findings": [
+   "Normal ECG",
+   "Negative troponin",
+   "Clear chest X-ray",
+   "Stable vital signs",
+   "No peritonism",
+   "Fully alert, GCS 15",
+   "Normal oxygen saturation",
+   "Normal neurological exam"
+  ],
+  "plan": [
+   "Admit for observation and monitoring",
+   "Discharge with return advice",
+   "Cardiology consult",
+   "Surgical consult",
+   "CT before decision",
+   "Re-assess in one hour",
+   "Transfer to ICU"
+  ],
+  "sbarTemplate": "SBAR handover — Emergency Department\nS (Situation): {who}. Chief complaint: {complaint}.\nB (Background): Presented to the ED, assessed, and initial management started.\nA (Assessment): {findings}\nR (Recommendation): {plan}\nReturn advice explained to the patient: come back immediately if symptoms worsen.",
+  "sbarFindingsFallback": "Initial investigations still in progress.",
+  "sbarPlanFallback": "Complete the assessment and decide on admission or discharge.",
+  "noteTemplate": "Case note — Emergency Department\n{who}. Chief complaint: {complaint}.\nExam and investigations: {findings}\nManagement and plan: {plan}\nPlan and red-flag symptoms discussed with the patient; return advice explained.",
+  "noteFindingsFallback": "In progress.",
+  "notePlanFallback": "Per investigation results and re-assessment."
+ },
+ "searchShortcuts": [
+  {
+   "type": "Resuscitation",
+   "title": "Resuscitation mode — ACLS / PALS / RSI",
+   "subtitle": "Timer, rhythms, weight-based doses",
+   "keywords": "acls pals rsi arrest cpr intubation adrenaline shock",
+   "action": "resus"
+  },
+  {
+   "type": "Documentation",
+   "title": "SBAR handover & case note",
+   "subtitle": "Documentation",
+   "keywords": "sbar handover note documentation chart",
+   "action": "docs"
+  }
+ ],
+ "childEquipment": {
+  "source": "PALS · Harriet Lane — draft, for review",
+  "notes": [
+   "ETT size and blade are estimates — confirm with length/weight tape and direct visualization.",
+   "Cuffed tube preferred in most children; check leak and position after placement."
+  ]
+ },
+ "disclaimer": "Reference only — does not replace clinical judgment. Verify doses, allergies and local protocols before giving. Draft items are marked and await review.",
+ "imaging": [
+  {
+   "title": "Chest X-ray — systematic read",
+   "subtitle": "ABCDE approach, danger signs",
+   "source": "Tintinalli · Rosen — draft, for review",
+   "status": "Draft — for review",
+   "keywords": "chest xray cxr أشعة صدر اشعه صدر",
+   "icon": "lungs",
+   "iconColor": "#7DB4FB",
+   "iconBackground": "#2660A5FA",
+   "sections": [
+    {
+     "title": "Can't miss",
+     "items": [
+      "Tension pneumothorax: hyperlucent hemithorax, absent lung markings, mediastinal shift away — treat clinically, do not wait for film.",
+      "Large pleural effusion / hemothorax: white-out with mediastinal shift away; blunted costophrenic angle is earliest sign.",
+      "Widened mediastinum (>8 cm) after trauma: aortic injury until proven otherwise — CT angiography.",
+      "Free air under diaphragm on erect film: perforated viscus."
+     ]
+    },
+    {
+     "title": "How to read it — ABCDE",
+     "items": [
+      "A Airway: trachea midline? carina, main bronchi, ETT tip 3–5 cm above carina.",
+      "B Breathing: lung fields side to side — opacities, lucencies, vascular markings to periphery, pleural line.",
+      "C Circulation: heart size (cardiothoracic ratio < 0.5 on PA), mediastinal width, aortic knob, pulmonary vessels.",
+      "D Diaphragm: both domes, costophrenic angles, air under diaphragm, NG tube below diaphragm.",
+      "E Everything else: bones (ribs, clavicle, spine), soft tissues, lines/tubes, surgical emphysema, review areas (apices, behind heart, below diaphragm)."
+     ]
+    },
+    {
+     "title": "Quality checks",
+     "items": [
+      "Rotation: clavicles equidistant from spinous processes. Inspiration: 5–6 anterior ribs. Penetration: vertebrae just visible behind heart.",
+      "AP supine magnifies heart and hides effusions layering posteriorly — note the projection before judging size."
+     ]
+    },
+    {
+     "title": "Common pitfalls",
+     "items": [
+      "Missing pneumothorax on supine film: deep sulcus sign, hyperlucency at base.",
+      "Calling rotation a mediastinal shift; missing rib fractures behind scapula; forgetting review areas."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Abdominal X-ray — systematic read",
+   "subtitle": "Obstruction, free air, stones",
+   "source": "Tintinalli · Rosen — draft, for review",
+   "status": "Draft — for review",
+   "keywords": "abdominal xray axr أشعة بطن اشعه بطن انسداد",
+   "icon": "abdomen",
+   "iconColor": "#7DB4FB",
+   "iconBackground": "#2660A5FA",
+   "sections": [
+    {
+     "title": "Can't miss",
+     "items": [
+      "Free intraperitoneal air: air under diaphragm (erect CXR) or Rigler sign (both sides of bowel wall) supine.",
+      "Small-bowel obstruction: dilated loops > 3 cm, air-fluid levels, paucity of colonic gas.",
+      "Sigmoid volvulus: coffee-bean loop rising from pelvis; cecal volvulus: dilated loop to LUQ.",
+      "Toxic megacolon: transverse colon > 6 cm with systemic toxicity."
+     ]
+    },
+    {
+     "title": "How to read it — step by step",
+     "items": [
+      "Gas pattern: stomach, small bowel (central, valvulae conniventes across full width), large bowel (peripheral, haustra partial).",
+      "Calibre: small bowel > 3 cm, colon > 6 cm, cecum > 9 cm = dilated; cecum > 12 cm perforation risk.",
+      "Walls and mucosa: thumbprinting (edema/ischemia), pneumatosis (gas in bowel wall).",
+      "Outside the bowel: free air, calcifications (stones, aorta), bones, foreign bodies, lines."
+     ]
+    },
+    {
+     "title": "Common pitfalls",
+     "items": [
+      "AXR is insensitive — normal film does not exclude obstruction or perforation; CT is definitive when suspicion persists.",
+      "Confusing ileus (gas throughout, including colon) with mechanical obstruction."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Head CT — systematic read",
+   "subtitle": "Bleed, shift, cisterns",
+   "source": "Tintinalli · Rosen — draft, for review",
+   "status": "Draft — for review",
+   "keywords": "head ct brain نزيف مخ أشعة رأس مقطعية رأس",
+   "icon": "head",
+   "iconColor": "#7DB4FB",
+   "iconBackground": "#2660A5FA",
+   "sections": [
+    {
+     "title": "Can't miss",
+     "items": [
+      "Epidural hematoma: biconvex lens, does not cross suture lines — surgical emergency.",
+      "Subdural hematoma: crescent crossing sutures; acute hyperdense, chronic hypodense.",
+      "Subarachnoid blood: hyperdensity in basal cisterns/sulci — aneurysm until proven otherwise.",
+      "Midline shift > 5 mm, effaced basal cisterns, herniation signs."
+     ]
+    },
+    {
+     "title": "How to read it — step by step",
+     "items": [
+      "Blood: hyperdense collections in brain, ventricles, cisterns, extra-axial spaces.",
+      "Cisterns: basal cisterns open or effaced (raised ICP).",
+      "Brain: gray-white differentiation, loss suggests ischemia/edema; compare sides.",
+      "Ventricles: size, symmetry, blood, hydrocephalus.",
+      "Bone: fractures on bone windows, pneumocephalus, sinuses/mastoids opacification."
+     ]
+    },
+    {
+     "title": "Common pitfalls",
+     "items": [
+      "Early ischemia may be invisible — hyperdense MCA sign and insular ribbon loss are subtle early clues.",
+      "Isodense subdural (subacute) missed without comparing sulcal effacement; posterior fossa artifact hides bleeds."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fractures — systematic read",
+   "subtitle": "Describe, align, joint above/below",
+   "source": "Tintinalli · Rosen — draft, for review",
+   "status": "Draft — for review",
+   "keywords": "fracture xray bone كسر عظام أشعة عظام",
+   "icon": "trauma",
+   "iconColor": "#7DB4FB",
+   "iconBackground": "#2660A5FA",
+   "sections": [
+    {
+     "title": "Can't miss",
+     "items": [
+      "Open fracture, neurovascular compromise, compartment syndrome — clinical, not radiographic, diagnoses.",
+      "Salter-Harris growth-plate injuries in children; occult scaphoid fracture with snuffbox tenderness.",
+      "Dislocation with fracture (fracture-dislocation) and intra-articular extension."
+     ]
+    },
+    {
+     "title": "How to describe it — step by step",
+     "items": [
+      "Bone and site: which bone, proximal/mid/distal third, intra- or extra-articular.",
+      "Pattern: transverse, oblique, spiral, comminuted, segmental; displacement and angulation in degrees/direction.",
+      "Alignment: shortening, rotation; joint above and below on the film.",
+      "Soft tissues: swelling, fat-pad sign (elbow), effusion, foreign body, gas."
+     ]
+    },
+    {
+     "title": "Common pitfalls",
+     "items": [
+      "Single view misses displacement — two views at 90 degrees minimum.",
+      "Forgetting the joint above/below; mistaking growth plate or sesamoid for fracture; occult hip fracture needs MRI/CT if pain persists."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "C-spine — systematic read",
+   "subtitle": "Alignment lines, spaces, soft tissues",
+   "source": "Tintinalli · Rosen — draft, for review",
+   "status": "Draft — for review",
+   "keywords": "c-spine cervical neck عمود فقري عنقي رقبة",
+   "icon": "trauma",
+   "iconColor": "#7DB4FB",
+   "iconBackground": "#2660A5FA",
+   "sections": [
+    {
+     "title": "Can't miss",
+     "items": [
+      "Malalignment / subluxation, widened disc or interspinous space, facet dislocation.",
+      "Prevertebral soft-tissue swelling: > 7 mm at C2 or > 22 mm at C6 suggests injury/hematoma.",
+      "Odontoid (dens) fracture, hangman fracture (C2 pars), Jefferson burst (C1 lateral masses)."
+     ]
+    },
+    {
+     "title": "How to read it — step by step",
+     "items": [
+      "Adequacy: all 7 cervical vertebrae plus C7–T1 junction must be seen, else CT.",
+      "Alignment: anterior vertebral line, posterior vertebral line, spinolaminar line — smooth curves, no steps.",
+      "Bones: vertebral body heights, pedicles, laminae, spinous processes, dens.",
+      "Cartilage/discs: disc spaces uniform, facet joints aligned.",
+      "Soft tissues: prevertebral stripe, airway, surgical emphysema."
+     ]
+    },
+    {
+     "title": "Common pitfalls",
+     "items": [
+      "Plain films miss injuries — CT is standard in significant trauma or if any doubt.",
+      "Degenerative change mimicking or hiding fracture; pediatric pseudosubluxation C2–C3 is normal in young children."
+     ]
+    }
+   ]
+  }
+ ],
+ "ecg": [
+  {
+   "title": "STEMI — ECG criteria",
+   "subtitle": "Occlusion MI recognition",
+   "source": "AHA · Tintinalli · Rosen — draft, for review",
+   "status": "Draft — for review",
+   "keywords": "stemi ecg myocardial infarction رسم قلب جلطة",
+   "icon": "heart",
+   "iconColor": "#7DB4FB",
+   "iconBackground": "#2660A5FA",
+   "sections": [
+    {
+     "title": "Can't miss",
+     "items": [
+      "ST elevation at J point in 2 contiguous leads: ≥1 mm in limb/precordial leads except V2–V3.",
+      "V2–V3 thresholds: ≥2.5 mm men <40 y, ≥2 mm men ≥40 y, ≥1.5 mm women.",
+      "Posterior MI: horizontal ST depression V1–V3, tall R, upright T — confirm with V7–V9 (≥0.5 mm elevation).",
+      "de Winter pattern and hyperacute T waves precede classic STEMI — treat as occlusion."
+     ]
+    },
+    {
+     "title": "Diagnosis is based on",
+     "items": [
+      "Contiguous-lead ST elevation meeting thresholds above, with ischemic symptoms.",
+      "Reciprocal ST depression supports true occlusion; new LBBB with concordant changes (Sgarbossa) counts.",
+      "Right-sided leads (V4R) in inferior STEMI: RV infarction changes management (avoid nitrates/diuretics)."
+     ]
+    },
+    {
+     "title": "Common pitfalls",
+     "items": [
+      "Early repolarization, pericarditis, LVH, hyperkalemia mimic STEMI — compare old ECG, serial ECGs.",
+      "Waiting for troponin before activation when ECG criteria are met."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hyperkalemia — ECG changes",
+   "subtitle": "Peaked T to sine wave",
+   "source": "AHA · Tintinalli · Rosen — draft, for review",
+   "status": "Draft — for review",
+   "keywords": "hyperkalemia ecg potassium رسم قلب بوتاسيوم",
+   "icon": "seizure",
+   "iconColor": "#7DB4FB",
+   "iconBackground": "#2660A5FA",
+   "sections": [
+    {
+     "title": "Can't miss",
+     "items": [
+      "Peaked narrow T waves, flattened/absent P, widened QRS, sine-wave pattern, bradycardia/blocks.",
+      "ECG changes correlate poorly with level — a normal ECG does not exclude severe hyperkalemia."
+     ]
+    },
+    {
+     "title": "Diagnosis is based on",
+     "items": [
+      "Sequence with rising K+: peaked T → PR prolongation, P flattening → QRS widening → sine wave → VF/asystole.",
+      "Any ECG change with high K+ = calcium for membrane stabilization plus shifting/removal therapy."
+     ]
+    },
+    {
+     "title": "Common pitfalls",
+     "items": [
+      "Attributing wide QRS to bundle branch block in a dialysis/renal patient without checking K+.",
+      "Treating the number only and missing ECG toxicity, or vice versa."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pulmonary embolism — ECG",
+   "subtitle": "Sinus tachycardia, S1Q3T3, RBBB",
+   "source": "AHA · Tintinalli · Rosen — draft, for review",
+   "status": "Draft — for review",
+   "keywords": "pe pulmonary embolism ecg رسم قلب جلطة رئة",
+   "icon": "lungs",
+   "iconColor": "#7DB4FB",
+   "iconBackground": "#2660A5FA",
+   "sections": [
+    {
+     "title": "Can't miss",
+     "items": [
+      "Most common: sinus tachycardia. Classic but insensitive: S1Q3T3, new RBBB, right-axis deviation.",
+      "T-wave inversions V1–V4 and ST changes reflect RV strain in larger PE."
+     ]
+    },
+    {
+     "title": "Diagnosis is based on",
+     "items": [
+      "ECG supports but never excludes PE — diagnosis rests on clinical probability, D-dimer/CTPA pathway.",
+      "New RV-strain pattern in a shocked patient supports thrombolysis decision with bedside echo."
+     ]
+    },
+    {
+     "title": "Common pitfalls",
+     "items": [
+      "Normal ECG reassuring the clinician out of a PE workup.",
+      "Mistaking RV strain inversions for anterior ischemia without clinical context."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pericarditis — ECG",
+   "subtitle": "Diffuse ST elevation, PR depression",
+   "source": "AHA · Tintinalli · Rosen — draft, for review",
+   "status": "Draft — for review",
+   "keywords": "pericarditis ecg رسم قلب التهاب غشاء قلب",
+   "icon": "heart",
+   "iconColor": "#7DB4FB",
+   "iconBackground": "#2660A5FA",
+   "sections": [
+    {
+     "title": "Can't miss",
+     "items": [
+      "Diffuse concave ST elevation with PR depression, no reciprocal depression except aVR/V1.",
+      "Spodick sign: downsloping TP segment. Electrical alternans suggests large effusion/tamponade."
+     ]
+    },
+    {
+     "title": "Diagnosis is based on",
+     "items": [
+      "Widespread (non-territorial) ST elevation + PR depression, positional/pleuritic pain, friction rub.",
+      "Stages: ST elevation → normalization → T inversion after ST returns to baseline (unlike MI)."
+     ]
+    },
+    {
+     "title": "Common pitfalls",
+     "items": [
+      "Calling diffuse changes STEMI and activating cath lab without territorial pattern — but when in doubt, treat as STEMI pathway.",
+      "Missing tamponade: low voltage + alternans + hypotension needs immediate echo."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Heart blocks — ECG",
+   "subtitle": "AV blocks and bundle branch blocks",
+   "source": "AHA · Tintinalli · Rosen — draft, for review",
+   "status": "Draft — for review",
+   "keywords": "heart block av block bundle branch ecg رسم قلب بلوك حصار",
+   "icon": "pulse",
+   "iconColor": "#7DB4FB",
+   "iconBackground": "#2660A5FA",
+   "sections": [
+    {
+     "title": "Can't miss",
+     "items": [
+      "Mobitz II and third-degree (complete) block: pacing indications, atropine often ineffective.",
+      "Bifascicular block with syncope; new LBBB in ischemic symptoms."
+     ]
+    },
+    {
+     "title": "Diagnosis is based on",
+     "items": [
+      "First-degree: PR > 200 ms. Mobitz I: progressive PR lengthening then dropped beat. Mobitz II: sudden dropped beat, constant PR.",
+      "Complete heart block: AV dissociation, atrial rate > ventricular rate, regular escape rhythm.",
+      "RBBB: rsR' in V1, wide slurred S in I/V6, QRS ≥ 120 ms. LBBB: broad monophasic R in I/V6, absent q, discordant ST-T."
+     ]
+    },
+    {
+     "title": "Common pitfalls",
+     "items": [
+      "Calling every wide QRS a bundle branch block — hyperkalemia, sodium-channel blockade, ventricular rhythms mimic.",
+      "Missing bifascicular block progressing to complete block in anterior MI."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Long QT — ECG",
+   "subtitle": "Measure, correct, causes",
+   "source": "AHA · Tintinalli · Rosen — draft, for review",
+   "status": "Draft — for review",
+   "keywords": "long qt ecg رسم قلب كيو تي",
+   "icon": "seizure",
+   "iconColor": "#7DB4FB",
+   "iconBackground": "#2660A5FA",
+   "sections": [
+    {
+     "title": "Can't miss",
+     "items": [
+      "QTc > 500 ms: high torsades de pointes risk. Treat torsades with magnesium and stop culprits.",
+      "Causes: drugs (macrolides, antipsychotics, methadone), hypokalemia, hypomagnesemia, hypocalcemia, congenital."
+     ]
+    },
+    {
+     "title": "Diagnosis is based on",
+     "items": [
+      "Measure QT in lead II or V5, longest clearly defined; correct with Bazett QTc = QT/√RR (overcorrects at fast rates).",
+      "Normal QTc < 450 ms men, < 470 ms women; > 500 ms dangerous at any sex.",
+      "Include U wave only if fused with T; exclude separate U wave."
+     ]
+    },
+    {
+     "title": "Common pitfalls",
+     "items": [
+      "Automated QTc errors — always measure manually before acting.",
+      "Giving QT-prolonging antiemetic/antibiotic without checking baseline QTc and electrolytes."
+     ]
+    }
+   ]
+  }
+ ]
+}
