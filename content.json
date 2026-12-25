@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "contentVersion": "approved-2026-12-25-rev9",
- "contentRevision": 9,
+ "contentVersion": "approved-2026-12-25-rev10",
+ "contentRevision": 10,
  "cards": [
   {
    "title": "Chest Pain",
@@ -14786,8 +14786,9 @@
    "iconBackground": "#260E7C86",
    "image": {
     "normal": "images/pneumothorax-tension-normal.webp",
-    "case": "images/pneumothorax-tension-case.webp",
+    "case": "images/pneumothorax-tension-case-v2.webp",
     "notes": [
+     "View: Frontal chest X-ray, normal vs case. Arrow: collapsed left lung with hyperlucent pleural air and shift away — tension pneumothorax.",
      "1 Thin visceral pleural line with no vessels beyond it",
      "2 Hyperlucent hemithorax in tension",
      "3 Mediastinal shift away and flattened diaphragm in tension"
@@ -14852,6 +14853,7 @@
     "normal": "images/cardiogenic-pulmonary-edema-normal.webp",
     "case": "images/cardiogenic-pulmonary-edema-case.webp",
     "notes": [
+     "View: Frontal chest X-ray, normal vs case. Circle: perihilar bat-wing opacity; enlarged heart and basal effusion — cardiogenic edema.",
      "1 Enlarged cardiac silhouette",
      "2 Perihilar bat-wing alveolar opacities",
      "3 Kerley B lines, effusions, upper-lobe diversion"
@@ -14918,6 +14920,7 @@
     "normal": "images/pneumonia-normal.webp",
     "case": "images/pneumonia-case.webp",
     "notes": [
+     "View: Frontal chest X-ray, normal vs case. Arrow: right lower-lobe consolidation with air bronchograms.",
      "1 Lobar or patchy air-space opacity",
      "2 Air bronchograms within consolidation",
      "3 Silhouetting of heart/diaphragm border"
@@ -14984,6 +14987,7 @@
     "normal": "images/pleural-effusion-normal.webp",
     "case": "images/pleural-effusion-case.webp",
     "notes": [
+     "View: Frontal chest X-ray, normal vs case. Circle: white meniscus opacity filling the left base, blunting the costophrenic angle.",
      "1 Blunting of costophrenic angle",
      "2 Meniscus-shaped basal opacity",
      "3 Mediastinal shift away if large"
@@ -15047,9 +15051,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/pneumomediastinum-esophageal-rupture-normal.webp",
-    "case": "images/pneumomediastinum-esophageal-rupture-case.webp",
+    "normal": "images/pneumomediastinum-esophageal-rupture-normal-v2.webp",
+    "case": "images/pneumomediastinum-esophageal-rupture-case-v2.webp",
     "notes": [
+     "View: Frontal chest X-ray, normal vs case. Arrow: black air streaks outlining the mediastinum and trachea.",
      "1 Air outlining mediastinal structures",
      "2 Continuous diaphragm sign",
      "3 Pleural effusion / contrast leak in rupture"
@@ -15111,9 +15116,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/hemothorax-normal.webp",
-    "case": "images/hemothorax-case.webp",
+    "normal": "images/hemothorax-normal-v2.webp",
+    "case": "images/hemothorax-case-v2.webp",
     "notes": [
+     "View: Frontal chest X-ray, normal vs case. Arrow: homogeneous white-out of the left hemithorax — blood in the pleural space.",
      "1 Homogeneous basal opacity with meniscus",
      "2 Blunted costophrenic angle",
      "3 Shift away if massive"
@@ -15175,9 +15181,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/thoracic-aortic-dissection-rupture-normal.webp",
+    "normal": "images/thoracic-aortic-dissection-rupture-normal-v2.webp",
     "case": "images/thoracic-aortic-dissection-rupture-case.webp",
     "notes": [
+     "View: Axial chest CT, normal vs contrast case. Arrow: intimal flap splitting the ascending aorta into true and false lumens.",
      "1 Intimal flap separating true/false lumen",
      "2 Widened mediastinum on X-ray",
      "3 Periaortic hematoma / hemothorax in rupture"
@@ -15242,8 +15249,9 @@
    "iconBackground": "#260E7C86",
    "image": {
     "normal": "images/rib-fractures-flail-chest-normal.webp",
-    "case": "images/rib-fractures-flail-chest-case.webp",
+    "case": "images/rib-fractures-flail-chest-case-v2.webp",
     "notes": [
+     "View: Frontal chest X-ray, normal vs case. Arrow: displaced left rib fractures with underlying opacity.",
      "1 Multiple displaced rib fractures",
      "2 Flail segment: ≥2 fractures in ≥3 consecutive ribs",
      "3 Underlying lung contusion opacity"
@@ -15308,8 +15316,9 @@
    "iconBackground": "#260E7C86",
    "image": {
     "normal": "images/noncardiogenic-pulmonary-edema-normal.webp",
-    "case": "images/noncardiogenic-pulmonary-edema-case.webp",
+    "case": "images/noncardiogenic-pulmonary-edema-case-v2.webp",
     "notes": [
+     "View: Frontal chest X-ray, normal vs case. Arrow: diffuse bilateral alveolar opacities with a normal-sized heart — ARDS pattern.",
      "1 Bilateral diffuse alveolar opacities",
      "2 Normal heart size",
      "3 Air bronchograms, no effusion predominance"
@@ -15371,9 +15380,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/bowel-obstruction-normal.webp",
-    "case": "images/bowel-obstruction-case.webp",
+    "normal": "images/bowel-obstruction-normal-v2.webp",
+    "case": "images/bowel-obstruction-case-v2.webp",
     "notes": [
+     "View: Abdominal X-ray, normal vs upright case. Arrow: dilated central small-bowel loops with air-fluid levels.",
      "1 Dilated small-bowel loops >2.5 cm",
      "2 Transition point with collapsed distal bowel",
      "3 Air-fluid levels, small-bowel feces sign"
@@ -15436,8 +15446,9 @@
    "iconBackground": "#260E7C86",
    "image": {
     "normal": "images/free-air-under-diaphragm-normal.webp",
-    "case": "images/free-air-under-diaphragm-case.webp",
+    "case": "images/free-air-under-diaphragm-case-v2.webp",
     "notes": [
+     "View: Frontal chest/abdominal X-ray, normal vs case. Arrow: crescent of free air under the right hemidiaphragm.",
      "1 Crescent of air under right hemidiaphragm",
      "2 Rigler sign: both sides of bowel wall",
      "3 Football sign in massive free air"
@@ -15498,9 +15509,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/sigmoid-cecal-volvulus-normal.webp",
-    "case": "images/sigmoid-cecal-volvulus-case.webp",
+    "normal": "images/sigmoid-cecal-volvulus-normal-v2.webp",
+    "case": "images/sigmoid-cecal-volvulus-case-v2.webp",
     "notes": [
+     "View: Abdominal X-ray, normal vs case. Arrow: huge coffee-bean loop of dilated sigmoid rising from the pelvis.",
      "1 Coffee-bean loop rising from pelvis (sigmoid)",
      "2 Whirl sign at mesenteric twist",
      "3 Dilated cecum displaced to left upper quadrant"
@@ -15560,9 +15572,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/mesenteric-ischemia-normal.webp",
-    "case": "images/mesenteric-ischemia-case.webp",
+    "normal": "images/mesenteric-ischemia-normal-v2.webp",
+    "case": "images/mesenteric-ischemia-case-v2.webp",
     "notes": [
+     "View: Axial abdominal CT, normal vs case. Arrow: gas in the liver/portal venous system with ischemic bowel — advanced mesenteric ischemia.",
      "1 Bowel-wall thickening or paper-thin wall",
      "2 Reduced/absent wall enhancement",
      "3 Pneumatosis and portal venous gas in advanced disease"
@@ -15624,9 +15637,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/appendicitis-cholecystitis-normal.webp",
+    "normal": "images/appendicitis-cholecystitis-normal-v2.webp",
     "case": "images/appendicitis-cholecystitis-case.webp",
     "notes": [
+     "View: Axial abdominal CT at gallbladder/kidney level, normal vs case. Arrow: distended gallbladder with an impacted stone — cholecystitis.",
      "1 Dilated appendix >6 mm with wall thickening",
      "2 Appendicolith and periappendiceal fat stranding",
      "3 Gallbladder wall thickening, stones, pericholecystic fluid"
@@ -15687,9 +15701,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/urinary-tract-stones-normal.webp",
-    "case": "images/urinary-tract-stones-case.webp",
+    "normal": "images/urinary-tract-stones-normal-v2.webp",
+    "case": "images/urinary-tract-stones-case-v2.webp",
     "notes": [
+     "View: Axial abdominal CT, normal vs case. Arrow: tiny bright ureteric calculus beside the vertebral body.",
      "1 Hyperdense calculus in ureter",
      "2 Hydronephrosis and perinephric stranding",
      "3 Stone at PUJ / pelvic brim / VUJ narrowings"
@@ -15751,9 +15766,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/solid-organ-bladder-injury-normal.webp",
+    "normal": "images/solid-organ-bladder-injury-normal-v2.webp",
     "case": "images/solid-organ-bladder-injury-case.webp",
     "notes": [
+     "View: Axial abdominal CT at liver level, normal vs case. Arrow: liver laceration with hematoma.",
      "1 Laceration / hematoma with contrast blush",
      "2 Free intraperitoneal fluid",
      "3 Bladder contrast leak on cystogram phase"
@@ -15815,9 +15831,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/epidural-hematoma-normal.webp",
+    "normal": "images/epidural-hematoma-normal-v2.webp",
     "case": "images/epidural-hematoma-case.webp",
     "notes": [
+     "View: Axial head CT, normal vs case. Arrow: biconvex lens-shaped blood against the skull, not crossing sutures.",
      "1 Biconvex lens-shaped hyperdensity",
      "2 Does not cross suture lines",
      "3 Overlying skull fracture often present"
@@ -15880,9 +15897,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/subdural-hematoma-normal.webp",
+    "normal": "images/subdural-hematoma-normal-v2.webp",
     "case": "images/subdural-hematoma-case.webp",
     "notes": [
+     "View: Axial head CT, normal vs case. Arrow: crescent of blood spreading over the hemisphere, crossing suture lines.",
      "1 Crescent-shaped collection over hemisphere",
      "2 Crosses suture lines, limited by falx/tentorium",
      "3 Midline shift often greater than thickness"
@@ -15943,9 +15961,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/subarachnoid-hemorrhage-normal.webp",
-    "case": "images/subarachnoid-hemorrhage-case.webp",
+    "normal": "images/subarachnoid-hemorrhage-normal-v2.webp",
+    "case": "images/subarachnoid-hemorrhage-case-v2.webp",
     "notes": [
+     "View: Axial head CT, normal vs case. Arrow: bright blood filling the basal cisterns around the brainstem.",
      "1 Blood in basal cisterns / Sylvian fissures",
      "2 Star-shaped hyperdensity around brainstem",
      "3 Hydrocephalus from blocked CSF flow"
@@ -16006,9 +16025,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/intraventricular-hemorrhage-normal.webp",
-    "case": "images/intraventricular-hemorrhage-case.webp",
+    "normal": "images/intraventricular-hemorrhage-normal-v2.webp",
+    "case": "images/intraventricular-hemorrhage-case-v2.webp",
     "notes": [
+     "View: Axial head CT, normal vs case. Arrow: bright blood cast inside the ventricles.",
      "1 Hyperdense blood layering in ventricles",
      "2 Cast of ventricle with dilation",
      "3 Hydrocephalus from outlet obstruction"
@@ -16068,9 +16088,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/midline-shift-herniation-normal.webp",
+    "normal": "images/midline-shift-herniation-normal-v2.webp",
     "case": "images/midline-shift-herniation-case.webp",
     "notes": [
+     "View: Axial head CT, normal vs case. Arrow: hematoma pushing the midline and compressing the ventricle.",
      "1 Septum pellucidum displaced from midline",
      "2 Compressed ipsilateral ventricle, effaced cisterns",
      "3 Uncal herniation: temporal lobe over tentorium"
@@ -16132,9 +16153,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/early-ischemic-stroke-normal.webp",
-    "case": "images/early-ischemic-stroke-case.webp",
+    "normal": "images/early-ischemic-stroke-normal-v2.webp",
+    "case": "images/early-ischemic-stroke-case-v2.webp",
     "notes": [
+     "View: Axial head CT, normal vs case. Arrows: hyperdense MCA / lost insular ribbon (left panel) and hypodense MCA territory (right panel).",
      "1 Hyperdense MCA sign",
      "2 Loss of insular ribbon / lentiform obscuration",
      "3 Sulcal effacement and grey-white blurring"
@@ -16196,9 +16218,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/depressed-skull-fracture-normal.webp",
-    "case": "images/depressed-skull-fracture-case.webp",
+    "normal": "images/depressed-skull-fracture-normal-v2.webp",
+    "case": "images/depressed-skull-fracture-case-v2.webp",
     "notes": [
+     "View: Axial head CT at frontal sinus level, normal (soft window) vs case (bone window). Arrow: frontal bone fragment depressed inward.",
      "1 Bone fragment displaced inward below table",
      "2 Overlying scalp swelling / laceration",
      "3 Underlying hematoma / contusion"
@@ -16259,9 +16282,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/colles-fracture-normal.webp",
+    "normal": "images/colles-fracture-normal-v2.webp",
     "case": "images/colles-fracture-case.webp",
     "notes": [
+     "View: Wrist X-ray frontal + lateral, normal vs case. Circles: distal radius fracture with dorsal displacement.",
      "1 Distal radius fracture with dorsal displacement",
      "2 Dinner-fork deformity clinically",
      "3 Radial shortening, loss of radial inclination"
@@ -16326,6 +16350,7 @@
     "normal": "images/hip-fracture-normal.webp",
     "case": "images/hip-fracture-case.webp",
     "notes": [
+     "View: AP hip X-ray, normal vs case. Arrow: femoral neck fracture with disrupted trabecular lines.",
      "1 Disrupted trabecular lines in femoral neck",
      "2 Shortened, externally rotated leg clinically",
      "3 Shenton line broken"
@@ -16391,6 +16416,7 @@
     "normal": "images/shoulder-dislocation-normal.webp",
     "case": "images/shoulder-dislocation-case.webp",
     "notes": [
+     "View: AP shoulder X-ray, normal vs case. Arrows: empty glenoid and humeral head displaced below the coracoid.",
      "1 Humeral head displaced from glenoid",
      "2 Anterior: head below coracoid, squared shoulder",
      "3 Posterior: light-bulb head, rim sign"
@@ -16451,6 +16477,7 @@
     "normal": "images/elbow-knee-ankle-dislocation-normal.webp",
     "case": "images/elbow-knee-ankle-dislocation-case.webp",
     "notes": [
+     "View: Lateral knee X-ray, normal vs case. Arrow: tibia displaced behind the femur — knee dislocation.",
      "1 Joint surfaces completely displaced",
      "2 Knee: tibiofemoral malalignment, vascular risk",
      "3 Ankle: talar shift with malleolar fractures"
@@ -16511,9 +16538,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/unstable-pelvic-fracture-normal.webp",
+    "normal": "images/unstable-pelvic-fracture-normal-v2.webp",
     "case": "images/unstable-pelvic-fracture-case.webp",
     "notes": [
+     "View: AP pelvis X-ray, normal vs case. Arrow: widened pubic symphysis — open-book pelvis.",
      "1 Widened pubic symphysis (open book)",
      "2 Sacroiliac joint disruption",
      "3 Vertical displacement in vertical shear"
@@ -16573,9 +16601,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/pediatric-fractures-normal.webp",
-    "case": "images/pediatric-fractures-case.webp",
+    "normal": "images/pediatric-fractures-normal-v2.webp",
+    "case": "images/pediatric-fractures-case-v2.webp",
     "notes": [
+     "View: Frontal child wrist X-ray, normal (8 years) vs case. Arrow: buckle/greenstick deformity of the distal radius cortex.",
      "1 Supracondylar: anterior humeral line misses capitellum",
      "2 Salter-Harris: fracture through growth plate",
      "3 Greenstick bent cortex; buckle cortical bulge"
@@ -16637,9 +16666,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/spine-fracture-normal.webp",
+    "normal": "images/spine-fracture-normal-v2.webp",
     "case": "images/spine-fracture-case.webp",
     "notes": [
+     "View: Sagittal lumbar CT, normal vs case. Arrow: burst vertebral body with retropulsed fragment into the canal.",
      "1 Vertebral body height loss / burst fragments",
      "2 Malalignment, widened interspinous distance",
      "3 Retropulsed fragment narrowing canal"
@@ -16701,9 +16731,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/epiglottitis-retropharyngeal-abscess-normal.webp",
+    "normal": "images/epiglottitis-retropharyngeal-abscess-normal-v2.webp",
     "case": "images/epiglottitis-retropharyngeal-abscess-case.webp",
     "notes": [
+     "View: Lateral neck X-ray, normal vs case. Arrow: swollen thumbprint epiglottis narrowing the airway.",
      "1 Thumbprint swollen epiglottis",
      "2 Thickened aryepiglottic folds",
      "3 Widened prevertebral soft tissues / air-fluid level"
@@ -16765,8 +16796,9 @@
    "iconBackground": "#260E7C86",
    "image": {
     "normal": "images/foreign-body-normal.webp",
-    "case": "images/foreign-body-case.webp",
+    "case": "images/foreign-body-case-v2.webp",
     "notes": [
+     "View: Frontal chest X-ray, normal vs child case. Arrow: round coin in the upper esophagus.",
      "1 Radiopaque object in airway/esophagus",
      "2 Air trapping / hyperinflation distal to bronchial FB",
      "3 Button battery: double halo sign"
@@ -16830,8 +16862,9 @@
    "iconBackground": "#260E7C86",
    "image": {
     "normal": "images/misplaced-lines-tubes-normal.webp",
-    "case": "images/misplaced-lines-tubes-case.webp",
+    "case": "images/misplaced-lines-tubes-case-v2.webp",
     "notes": [
+     "View: Frontal chest X-ray, correct tubes vs case. Arrow: feeding tube coiled in the right pleural space instead of the stomach.",
      "1 ETT tip 3-5 cm above carina",
      "2 CVC tip in lower SVC / cavoatrial junction",
      "3 NG crosses midline, tip below diaphragm in stomach"
@@ -16894,9 +16927,10 @@
    "iconColor": "#0E7C86",
    "iconBackground": "#260E7C86",
    "image": {
-    "normal": "images/fast-free-fluid-normal.webp",
-    "case": "images/fast-free-fluid-case.webp",
+    "normal": "images/fast-free-fluid-normal-v2.webp",
+    "case": "images/fast-free-fluid-case-v2.webp",
     "notes": [
+     "View: LUQ ultrasound, normal spleen vs case. Arrow: black anechoic free fluid above the spleen under the diaphragm.",
      "1 Anechoic fluid in Morison pouch",
      "2 Fluid in splenorenal recess / pelvis",
      "3 Pericardial fluid around heart"
