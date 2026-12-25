@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "contentVersion": "approved-2026-12-25-rev10",
- "contentRevision": 10,
+ "contentVersion": "approved-2026-12-25-rev11",
+ "contentRevision": 11,
  "cards": [
   {
    "title": "Chest Pain",
@@ -62,11 +62,10 @@
       "Give aspirin 300 mg chewed immediately if ACS is suspected and there is no true allergy or active major bleeding; obtain ECG within 10 minutes and do not delay reperfusion for troponin.",
       "For STEMI, activate primary PCI immediately, aiming for wire crossing within 90 minutes at a PCI centre or 120 minutes from diagnosis if transfer is required; if timely PCI is impossible and there is no contraindication, give thrombolysis within 10 minutes of diagnosis, then arrange immediate transfer and rescue PCI if reperfusion fails.",
       "Give the second antiplatelet and anticoagulant only as directed by the cath-lab protocol, after considering dissection and bleeding risk.",
-      "Nitroglycerin 0.3-0.4 mg sublingually may be repeated every 5 minutes for ongoing ischaemic pain if systolic BP permits, avoiding it in hypotension, suspected right-ventricular infarction, severe aortic stenosis, or recent PDE5-inhibitor use.; Nitrates are avoided in severe hypotension, shock",
+      "Nitroglycerin 0.3-0.4 mg sublingually may be repeated every 5 minutes for ongoing ischaemic pain if systolic BP permits, avoiding it in hypotension, suspected right-ventricular infarction, severe aortic stenosis, or recent PDE5-inhibitor use. Nitrates are avoided in severe hypotension, shock",
       "Reserve morphine for severe refractory pain in small titrated doses because it can delay oral antiplatelet absorption.",
       "If dissection is suspected, withhold antiplatelet, anticoagulant and thrombolytic therapy, control heart rate and BP with esmolol before any vasodilator, obtain urgent CT aortography if stable enough, and involve cardiothoracic surgery immediately.",
-      "For shocked pulmonary embolism, give systemic thrombolysis unless contraindicated and involve critical care and the PE response team for catheter or surgical reperfusion if it fails or is contraindicated.; Pulmonary embolism: early anticoagulation",
-      "(ESC ACS Guidelines; Tintinalli; Rosen)"
+      "For shocked pulmonary embolism, give systemic thrombolysis unless contraindicated and involve critical care and the PE response team for catheter or surgical reperfusion if it fails or is contraindicated. Pulmonary embolism: early anticoagulation (ESC ACS Guidelines; Tintinalli; Rosen)"
      ]
     },
     {
@@ -269,10 +268,10 @@
     {
      "title": "Treatment with doses",
      "items": [
-      "Any tachyarrhythmia with hypotension, altered mentation, ischaemic chest pain, or acute heart failure requires immediate synchronised cardioversion with sedation if this does not delay treatment; use unsynchronised defibrillation if synchronisation is impossible or the rhythm is polymorphic/unstable.; place defibrillator pads for wide-complex or unstable rhythms",
+      "Any tachyarrhythmia with hypotension, altered mentation, ischaemic chest pain, or acute heart failure requires immediate synchronised cardioversion with sedation if this does not delay treatment; use unsynchronised defibrillation if synchronisation is impossible or the rhythm is polymorphic/unstable. place defibrillator pads for wide-complex or unstable rhythms",
       "For stable regular narrow-complex SVT, use a modified Valsalva manoeuvre, then adenosine 6 mg rapid IV push with immediate saline flush and arm elevation, followed by 12 mg if needed, warning about transient flushing and chest tightness and avoiding adenosine when bronchospasm or pre-excited AF is a concern.",
       "For stable AF, control rate with metoprolol 2.5-5 mg IV slowly or diltiazem according to local protocol only when there is no decompensated heart failure, hypotension, bronchospasm, or pre-excitation; do not give AV-nodal blockers in WPW with AF.",
-      "Anticoagulation and cardioversion timing must account for AF duration, stroke and bleeding risk, and specialist advice; CHA2DS2-VASc alone does not decide immediate cardioversion.; anticoagulate by CHA2DS2-VA (ESC 2024) — do not mix with CHA2DS2-VASc thresholds",
+      "Anticoagulation and cardioversion timing must account for AF duration, stroke and bleeding risk, and specialist advice; CHA2DS2-VASc alone does not decide immediate cardioversion. anticoagulate by CHA2DS2-VA (ESC 2024) — do not mix with CHA2DS2-VASc thresholds",
       "Treat regular wide-complex tachycardia as VT until proven otherwise: seek cardiology help and give amiodarone 300 mg IV over 20-60 minutes in a stable patient, or procainamide where local protocol and expertise support it, avoiding verapamil/diltiazem.",
       "Correct potassium toward above 4 mmol/L and magnesium above 2 mg/dL (0.82 mmol/L); give magnesium sulfate 2 g IV for torsades or significant hypomagnesaemia.",
       "Treat triggers such as ACS, PE, sepsis, thyrotoxicosis, anaemia and drug toxicity. (ESC Arrhythmia Guidelines; Tintinalli; Rosen)"
@@ -365,8 +364,7 @@
       "Treat the cause rather than giving fluids reflexively: give a 500 mL crystalloid bolus only for clear hypovolaemia, reassessing lungs, JVP and BP, and use smaller boluses in heart failure or frailty.",
       "For symptomatic bradycardia with hypotension, altered mentation, chest pain or heart failure, give atropine 1 mg IV every 3-5 minutes to a maximum of 3 mg while preparing transcutaneous pacing and urgent cardiology input; do not delay pacing or catecholamine infusion if atropine fails.",
       "Activate transfusion and source control for haemorrhagic shock, treat arrhythmia or obstruction specifically, and review culprit antihypertensives, diuretics and QT-prolonging drugs before discharge; Stop culprit antihypertensive/diuretic only with plan.",
-      "Admit for monitoring when syncope is exertional, supine, prodrome-free, associated with chest pain, dyspnoea, palpitations, heart failure, anaemia, structural disease, family sudden death, or an abnormal ECG; discharge only a clear reflex or orthostatic episode with normal ECG, no significant injury, follow-up, return advice and driving advice under local law; occupational safety advice.",
-      "(ESC Syncope Guidelines; Tintinalli; Rosen)"
+      "Admit for monitoring when syncope is exertional, supine, prodrome-free, associated with chest pain, dyspnoea, palpitations, heart failure, anaemia, structural disease, family sudden death, or an abnormal ECG; discharge only a clear reflex or orthostatic episode with normal ECG, no significant injury, follow-up, return advice and driving advice under local law; occupational safety advice. (ESC Syncope Guidelines; Tintinalli; Rosen)"
      ]
     },
     {
@@ -452,8 +450,7 @@
       "Do not use D-dimer to exclude DVT when probability is high.",
       "For cellulitis, mark and time the erythema edge, elevate the limb, give analgesia, and use flucloxacillin 1-2 g IV every 6 hours or the local equivalent for severe infection, broadening cover and seeking surgical review for sepsis, diabetes with foot involvement, bullae, crepitus, severe pain or rapid spread.",
       "Give furosemide 40 mg IV only for clear fluid overload, reassessing response and renal function.",
-      "Suspected compartment syndrome requires urgent surgical assessment, removal of constrictive dressings/casts, analgesia, and keeping the limb at heart level rather than elevating it above the heart; do not delay fasciotomy assessment for imaging or pressure measurement when clinical signs are convincing.",
-      "(ESC/ASH VTE Guidelines; Tintinalli; Rosen)"
+      "Suspected compartment syndrome requires urgent surgical assessment, removal of constrictive dressings/casts, analgesia, and keeping the limb at heart level rather than elevating it above the heart; do not delay fasciotomy assessment for imaging or pressure measurement when clinical signs are convincing. (ESC/ASH VTE Guidelines; Tintinalli; Rosen)"
      ]
     },
     {
@@ -536,8 +533,7 @@
       "Tranexamic acid is not a substitute for airway control, bronchoscopy, embolisation or surgery; 1 g IV may be considered in significant bleeding after specialist discussion, while recognising that evidence in haemoptysis is less certain than in trauma or postpartum haemorrhage.",
       "Avoid sedatives that suppress cough and airway protection unless the airway is controlled by an expert team.",
       "For massive haemoptysis, secure the airway with a large endotracheal tube when feasible, use bronchial blockade or selective ventilation only by experts, transfuse as needed, and proceed urgently to bronchial artery embolisation or surgery.",
-      "Treat infection or TB through specialists, isolate when TB is suspected, and do not start anticoagulation for possible PE until the bleeding risk has been weighed with respiratory and haematology specialists; Antibiotics if pneumonia",
-      "(BTS/CHEST haemoptysis guidance; Tintinalli; Rosen)"
+      "Treat infection or TB through specialists, isolate when TB is suspected, and do not start anticoagulation for possible PE until the bleeding risk has been weighed with respiratory and haematology specialists; Antibiotics if pneumonia (BTS/CHEST haemoptysis guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -618,8 +614,7 @@
       "Aortic dissection is the exception: give esmolol first to reduce heart rate and shear stress, then add a vasodilator if needed, target systolic BP 100-120 mmHg rapidly if tolerated, and obtain immediate cardiothoracic surgical involvement.",
       "In acute pulmonary oedema use CPAP, furosemide 40-80 mg IV for congestion, and nitrate infusion when hypertensive; GTN infusion.",
       "In eclampsia give magnesium sulfate 4 g IV loading over 15-20 minutes followed by infusion under obstetric direction, treat severe hypertension with labetalol, hydralazine or oral nifedipine according to obstetric protocol, and plan urgent delivery after maternal stabilisation.",
-      "Avoid sublingual nifedipine.",
-      "(ESC Hypertension Guidelines; Tintinalli; Rosen)"
+      "Avoid sublingual nifedipine. (ESC Hypertension Guidelines; Tintinalli; Rosen)"
      ]
     },
     {
@@ -708,8 +703,7 @@
       "For bleeding activate major transfusion, give calcium during transfusion, keep the patient warm, and achieve source control; give tranexamic acid 1 g IV within 3 hours for significant trauma or postpartum haemorrhage, followed by protocol dosing.",
       "Give adrenaline 0.5 mg IM immediately for anaphylaxis in adults and 0.01 mg/kg IM in children, maximum 0.5 mg, repeating every 5 minutes as needed.",
       "In cardiogenic or obstructive shock use only small fluid challenges, start vasopressor/inotrope support early, and treat tamponade, tension pneumothorax, PE, arrhythmia or MI definitively with specialist help.",
-      "Reassess mentation, urine output, lactate clearance, skin perfusion and lung findings after every intervention.",
-      "(Surviving Sepsis Campaign; Tintinalli; Rosen)"
+      "Reassess mentation, urine output, lactate clearance, skin perfusion and lung findings after every intervention. (Surviving Sepsis Campaign; Tintinalli; Rosen)"
      ]
     },
     {
@@ -803,8 +797,8 @@
      "title": "Treatment with doses",
      "items": [
       "Use serial high-sensitivity troponin and repeat ECGs when pain persists or the first tests are non-diagnostic; tenderness on palpation or movement does not exclude ACS.",
-      "Nitroglycerin 0.3-0.4 mg sublingually may be used for suspected ischaemic pain if BP permits, avoiding hypotension, suspected right-ventricular infarction, severe aortic stenosis and recent PDE5-inhibitor use.; ACS pathway as chest pain",
-      "Activate the STEMI/PCI pathway immediately if ECG criteria are met and give additional antiplatelet/anticoagulant therapy only under cardiology or cath-lab direction after considering dissection.; no allergy or active major bleeding",
+      "Nitroglycerin 0.3-0.4 mg sublingually may be used for suspected ischaemic pain if BP permits, avoiding hypotension, suspected right-ventricular infarction, severe aortic stenosis and recent PDE5-inhibitor use. ACS pathway as chest pain",
+      "Activate the STEMI/PCI pathway immediately if ECG criteria are met and give additional antiplatelet/anticoagulant therapy only under cardiology or cath-lab direction after considering dissection. no allergy or active major bleeding",
       "If dissection is suspected, withhold antithrombotic therapy, control heart rate with esmolol before vasodilation, obtain urgent CT aortography if stable enough, and involve cardiothoracic surgery.",
       "Give paracetamol 1 g orally or IV for analgesia, using NSAIDs cautiously or avoiding them when ACS, bleeding, AKI or anticoagulation is a concern.",
       "Assess dental or deep-neck infection for drooling, trismus, swelling or airway compromise and obtain urgent dental, ENT or maxillofacial help with antibiotics and imaging as indicated. (ESC ACS Guidelines; Tintinalli; Rosen)"
@@ -999,12 +993,12 @@
     {
      "title": "Treatment with doses",
      "items": [
-      "Paracetamol 1 g IV or orally and morphine 2.5-5 mg IV in titrated increments are appropriate for severe pain; ondansetron 4 mg IV may be used after considering QT prolongation and electrolytes.; keep the patient nil by mouth when a surgical abdomen, obstruction or imminent procedure is likely",
+      "Paracetamol 1 g IV or orally and morphine 2.5-5 mg IV in titrated increments are appropriate for severe pain; ondansetron 4 mg IV may be used after considering QT prolongation and electrolytes. keep the patient nil by mouth when a surgical abdomen, obstruction or imminent procedure is likely",
       "Give a 500-1000 mL crystalloid bolus for hypovolaemia with reassessment, using smaller boluses in heart failure, frailty or renal impairment.",
-      "Start broad-spectrum antibiotics within 1 hour for sepsis, perforation or intra-abdominal infection, for example piperacillin-tazobactam 4.5 g IV under local antimicrobial policy, while arranging urgent surgical, gynaecology, urology or vascular review according to cause.; while hunting the source",
+      "Start broad-spectrum antibiotics within 1 hour for sepsis, perforation or intra-abdominal infection, for example piperacillin-tazobactam 4.5 g IV under local antimicrobial policy, while arranging urgent surgical, gynaecology, urology or vascular review according to cause. while hunting the source",
       "Proton-pump inhibitor if ulcer is suspected; antiemetic and electrolyte correction",
       "Do not delay resuscitation, theatre or specialist review for CT when peritonitis, ruptured ectopic pregnancy, ruptured AAA, ischaemia or uncontrolled shock is present.",
-      "Treat testicular torsion as an immediate urology emergency and unstable ectopic pregnancy with blood products and immediate theatre.; time is testicle; urgent gynecology (WSES acute abdomen guidance; Tintinalli; Rosen)"
+      "Treat testicular torsion as an immediate urology emergency and unstable ectopic pregnancy with blood products and immediate theatre. time is testicle; urgent gynecology (WSES acute abdomen guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -1189,8 +1183,7 @@
       "Avoid antimotility drugs in bloody diarrhoea, fever, severe abdominal pain, suspected C. difficile or toxic megacolon.",
       "Do not give antibiotics for uncomplicated watery diarrhoea; treat only specific indications such as sepsis, dysentery, cholera, immunocompromise or selected traveller's diarrhoea under local policy, for example azithromycin 500 mg orally once daily for 3 days when that regimen is chosen.",
       "For C. difficile, stop unnecessary antibiotics and acid suppression where possible, isolate the patient, and use fidaxomicin where available and recommended or oral vancomycin 125 mg four times daily for 10 days under specialist/local guidance; IV vancomycin does not treat colonic C. difficile.",
-      "Seek surgical review for peritonitis, severe distension, ischaemia or toxic megacolon",
-      "(IDSA infectious diarrhoea guidelines; Tintinalli; Rosen)"
+      "Seek surgical review for peritonitis, severe distension, ischaemia or toxic megacolon (IDSA infectious diarrhoea guidelines; Tintinalli; Rosen)"
      ]
     },
     {
@@ -1272,8 +1265,7 @@
       "Treat pain, correct electrolytes and dehydration, review opioids, iron and anticholinergics, and co-prescribe laxatives with opioids.",
       "Manual disimpaction requires consent, analgesia and, where needed, sedation, with caution in neutropenia, thrombocytopenia, recent rectal surgery or severe perianal disease.",
       "Methylnaltrexone or other peripherally acting opioid antagonists should be specialist-directed and avoided when obstruction or perforation risk exists.",
-      "Arrange urgent MRI and spinal referral for saddle numbness, bladder or bowel dysfunction, bilateral leg symptoms or progressive weakness, and investigate persistent change in bowel habit, bleeding, anaemia or weight loss for malignancy.",
-      "(WSES/AGA constipation guidance; Tintinalli; Rosen)"
+      "Arrange urgent MRI and spinal referral for saddle numbness, bladder or bowel dysfunction, bilateral leg symptoms or progressive weakness, and investigate persistent change in bowel habit, bleeding, anaemia or weight loss for malignancy. (WSES/AGA constipation guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -1364,8 +1356,7 @@
       "Anticoagulant reversal by agent: warfarin · vitamin K plus PCC; DOACs · specific reversal agent or PCC per local protocol; Reverse anticoagulation according to agent and severity with haematology advice; in life-threatening bleeding",
       "Do not use tranexamic acid routinely in GI bleeding; (HALT-IT).",
       "Use CT angiography and IR or surgery for unstable lower GI bleeding, failed endoscopy or ongoing haemorrhage; without delay.",
-      "Targeted correction of coagulopathy and platelets; calcium during massive transfusion",
-      "(ACG/ESGE GI bleeding guidelines; Tintinalli; Rosen)"
+      "Targeted correction of coagulopathy and platelets; calcium during massive transfusion (ACG/ESGE GI bleeding guidelines; Tintinalli; Rosen)"
      ]
     },
     {
@@ -1542,8 +1533,7 @@
       "Avoid forced high-volume fluids to 'flush' a stone; give fluids for dehydration, vomiting, sepsis or AKI and reassess.",
       "For pyelonephritis give antibiotics such as ceftriaxone 1-2 g IV under local policy after urine and blood cultures when septic.",
       "Fever with an obstructed kidney is a urological emergency requiring antibiotics within 1 hour and urgent decompression by stent or nephrostomy, not observation on antibiotics alone.",
-      "Admit for sepsis, AKI, solitary or transplant kidney, uncontrolled pain or vomiting, pregnancy with complications, or a large/obstructing stone; discharge only when pain is controlled, oral intake is tolerated, creatinine is acceptable, urine straining and follow-up are arranged, and return advice covers fever, rigors, anuria and uncontrolled pain.",
-      "(EAU urolithiasis guidelines; Tintinalli; Rosen)"
+      "Admit for sepsis, AKI, solitary or transplant kidney, uncontrolled pain or vomiting, pregnancy with complications, or a large/obstructing stone; discharge only when pain is controlled, oral intake is tolerated, creatinine is acceptable, urine straining and follow-up are arranged, and return advice covers fever, rigors, anuria and uncontrolled pain. (EAU urolithiasis guidelines; Tintinalli; Rosen)"
      ]
     },
     {
@@ -1635,8 +1625,7 @@
       "For clot retention use a large-bore three-way catheter with irrigation and urology involvement; 3-way.",
       "Give tamsulosin 0.4 mg orally at night when benign prostatic obstruction is likely and plan a trial without catheter, warning about postural hypotension and interacting antihypertensives.",
       "Do not give antibiotics for routine catheterisation; treat documented infection or sepsis.",
-      "Monitor for post-obstructive diuresis, replace fluids and electrolytes when urine output is excessive, treat constipation, and stop or review anticholinergics, opioids and other culprit drugs where safe.",
-      "(EAU/BAUS retention guidance; Tintinalli; Rosen)"
+      "Monitor for post-obstructive diuresis, replace fluids and electrolytes when urine output is excessive, treat constipation, and stop or review anticholinergics, opioids and other culprit drugs where safe. (EAU/BAUS retention guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -1717,8 +1706,7 @@
       "Treat urinary infection according to culture and local policy, give stone analgesia with an NSAID only when renal function and bleeding risk permit, and transfuse for shock, symptomatic anaemia or an accepted haemoglobin threshold rather than urine colour alone.",
       "Do not reverse anticoagulation for uncomplicated haematuria; reserve reversal for life-threatening bleeding after haematology and urology discussion.",
       "Obtain urgent urology review for clot retention, obstruction, trauma, heavy ongoing bleeding or suspected bladder injury, and nephrology review for hypertension, oedema, proteinuria, rising creatinine or other glomerular features.",
-      "Visible haematuria requires urgent urology referral and investigation even when the patient takes anticoagulants or has a treated UTI; discharge only when stable, voiding freely, without AKI or sepsis, and with explicit return advice for retention, fever, flank pain or heavy clots.",
-      "(AUA haematuria guidelines; Tintinalli; Rosen)"
+      "Visible haematuria requires urgent urology referral and investigation even when the patient takes anticoagulants or has a treated UTI; discharge only when stable, voiding freely, without AKI or sepsis, and with explicit return advice for retention, fever, flank pain or heavy clots. (AUA haematuria guidelines; Tintinalli; Rosen)"
      ]
     },
     {
@@ -1968,8 +1956,7 @@
      "items": [
       "Use nasogastric decompression for obstruction or persistent vomiting, give IV fluids and correct potassium and magnesium, stop opioids and anticholinergics where possible, and do not give laxatives or enemas when obstruction is suspected; especially K/Mg in ileus",
       "If spontaneous bacterial peritonitis is suspected, perform diagnostic ascitic tap urgently, ideally before antibiotics if this causes no delay, then start cefotaxime or local equivalent and give albumin under liver protocol, commonly 1.5 g/kg on day 1 to a maximum of 150 g and 1 g/kg on day 3 to a maximum of 100 g when indicated.",
-      "Therapeutic paracentesis can relieve tense ascites with respiratory compromise, with albumin cover and monitoring according to volume removed and local protocol.",
-      "(WSES acute abdomen guidance; Tintinalli; Rosen)"
+      "Therapeutic paracentesis can relieve tense ascites with respiratory compromise, with albumin cover and monitoring according to volume removed and local protocol. (WSES acute abdomen guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -2047,12 +2034,11 @@
      "title": "Treatment with doses",
      "items": [
       "Stop feeds or infusions immediately when tube position is uncertain, and do not use a nasogastric, gastrostomy or jejunostomy tube until position is confirmed by the approved method; pain, leakage, peritonism or feed in aspirate requires urgent surgical/GI review and imaging.",
-      "For a blocked urinary catheter check kinks, bag height and bladder volume, irrigate gently only when appropriate, replace aseptically, and use a larger-bore or three-way catheter with urology help for clots or failed replacement; never force a catheter.; upsize/3-way if clots",
+      "For a blocked urinary catheter check kinks, bag height and bladder volume, irrigate gently only when appropriate, replace aseptically, and use a larger-bore or three-way catheter with urology help for clots or failed replacement; never force a catheter. upsize/3-way if clots",
       "For a blocked feeding tube use warm-water flushing and enzyme treatment only under local protocol, and replace it only by a trained team, especially with a fresh tract.",
       "Inspect stoma colour, output and surrounding skin; a dusky, black or retracted stoma, peritonitis, sepsis or obstruction requires urgent surgical review.",
       "High-output stoma above about 1500 mL/day needs IV fluids, sodium and electrolyte replacement, medication review and specialist anti-secretory or antimotility treatment.",
-      "Antibiotics only infection/sepsis; surgery/GI/urology consult by device",
-      "(ESPEN/BAUS device guidance; Tintinalli; Rosen)"
+      "Antibiotics only infection/sepsis; surgery/GI/urology consult by device (ESPEN/BAUS device guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -2224,8 +2210,7 @@
       "For infected renal obstruction use ceftriaxone 1-2 g IV or local equivalent and arrange urgent stent exchange or nephrostomy.",
       "Correct hyperkalaemia, stop nephrotoxins, catheterise for retention, monitor urine output, and start norepinephrine for MAP below 65 mmHg despite fluids.",
       "Normal urine output does not exclude unilateral obstruction.",
-      "Admit all febrile, obstructed, AKI or septic patients, document stent type, insertion date, planned exchange date and responsible team, and discharge only an afebrile patient with acceptable labs and a specialist plan within days plus explicit return advice.",
-      "(ESGE/EAU stent guidance; Tintinalli; Rosen)"
+      "Admit all febrile, obstructed, AKI or septic patients, document stent type, insertion date, planned exchange date and responsible team, and discharge only an afebrile patient with acceptable labs and a specialist plan within days plus explicit return advice. (ESGE/EAU stent guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -2324,8 +2309,7 @@
       "For subarachnoid haemorrhage obtain urgent CT/CTA, involve neurosurgery, control BP under specialist direction, reverse anticoagulation when present, and give nimodipine only under specialist protocol.",
       "If temporal arteritis with visual symptoms is suspected, give immediate high-dose steroid, commonly prednisolone 40-60 mg orally or IV methylprednisolone when vision is threatened, and obtain same-day ophthalmology/rheumatology review without waiting for biopsy.",
       "Admit thunderclap headache, meningism, focal signs, uncontrolled vomiting, pregnancy-related hypertension or diagnostic uncertainty.",
-      "Eclampsia: IV magnesium, blood-pressure control, and urgent obstetric consult",
-      "(NICE/AHA headache and SAH guidance; Tintinalli; Rosen)"
+      "Eclampsia: IV magnesium, blood-pressure control, and urgent obstetric consult (NICE/AHA headache and SAH guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -2422,8 +2406,7 @@
       "Use HINTS only if trained and only in continuous acute vestibular syndrome with nystagmus.",
       "Treat BPPV with an Epley manoeuvre and avoid prolonged vestibular sedatives.",
       "For acute vertigo with nausea, prochlorperazine 10 mg IV or orally or cyclizine 50 mg under local protocol may help, watching for sedation, hypotension and extrapyramidal effects, but symptom relief must not replace exclusion of stroke.",
-      "Give fluids for dehydration, correct glucose and electrolytes, treat arrhythmia or bleeding, and assess thrombolysis or thrombectomy eligibility immediately when stroke is suspected.",
-      "(Barany/AHA stroke guidance; Tintinalli; Rosen)"
+      "Give fluids for dehydration, correct glucose and electrolytes, treat arrhythmia or bleeding, and assess thrombolysis or thrombectomy eligibility immediately when stroke is suspected. (Barany/AHA stroke guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -2503,8 +2486,7 @@
       "Do not give aspirin before haemorrhage is excluded; after imaging and stroke-team advice aspirin 300 mg is commonly used when thrombolysis has not been given, while aspirin is generally delayed for 24 hours after thrombolysis and repeat imaging.",
       "Correct hypoglycaemia with IV dextrose, commonly 10% dextrose 100-200 mL in adults with recheck.",
       "Back pain, saddle numbness, bladder or bowel change, a sensory level or bilateral weakness requires urgent MRI spine and spinal referral; dexamethasone may be used for malignant cord compression under specialist direction but is not routine treatment for traumatic spinal cord injury; spine surgery",
-      "Ascending weakness with areflexia or respiratory involvement requires neurology, respiratory monitoring and ICU assessment for Guillain-Barre syndrome.",
-      "(AHA stroke guidelines; Tintinalli; Rosen)"
+      "Ascending weakness with areflexia or respiratory involvement requires neurology, respiratory monitoring and ICU assessment for Guillain-Barre syndrome. (AHA stroke guidelines; Tintinalli; Rosen)"
      ]
     },
     {
@@ -2599,8 +2581,7 @@
       "Correct symptomatic hypocalcaemia or hypomagnesaemia with cardiac monitoring and local electrolyte protocols, checking albumin, renal function and ECG.",
       "Replace vitamin B12 promptly when deficiency with neurological signs is suspected, without waiting for every confirmatory result, and investigate diabetes, alcohol use, chemotherapy, nitrous oxide exposure and other causes.",
       "Pregabalin or gabapentin for neuropathic pain requires renal dose adjustment, sedation and misuse counselling, and a follow-up plan; it is not emergency treatment for acute focal numbness.",
-      "Discharge only chronic peripheral patterns with normal power and gait, arranged follow-up and explicit return advice.",
-      "(AHA stroke/neurology guidance; Tintinalli; Rosen)"
+      "Discharge only chronic peripheral patterns with normal power and gait, arranged follow-up and explicit return advice. (AHA stroke/neurology guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -2687,8 +2668,7 @@
       "Refractory status: ICU, continuous anesthesia, and EEG monitoring",
       "Avoid phenytoin for toxic or alcohol-withdrawal seizures and use benzodiazepines as primary therapy; Treat the cause · sodium, infection, or withdrawal",
       "For eclampsia give magnesium sulfate 4 g IV loading under obstetric direction, control severe hypertension, and involve obstetrics and critical care immediately; then infusion per protocol",
-      "Correct hypoglycaemia and electrolytes, give thiamine when alcohol or malnutrition risk exists, and start antibiotics and aciclovir within 1 hour when meningoencephalitis is suspected; Thiamine before glucose",
-      "(NICE/AES status epilepticus guidelines; Tintinalli; Rosen)"
+      "Correct hypoglycaemia and electrolytes, give thiamine when alcohol or malnutrition risk exists, and start antibiotics and aciclovir within 1 hour when meningoencephalitis is suspected; Thiamine before glucose (NICE/AES status epilepticus guidelines; Tintinalli; Rosen)"
      ]
     },
     {
@@ -2782,7 +2762,7 @@
     {
      "title": "Treatment with doses",
      "items": [
-      "For hypoglycaemia give IV dextrose, commonly 10% dextrose 100-200 mL in adults with recheck and infusion if recurrence is likely; give thiamine 100 mg IV or higher under local Wernicke protocol when alcohol or malnutrition risk exists, without delaying glucose in severe hypoglycaemia.; treat reversible causes before sedating",
+      "For hypoglycaemia give IV dextrose, commonly 10% dextrose 100-200 mL in adults with recheck and infusion if recurrence is likely; give thiamine 100 mg IV or higher under local Wernicke protocol when alcohol or malnutrition risk exists, without delaying glucose in severe hypoglycaemia. treat reversible causes before sedating",
       "For opioid toxicity with respiratory depression titrate naloxone to ventilation, commonly 0.04-0.4 mg IV/IM in adults depending on severity and local protocol, and 0.1 mg/kg in children to a maximum of 2 mg for severe toxicity, with observation for renarcotisation.",
       "Screen for sepsis and give antibiotics within 1 hour when suspected, correct electrolytes and uraemia or liver failure with specialist help, and treat alcohol or sedative withdrawal with a benzodiazepine protocol.",
       "If meningoencephalitis is possible give ceftriaxone 2 g IV and aciclovir 10 mg/kg IV adjusted for weight and renal function within 1 hour, without delaying for lumbar puncture. (Surviving Sepsis/neurology guidance; Tintinalli; Rosen)"
@@ -2969,8 +2949,7 @@
       "Central retinal artery occlusion is a stroke equivalent: obtain ECG, BP, glucose, carotid and cardiac evaluation, and assess selected very early cases for thrombolysis only with stroke and ophthalmology specialists; do not delay transfer for ocular massage or unproven manoeuvres.",
       "If giant cell arteritis is suspected, especially age over 50 with headache, scalp tenderness, jaw claudication or visual symptoms, give immediate high-dose steroid, commonly prednisolone 40-60 mg orally or IV methylprednisolone 1 g daily when vision is threatened under specialist direction, and do not wait for ESR/CRP or biopsy; urgent ophthalmology",
       "For acute angle-closure glaucoma give acetazolamide 500 mg IV or orally when not contraindicated and topical therapy only under ophthalmology direction, with analgesia, antiemetic treatment and definitive laser iridotomy.",
-      "Retinal detachment requires urgent vitreoretinal referral, positioning advice from ophthalmology, and nil by mouth if surgery is likely; head positioning advice",
-      "(AAO/AHA vision and stroke guidance; Tintinalli; Rosen)"
+      "Retinal detachment requires urgent vitreoretinal referral, positioning advice from ophthalmology, and nil by mouth if surgery is likely; head positioning advice (AAO/AHA vision and stroke guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -3054,10 +3033,9 @@
      "title": "Treatment with doses",
      "items": [
       "Assess thrombolysis or thrombectomy eligibility with the stroke team and involve neurosurgery for cerebellar haemorrhage, hydrocephalus or declining consciousness.",
-      "Give thiamine before or with glucose when Wernicke risk exists; suspected Wernicke encephalopathy requires high-dose IV thiamine under local protocol, commonly 500 mg IV three times daily initially, rather than a single low dose.; Thiamine 100-500 mg IV per Wernicke protocol",
+      "Give thiamine before or with glucose when Wernicke risk exists; suspected Wernicke encephalopathy requires high-dose IV thiamine under local protocol, commonly 500 mg IV three times daily initially, rather than a single low dose. Thiamine 100-500 mg IV per Wernicke protocol",
       "Stop or review sedatives, alcohol, phenytoin, lithium and other culprit drugs, check B12 and electrolytes, and monitor respiration when Guillain-Barre or Miller Fisher syndrome is possible.",
-      "Physio/OT, walking aid assessment",
-      "(AHA stroke/neurology guidance; Tintinalli; Rosen)"
+      "Physio/OT, walking aid assessment (AHA stroke/neurology guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -3220,8 +3198,7 @@
       "For typical Bell palsy start prednisolone within 72 hours, commonly 50 mg orally daily for 10 days or 60 mg daily for 5 days followed by a taper under local protocol, after checking glucose, BP, pregnancy, infection risk and steroid contraindications.",
       "Add valaciclovir 1 g orally three times daily, adjusted for renal function, when Ramsay Hunt syndrome is present or severe Bell palsy treatment is directed by ENT/neurology; vesicles, severe ear pain, vertigo or hearing loss require urgent ENT review.",
       "Bilateral, recurrent, slowly progressive or parotid-mass-associated palsy requires MRI and specialist evaluation rather than simple reassurance.",
-      "Provide facial physiotherapy advice, follow-up, and return advice for weakness, speech change, eye pain or redness, vesicles or worsening swelling; reassurance.",
-      "(AAO-HNS Bell palsy guideline; Tintinalli; Rosen)"
+      "Provide facial physiotherapy advice, follow-up, and return advice for weakness, speech change, eye pain or redness, vesicles or worsening swelling; reassurance. (AAO-HNS Bell palsy guideline; Tintinalli; Rosen)"
      ]
     },
     {
@@ -3301,8 +3278,7 @@
       "After haemorrhage risk has been assessed and imaging obtained as directed, aspirin 300 mg loading followed by 75 mg daily is commonly used, but high-risk minor ischaemic stroke or TIA may receive short-course dual antiplatelet therapy with aspirin plus clopidogrel, including a clopidogrel loading dose of 300-600 mg, started within 24 hours and usually continued for about 21 days under stroke protocol.",
       "Do not start dual therapy without imaging, bleeding assessment and stroke-team direction.",
       "Anticoagulation for AF, statin therapy such as atorvastatin 80 mg for atherosclerotic disease, BP and diabetes management, and urgent carotid endarterectomy or stenting for symptomatic severe stenosis should follow stroke-team timing.",
-      "If giant cell arteritis is suspected, give prednisolone 40-60 mg immediately, or IV methylprednisolone when vision is threatened, with urgent ophthalmology/rheumatology review.",
-      "(AHA TIA/stroke guidelines; Tintinalli; Rosen)"
+      "If giant cell arteritis is suspected, give prednisolone 40-60 mg immediately, or IV methylprednisolone when vision is threatened, with urgent ophthalmology/rheumatology review. (AHA TIA/stroke guidelines; Tintinalli; Rosen)"
      ]
     },
     {
@@ -3388,8 +3364,7 @@
       "Treatment commonly includes acetazolamide 500 mg IV or orally when not contraindicated, topical beta-blocker and alpha-agonist therapy, and pilocarpine only as directed by ophthalmology after pressure begins to fall; definitive treatment is laser peripheral iridotomy, with treatment of the fellow eye as advised; topical timolol; supine.",
       "Do not start topical steroids for uveitis without ophthalmology direction.",
       "Fever, proptosis, painful eye movements, ophthalmoplegia or sinus infection suggests orbital cellulitis or cavernous sinus thrombosis and requires IV antibiotics such as ceftriaxone plus metronidazole under local policy, urgent CT, ENT and ophthalmology review.",
-      "A dilated pupil with ptosis, diplopia or thunderclap headache requires urgent CT/CTA for aneurysm and neurosurgical involvement; BP control specialist.",
-      "(AAO glaucoma/neuro-ophthalmology guidance; Tintinalli; Rosen)"
+      "A dilated pupil with ptosis, diplopia or thunderclap headache requires urgent CT/CTA for aneurysm and neurosurgical involvement; BP control specialist. (AAO glaucoma/neuro-ophthalmology guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -3562,7 +3537,7 @@
      "title": "Treatment with doses",
      "items": [
       "Involve neurosurgery and critical care early for GCS 8 or below, focal neurology, unequal pupils, posturing, seizure, open or depressed skull fracture, CSF leak, or CT bleeding.",
-      "Elevate the head to about 30 degrees when not hypotensive and no spinal contraindication exists, treat pain, agitation, fever and seizures, and maintain cerebral perfusion under specialist targets.; avoiding hypoxia, hypotension, hypoglycaemia and hyperthermia",
+      "Elevate the head to about 30 degrees when not hypotensive and no spinal contraindication exists, treat pain, agitation, fever and seizures, and maintain cerebral perfusion under specialist targets. avoiding hypoxia, hypotension, hypoglycaemia and hyperthermia",
       "Hyperosmolar therapy is for signs of herniation or raised intracranial pressure under protocol, not routine head injury.",
       "Reverse anticoagulation urgently with haematology/neurosurgery advice according to agent, and consider seizure prophylaxis only for selected high-risk injuries under specialist direction.",
       "Do not attribute reduced GCS to alcohol alone, admit for neuro-observation when vomiting, anticoagulation, intoxication, unsafe home circumstances or CT abnormality prevents safe discharge, and give written head-injury return advice. (ATLS; NICE NG232; Tintinalli; Rosen)"
@@ -3786,8 +3761,7 @@
       "Reduce dislocations promptly with procedural sedation, monitoring and post-reduction X-ray; hip dislocation, open dislocation, vascular compromise or failed reduction requires immediate orthopaedic involvement; if trained",
       "Cover open fractures with sterile saline-soaked dressings, photograph once if needed without repeated exposure, splint, update tetanus, and give IV antibiotics as soon as possible and within 1 hour when feasible, such as cefazolin 2 g IV under local open-fracture policy, adding cover for contamination or allergy as directed.",
       "Paracetamol 1 g, an NSAID only if safe, and titrated morphine may be used, with regional anaesthesia where expertise exists.",
-      "Pain out of proportion, pain on passive stretch, tense compartments, paraesthesia or pallor requires urgent surgical assessment for compartment syndrome; remove casts and constrictive dressings and keep the limb at heart level.",
-      "(ATLS; BOAST guidance; Tintinalli; Rosen)"
+      "Pain out of proportion, pain on passive stretch, tense compartments, paraesthesia or pallor requires urgent surgical assessment for compartment syndrome; remove casts and constrictive dressings and keep the limb at heart level. (ATLS; BOAST guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -3866,8 +3840,7 @@
       "Assess rabies risk by animal, geography and exposure category and start post-exposure prophylaxis and immunoglobulin through public-health or specialist pathways without waiting for symptoms.",
       "For snake or scorpion envenomation immobilise the limb, remove rings, mark and time swelling, avoid tourniquets, incision, suction and traditional remedies, monitor airway, neurology, coagulation, CK and renal function, and obtain poison-centre advice before antivenom.",
       "Pressure immobilisation is species- and region-specific and should follow local toxicology guidance.",
-      "Admit systemic envenomation, deep hand bites, immunocompromise, spreading infection or uncertain rabies management.",
-      "(Goldfrank Toxicology; WHO rabies guidance; Tintinalli; Rosen)"
+      "Admit systemic envenomation, deep hand bites, immunocompromise, spreading infection or uncertain rabies management. (Goldfrank Toxicology; WHO rabies guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -3943,9 +3916,8 @@
      "items": [
       "Remove the patient from water safely and start CPR with ventilations for apnoea or ineffective breathing, including initial rescue breaths under resuscitation protocol, because drowning arrest is primarily hypoxic.",
       "Give high-flow oxygen, suction secretions, secure the airway early when hypoxaemic, apnoeic or unable to protect it, and use PEEP when intubated for pulmonary oedema or aspiration.",
-      "Remove wet clothing, measure core temperature, actively rewarm hypothermia, monitor ECG and electrolytes, and continue prolonged resuscitation in hypothermic arrest while arranging extracorporeal rewarming assessment where available.; if <35 C",
-      "Salbutamol nebuliser may help bronchospasm, but antibiotics and steroids are not routine without infection or another indication.",
-      "(ATLS; AHA/ERC drowning guidance; Tintinalli; Rosen)"
+      "Remove wet clothing, measure core temperature, actively rewarm hypothermia, monitor ECG and electrolytes, and continue prolonged resuscitation in hypothermic arrest while arranging extracorporeal rewarming assessment where available. if <35 C",
+      "Salbutamol nebuliser may help bronchospasm, but antibiotics and steroids are not routine without infection or another indication. (ATLS; AHA/ERC drowning guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -4019,8 +3991,7 @@
     {
      "title": "Treatment with doses",
      "items": [
-      "Give IV fluids for rhabdomyolysis under protocol, targeting adequate urine output while monitoring for overload and compartment syndrome, treat hyperkalaemia and arrhythmia under ALS guidance, update tetanus, and obtain surgical or burn review for deep, circumferential or compartment-threatening injury.",
-      "(ATLS; Tintinalli; Rosen)"
+      "Give IV fluids for rhabdomyolysis under protocol, targeting adequate urine output while monitoring for overload and compartment syndrome, treat hyperkalaemia and arrhythmia under ALS guidance, update tetanus, and obtain surgical or burn review for deep, circumferential or compartment-threatening injury. (ATLS; Tintinalli; Rosen)"
      ]
     },
     {
@@ -4091,8 +4062,7 @@
       "Stop active cooling around 38.5-39°C to avoid overshoot, use benzodiazepines for shivering or agitation, and do not rely on paracetamol or NSAIDs because they do not treat environmental hyperthermia and may worsen organ injury.",
       "For hypothermia handle gently, remove wet clothing, insulate, give warmed oxygen and warmed IV fluids in 250-500 mL boluses when hypotensive, monitor for arrhythmia, and involve critical care and extracorporeal rewarming services for severe hypothermia or cardiac arrest.",
       "Rewarm frostbite in 37-39°C water for about 30 minutes only when refreezing can be prevented, give analgesia and tetanus update, avoid rubbing or dry heat, and obtain burn or vascular advice.",
-      "Admit heat stroke, severe hypothermia, rhabdomyolysis, AKI, coagulopathy or altered consciousness to HDU/ICU.",
-      "(ATLS; Tintinalli; Rosen)"
+      "Admit heat stroke, severe hypothermia, rhabdomyolysis, AKI, coagulopathy or altered consciousness to HDU/ICU. (ATLS; Tintinalli; Rosen)"
      ]
     },
     {
@@ -4239,8 +4209,7 @@
       "Document verbatim statements, injury pattern, body map and photographs only with consent or lawful authority, and avoid discharging the patient with an alleged perpetrator or into an unsafe setting.",
       "Strangulation requires assessment for airway injury, carotid or vertebral dissection, stroke, hypoxic brain injury and delayed deterioration, with CT neck/angiography and admission or observation according to symptoms and local pathway.",
       "After sexual assault offer forensic examination, pregnancy testing, emergency contraception within the effective window, STI prophylaxis and HIV post-exposure prophylaxis assessment urgently, ideally within 72 hours, through specialist services.",
-      "Give analgesia, wound care and tetanus update, assess head, neck, chest and abdominal injury, and make same-day safeguarding referrals for children and vulnerable adults.",
-      "(ATLS; NICE NG89; Tintinalli; Rosen)"
+      "Give analgesia, wound care and tetanus update, assess head, neck, chest and abdominal injury, and make same-day safeguarding referrals for children and vulnerable adults. (ATLS; NICE NG89; Tintinalli; Rosen)"
      ]
     },
     {
@@ -4310,8 +4279,7 @@
       "Give isotonic fluids early for prolonged crush, commonly 1-1.5 L/hour in adults without contraindication under specialist or major-trauma guidance, adjusting for age, cardiac or renal disease, urine output and compartment pressures.",
       "Check potassium, calcium, phosphate, CK, creatinine, blood gas and urine output repeatedly, treat hyperkalaemia immediately with calcium for ECG changes, insulin-dextrose, salbutamol and other protocol therapy, and involve renal and critical care early for AKI, refractory hyperkalaemia or acidosis.",
       "Give titrated analgesia, splint fractures, assess compartments, and obtain urgent surgical review for compartment syndrome; fasciotomy decisions require specialist assessment because opening dead muscle can worsen infection and bleeding.",
-      "Avoid routine bicarbonate or mannitol without specialist advice.",
-      "(ATLS; Tintinalli; Rosen)"
+      "Avoid routine bicarbonate or mannitol without specialist advice. (ATLS; Tintinalli; Rosen)"
      ]
     },
     {
@@ -4388,8 +4356,7 @@
       "Handle the amputated part minimally: wrap it in saline-moistened gauze, seal it in a plastic bag, place that bag on ice or cold packs without direct ice contact, label it with patient identity and time, and send it with the patient.",
       "Give titrated analgesia, splint the limb, update tetanus, and start open-wound antibiotics such as cefazolin 2 g IV under local policy, adding gram-negative cover such as gentamicin only with weight, renal function and pharmacy dosing; morphine.",
       "Call hand, plastics, vascular and orthopaedic surgery or the replantation centre immediately, obtain X-rays of stump and part when this does not delay transfer, and use CT angiography only in a stable patient when it changes management.",
-      "Do not discard tissue, freeze the part, or delay transfer for non-essential imaging when replantation may be possible.",
-      "(ATLS; BOAST guidance; Tintinalli; Rosen)"
+      "Do not discard tissue, freeze the part, or delay transfer for non-essential imaging when replantation may be possible. (ATLS; BOAST guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -4465,8 +4432,7 @@
       "O2 15 L non-rebreather",
       "Give isotonic fluids, commonly 1 L in an adult with decompression sickness when not contraindicated, reassessing for pulmonary oedema and urinary retention.",
       "Treat tension or large pneumothorax with chest drainage before recompression or air transfer, and assess ear, sinus, lung and neurological injury.",
-      "Do not use head-down or left-lateral positioning as a substitute for oxygen and urgent recompression assessment.",
-      "(ATLS; DAN diving guidance; Tintinalli; Rosen)"
+      "Do not use head-down or left-lateral positioning as a substitute for oxygen and urgent recompression assessment. (ATLS; DAN diving guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -4639,8 +4605,7 @@
       "Magnesium sulfate 25-50 mg/kg IV, commonly 40 mg/kg to a maximum of 2 g, may be used in severe asthma under paediatric/HDU direction with BP monitoring; MgSO4",
       "For croup give dexamethasone 0.15 mg/kg orally, maximum 16 mg, and nebulised adrenaline for severe stridor at rest with observation for rebound.",
       "Consider foreign body with sudden choking, monophonic wheeze or air trapping, bronchiolitis in infants, pneumonia, anaphylaxis and cardiac disease.",
-      "Use blood gas and CXR selectively for severe, focal or atypical disease, and admit for oxygen need, poor feeding, increased work of breathing, apnoea or inadequate response.",
-      "(Harriet Lane; NICE NG80; Tintinalli; Rosen)"
+      "Use blood gas and CXR selectively for severe, focal or atypical disease, and admit for oxygen need, poor feeding, increased work of breathing, apnoea or inadequate response. (Harriet Lane; NICE NG80; Tintinalli; Rosen)"
      ]
     },
     {
@@ -4718,8 +4683,7 @@
       "Ondansetron 0.15 mg/kg to a maximum of 4 mg may help vomiting that blocks oral rehydration in an appropriate child, generally over 6 months, after considering QT risk and obstruction.",
       "Shock requires IV or IO isotonic fluid 10 mL/kg boluses with reassessment after each bolus and paediatric escalation.",
       "Check glucose, electrolytes, urea, creatinine and blood gas when IV therapy, severe dehydration, altered consciousness or hypernatraemia is present; correct sodium slowly under paediatric direction, especially hypernatraemia, and calculate deficit plus maintenance on a paediatric fluid chart.",
-      "Give paracetamol 15 mg/kg for fever discomfort, avoid NSAIDs in dehydration or AKI, and admit shock, severe dehydration, electrolyte abnormality, failed oral rehydration, bloody stool with illness, or diagnostic uncertainty.",
-      "(Harriet Lane; NICE NG29; Tintinalli; Rosen)"
+      "Give paracetamol 15 mg/kg for fever discomfort, avoid NSAIDs in dehydration or AKI, and admit shock, severe dehydration, electrolyte abnormality, failed oral rehydration, bloody stool with illness, or diagnostic uncertainty. (Harriet Lane; NICE NG29; Tintinalli; Rosen)"
      ]
     },
     {
@@ -4867,9 +4831,8 @@
      "items": [
       "Do not label inconsolable crying as colic until the infant has been fully undressed and examined for hair tourniquet, corneal abrasion, fracture, hernia, testicular torsion, intussusception, volvulus, urinary infection, meningitis and non-accidental injury.",
       "Check temperature, glucose when unwell, feeding, urine and stool output, fontanelle, tone, abdomen, genitals, digits and skin, and involve paediatrics early for age under 3 months, ill appearance, bilious vomiting, blood in stool, abdominal distension, lethargy or safeguarding concern.",
-      "Give paracetamol 15 mg/kg and ibuprofen 10 mg/kg only when age, hydration and renal perfusion permit.; ibuprofen 10 mg/kg >3 months",
-      "Give IV fluid 10 mL/kg boluses for shock or significant dehydration with reassessment, and ceftriaxone 50-80 mg/kg IV after cultures when sepsis is suspected under paediatric protocol.",
-      "(Harriet Lane; Tintinalli; Rosen)"
+      "Give paracetamol 15 mg/kg and ibuprofen 10 mg/kg only when age, hydration and renal perfusion permit. ibuprofen 10 mg/kg >3 months",
+      "Give IV fluid 10 mL/kg boluses for shock or significant dehydration with reassessment, and ceftriaxone 50-80 mg/kg IV after cultures when sepsis is suspected under paediatric protocol. (Harriet Lane; Tintinalli; Rosen)"
      ]
     },
     {
@@ -4937,7 +4900,7 @@
     {
      "title": "Treatment with doses",
      "items": [
-      "For hypoglycaemia give 10% dextrose 2 mL/kg IV in neonates and up to 5 mL/kg in older children under paediatric protocol, recheck glucose, and start maintenance dextrose to prevent recurrence.; dehydration",
+      "For hypoglycaemia give 10% dextrose 2 mL/kg IV in neonates and up to 5 mL/kg in older children under paediatric protocol, recheck glucose, and start maintenance dextrose to prevent recurrence. dehydration",
       "Start neonatal antibiotics, including amoxicillin for Listeria cover where protocol requires, and aciclovir 20 mg/kg IV adjusted for age and renal function when HSV risk exists, without delaying for every investigation.",
       "Prostaglandin E1 for suspected duct-dependent circulation must be started only with neonatal/cardiology advice because apnoea and hypotension are common. (Harriet Lane; NICE NG51; Tintinalli; Rosen)"
      ]
@@ -5013,7 +4976,7 @@
     {
      "title": "Treatment with doses",
      "items": [
-      "Bilious vomiting in a child is bowel obstruction or malrotation with volvulus until proven otherwise: keep nil by mouth, obtain IV access, check glucose and electrolytes, place a nasogastric tube when distended or obstructed, and obtain urgent paediatric surgical review and imaging.; to exclude raised intracranial pressure, DKA, adrenal crisis, intussusception, pyloric stenosis and testicular torsion; contrast studies for obstruction under surgical direction",
+      "Bilious vomiting in a child is bowel obstruction or malrotation with volvulus until proven otherwise: keep nil by mouth, obtain IV access, check glucose and electrolytes, place a nasogastric tube when distended or obstructed, and obtain urgent paediatric surgical review and imaging. to exclude raised intracranial pressure, DKA, adrenal crisis, intussusception, pyloric stenosis and testicular torsion; contrast studies for obstruction under surgical direction",
       "Give IV isotonic fluid 10 mL/kg boluses for shock with reassessment, then deficit and maintenance fluids under paediatric direction, correcting chloride, potassium and metabolic alkalosis before pyloromyotomy.",
       "Ondansetron 0.15 mg/kg to a maximum of 4 mg should be used only after obstruction and raised intracranial pressure have been considered and QT risk assessed.",
       "Admit dehydration, electrolyte abnormality, bilious or bloody vomiting, projectile vomiting with poor weight gain, altered consciousness or diagnostic uncertainty. (Harriet Lane; Tintinalli; Rosen)"
@@ -5172,8 +5135,7 @@
       "Do not induce vomiting, perform blind finger sweeps, or give laxatives to speed passage.",
       "CT is reserved for suspected complications and must not delay removal.",
       "Antibiotics are for perforation, mediastinitis or infection under specialist direction.",
-      "Discharge only when imaging and specialist advice confirm safe passage or removal, symptoms have resolved, and return advice covers drooling, vomiting, pain, fever and breathing difficulty.",
-      "(Harriet Lane; NASPGHAN guidance; Tintinalli; Rosen)"
+      "Discharge only when imaging and specialist advice confirm safe passage or removal, symptoms have resolved, and return advice covers drooling, vomiting, pain, fever and breathing difficulty. (Harriet Lane; NASPGHAN guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -5324,8 +5286,7 @@
      "title": "Treatment with doses",
      "items": [
       "Treat hypoglycaemia with 10% dextrose 2 mL/kg IV in neonates and up to 5 mL/kg in older children under protocol, give weight-based antibiotics and aciclovir when sepsis or HSV is suspected, and use caffeine only for apnoea of prematurity under neonatal direction; formulary",
-      "Assess safeguarding when injury, inconsistent history or recurrent unexplained events are present, and discharge only low-risk infants after paediatric assessment, caregiver education, safe-sleep advice and explicit return instructions.",
-      "(Harriet Lane; AAP BRUE guidance; Tintinalli; Rosen)"
+      "Assess safeguarding when injury, inconsistent history or recurrent unexplained events are present, and discharge only low-risk infants after paediatric assessment, caregiver education, safe-sleep advice and explicit return instructions. (Harriet Lane; AAP BRUE guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -5395,8 +5356,7 @@
      "title": "Treatment with doses",
      "items": [
       "Start phototherapy at NICE threshold levels, support breastfeeding and hydration, and do not stop breastfeeding routinely; IV fluids are for dehydration, poor intake or specialist direction, not a substitute for phototherapy.",
-      "Exchange transfusion and IV immunoglobulin are neonatal-team decisions for severe haemolysis or bilirubin approaching exchange threshold despite intensive phototherapy.",
-      "(Harriet Lane; NICE NG98; Tintinalli; Rosen)"
+      "Exchange transfusion and IV immunoglobulin are neonatal-team decisions for severe haemolysis or bilirubin approaching exchange threshold despite intensive phototherapy. (Harriet Lane; NICE NG98; Tintinalli; Rosen)"
      ]
     },
     {
@@ -5476,8 +5436,7 @@
       "Ruptured ectopic pregnancy or uncontrolled bleeding requires blood products, major-haemorrhage activation and immediate theatre; balanced transfusion shocked.",
       "Tranexamic acid 1 g IV is indicated for postpartum haemorrhage within 3 hours and may be considered in major bleeding under specialist protocol, but it is not routine treatment for all vaginal bleeding.",
       "Give anti-D immunoglobulin to Rh-negative patients after sensitising events according to gestation, Kleihauer testing and local policy.",
-      "Treat septic abortion or pelvic infection with broad-spectrum antibiotics under gynaecology guidance, provide analgesia, and arrange early-pregnancy or gynaecology follow-up with explicit return advice for heavy bleeding, pain, fever, dizziness or shoulder-tip pain.",
-      "(ACOG guidance; Tintinalli; Rosen)"
+      "Treat septic abortion or pelvic infection with broad-spectrum antibiotics under gynaecology guidance, provide analgesia, and arrange early-pregnancy or gynaecology follow-up with explicit return advice for heavy bleeding, pain, fever, dizziness or shoulder-tip pain. (ACOG guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -5548,8 +5507,7 @@
       "Sudden severe unilateral pelvic pain with vomiting is ovarian torsion until proven otherwise; pelvic ultrasound with Doppler is useful but normal flow does not exclude torsion, and strong clinical suspicion requires laparoscopy without delay.",
       "Ruptured ectopic pregnancy requires blood products and immediate theatre.",
       "For pelvic inflammatory disease start antibiotics promptly under local policy, commonly ceftriaxone 1 g IM or IV once plus doxycycline 100 mg orally twice daily and metronidazole 500 mg orally twice daily for 14 days, adjusting for allergy, pregnancy, severity and local resistance, with STI testing, partner treatment advice and follow-up.",
-      "Morphine titrated IV or an NSAID when safe and ondansetron 4 mg IV may be used for symptoms.",
-      "(ACOG guidance; Tintinalli; Rosen)"
+      "Morphine titrated IV or an NSAID when safe and ondansetron 4 mg IV may be used for symptoms. (ACOG guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -5623,8 +5581,7 @@
       "Abruption or praevia bleeding requires large-bore IV access, crossmatch, coagulation and fibrinogen assessment, blood products, anti-D when indicated, and immediate obstetric theatre readiness; avoid digital examination until praevia is excluded.",
       "Suspected PE, sepsis or ectopic pregnancy should not be undertreated because of pregnancy: use pregnancy-appropriate imaging, anticoagulation and antibiotics with specialist advice.",
       "Give anti-D after sensitising events in Rh-negative patients under local policy.",
-      "Admit hypertension, bleeding, pain, reduced fetal movements, infection, preterm labour or abnormal fetal assessment to labour ward, HDU or ICU according to severity.",
-      "(ACOG guidance; NICE NG133; Tintinalli; Rosen)"
+      "Admit hypertension, bleeding, pain, reduced fetal movements, infection, preterm labour or abnormal fetal assessment to labour ward, HDU or ICU according to severity. (ACOG guidance; NICE NG133; Tintinalli; Rosen)"
      ]
     },
     {
@@ -5777,8 +5734,7 @@
       "Avoid digital vaginal examination in preterm prelabour rupture of membranes unless labour or cord prolapse assessment requires it, because it increases infection risk.",
       "Cord prolapse is an emergency: call obstetrics and anaesthesia, keep pressure off the cord by elevating the presenting part, use knee-chest or exaggerated Sims position, fill the bladder only under obstetric direction, and prepare for immediate caesarean delivery.",
       "Preterm rupture requires obstetric-directed antibiotics, commonly erythromycin-based regimens under local protocol, antenatal corticosteroids at eligible gestations, magnesium sulfate for fetal neuroprotection at early gestations, and tocolysis only by obstetric decision; preterm PROM/GBS obstetric protocol.",
-      "Give anti-D when indicated in Rh-negative patients.",
-      "(ACOG guidance; NICE NG25; Tintinalli; Rosen)"
+      "Give anti-D when indicated in Rh-negative patients. (ACOG guidance; NICE NG25; Tintinalli; Rosen)"
      ]
     },
     {
@@ -5846,8 +5802,7 @@
      "title": "Treatment with doses",
      "items": [
       "Reduced fetal movement requires same-day obstetric assessment; do not reassure with a home Doppler, sugary drink, or advice to wait at home.",
-      "Treat maternal causes such as pre-eclampsia, abruption, infection or trauma, give anti-D after trauma or sensitising events in Rh-negative patients under local policy, and plan delivery according to gestation, CTG, scan findings and maternal condition.",
-      "(RCOG Green-top Guideline 57; ACOG guidance; Tintinalli; Rosen)"
+      "Treat maternal causes such as pre-eclampsia, abruption, infection or trauma, give anti-D after trauma or sensitising events in Rh-negative patients under local policy, and plan delivery according to gestation, CTG, scan findings and maternal condition. (RCOG Green-top Guideline 57; ACOG guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -5915,7 +5870,7 @@
     {
      "title": "Treatment with doses",
      "items": [
-      "Mastitis should usually continue breastfeeding or expressing to avoid engorgement, with effective milk removal, analgesia, warm or cold compresses according to comfort and lactation advice, and antibiotics when infection is likely or symptoms persist.; immune suppression",
+      "Mastitis should usually continue breastfeeding or expressing to avoid engorgement, with effective milk removal, analgesia, warm or cold compresses according to comfort and lactation advice, and antibiotics when infection is likely or symptoms persist. immune suppression",
       "Flucloxacillin 500 mg orally four times daily or cephalexin under local policy and allergy status is commonly used, with review within 24-48 hours; paracetamol 1 g and ibuprofen 400 mg may be used when safe in adults.",
       "Breast abscess requires ultrasound-guided aspiration or drainage by the breast team, culture of drained fluid, and antibiotics; admit sepsis, large abscess, immunocompromise or necrotising infection.",
       "A non-lactating mass, skin dimpling, nipple discharge, peau d'orange, persistent erythema or non-resolving inflammation requires urgent breast-clinic assessment and cancer pathway imaging or biopsy. (Tintinalli; Rosen)"
@@ -6063,7 +6018,7 @@
     {
      "title": "Treatment with doses",
      "items": [
-      "Give broad-spectrum antibiotics according to likely source and local policy, fluids in 250-500 mL boluses with reassessment in adults, and norepinephrine through critical-care guidance when MAP remains below 65 mmHg despite fluids; larger early crystalloid volumes, commonly 30 mL/kg within 3 hours, are used in septic shock unless contraindicated.; high-risk sepsis",
+      "Give broad-spectrum antibiotics according to likely source and local policy, fluids in 250-500 mL boluses with reassessment in adults, and norepinephrine through critical-care guidance when MAP remains below 65 mmHg despite fluids; larger early crystalloid volumes, commonly 30 mL/kg within 3 hours, are used in septic shock unless contraindicated. high-risk sepsis",
       "Examine chest, urine, abdomen, skin, perineum, joints, lines and central nervous system, and consider meningitis, necrotising fasciitis, toxic shock, endocarditis, malaria after travel, and immunocompromise.",
       "Paracetamol 1 g may improve comfort but must not mask reassessment.",
       "Admit to HDU/ICU for shock, lactate elevation, hypoxaemia, altered mentation, AKI or need for vasopressors; discharge only when the source is benign, vitals and labs are reassuring, oral therapy and follow-up are arranged, and return advice is explicit. (Surviving Sepsis Campaign; Tintinalli; Rosen)"
@@ -6157,8 +6112,7 @@
       "Sodium bicarbonate may be used for tricyclic toxicity with wide QRS under poison-centre direction, with potassium and pH monitoring; monitor QRS/QT, target serum alkalinization per poison center, watch potassium.",
       "High-dose insulin with glucose, vasopressors, antidotes and dialysis for beta-blocker, calcium-channel blocker, lithium, salicylate, toxic alcohol or other poisonings require toxicology and critical-care guidance; severe acidosis.",
       "Admit airway risk, arrhythmia, acidosis, low GCS or delayed-toxicity agents, and arrange psychiatric assessment and safety planning after medical clearance for self-harm.",
-      "Targeted antidotes: atropine and pralidoxime for organophosphates, fomepizole for toxic alcohols, hydroxocobalamin for cyanide",
-      "(Goldfrank Toxicology; Tintinalli; Rosen)"
+      "Targeted antidotes: atropine and pralidoxime for organophosphates, fomepizole for toxic alcohols, hydroxocobalamin for cyanide (Goldfrank Toxicology; Tintinalli; Rosen)"
      ]
     },
     {
@@ -6312,8 +6266,7 @@
       "Give paracetamol 1 g and an NSAID only if safe, reserve opioids for short-term severe pain with laxative co-prescription, encourage activity and avoid bed rest.",
       "Suspected spinal sepsis requires cultures, broad-spectrum antibiotics within 1 hour under local policy, MRI and spinal referral; do not delay antibiotics in septic shock for imaging.",
       "Malignant cord compression may require dexamethasone under specialist direction, while traumatic spinal cord injury does not routinely receive steroids.",
-      "Ruptured AAA requires major-haemorrhage activation, blood products, permissive hypotension under vascular guidance and immediate theatre or endovascular repair.",
-      "(NICE NG59; Tintinalli; Rosen)"
+      "Ruptured AAA requires major-haemorrhage activation, blood products, permissive hypotension under vascular guidance and immediate theatre or endovascular repair. (NICE NG59; Tintinalli; Rosen)"
      ]
     },
     {
@@ -6451,10 +6404,9 @@
      "title": "Treatment with doses",
      "items": [
       "Purpuric rash with fever or ill appearance requires immediate meningococcal treatment, commonly ceftriaxone 2 g IV in adults after cultures if this causes no delay, fluids for shock and critical-care involvement.",
-      "Stop the culprit drug immediately in Stevens-Johnson syndrome, toxic epidermal necrolysis or DRESS, protect skin and eyes, correct fluids and electrolytes, avoid unnecessary antibiotics and invasive lines, and obtain urgent dermatology, ophthalmology and burn-centre advice.; analgesia",
+      "Stop the culprit drug immediately in Stevens-Johnson syndrome, toxic epidermal necrolysis or DRESS, protect skin and eyes, correct fluids and electrolytes, avoid unnecessary antibiotics and invasive lines, and obtain urgent dermatology, ophthalmology and burn-centre advice. analgesia",
       "Necrotising fasciitis requires broad-spectrum antibiotics and emergency surgical debridement without waiting for imaging.",
-      "For benign urticaria or eczema use antihistamines, emollients and topical steroids under formulary guidance, and give adrenaline IM immediately if anaphylaxis is present.",
-      "(Tintinalli; Rosen)"
+      "For benign urticaria or eczema use antihistamines, emollients and topical steroids under formulary guidance, and give adrenaline IM immediately if anaphylaxis is present. (Tintinalli; Rosen)"
      ]
     },
     {
@@ -6674,8 +6626,7 @@
      "items": [
       "After pressure fails, topical vasoconstrictor and local anaesthetic under local policy can aid examination, silver nitrate cautery of a visible anterior vessel, or anterior nasal packing; posterior packing requires admission and monitoring because of hypoxia and aspiration risk.",
       "Tranexamic acid may be used topically or IV in selected major bleeding under local protocol, but it does not replace pressure, packing, cautery or ENT control; TXA 1 g IV",
-      "Reverse anticoagulation only for severe or uncontrolled bleeding with haematology advice, treat hypertension by addressing pain, anxiety and bleeding rather than rapid BP lowering, and assess skull-base fracture after significant trauma.",
-      "(Tintinalli; Rosen)"
+      "Reverse anticoagulation only for severe or uncontrolled bleeding with haematology advice, treat hypertension by addressing pain, anxiety and bleeding rather than rapid BP lowering, and assess skull-base fracture after significant trauma. (Tintinalli; Rosen)"
      ]
     },
     {
@@ -6751,8 +6702,7 @@
       "Treat the cause with oxygen, dextrose, antibiotics, fluids or withdrawal therapy as indicated, and give thiamine 200-300 mg IV under local protocol when alcohol or malnutrition risk exists, without delaying glucose in severe hypoglycaemia.",
       "Oral lorazepam 1-2 mg may be used for agitation when safe; rapid tranquillisation by IM lorazepam, haloperidol, droperidol or other agents must follow local protocol with ECG, BP, respiratory and sedation monitoring, avoiding prolonged or prone restraint.",
       "Consider serotonin syndrome, neuroleptic malignant syndrome, anticholinergic toxicity, stimulant toxicity and alcohol or benzodiazepine withdrawal, checking CK, electrolytes, blood gas and ECG in severe agitation.",
-      "Admit delirium, intoxication, withdrawal, medical instability or unsafe risk, and use mental-health legal pathways through psychiatry after medical assessment.",
-      "(NICE NG10; Tintinalli; Rosen)"
+      "Admit delirium, intoxication, withdrawal, medical instability or unsafe risk, and use mental-health legal pathways through psychiatry after medical assessment. (NICE NG10; Tintinalli; Rosen)"
      ]
     },
     {
@@ -6823,8 +6773,7 @@
       "Compartment syndrome requires removal of constrictive dressings, limb at heart level, urgent surgical assessment and fasciotomy evaluation.",
       "Cellulitis treatment commonly uses flucloxacillin or cephalexin under local policy for mild infection and IV therapy for severe, septic, diabetic-foot, hand, face, bite-related or immunocompromised infection, with review of spread and systemic response.",
       "DVT should be assessed by clinical probability, D-dimer only within an approved algorithm, duplex ultrasound and anticoagulation after bleeding-risk assessment; phlegmasia with a painful blue swollen limb requires urgent vascular review and anticoagulation or intervention.",
-      "Admit sepsis, diabetic foot infection, uncertain diagnosis, IV antibiotic need, compartment or necrotising concern, or PE symptoms.",
-      "(Tintinalli; NICE NG158; Rosen)"
+      "Admit sepsis, diabetic foot infection, uncertain diagnosis, IV antibiotic need, compartment or necrotising concern, or PE symptoms. (Tintinalli; NICE NG158; Rosen)"
      ]
     },
     {
@@ -6902,8 +6851,7 @@
       "Transfuse according to haemoglobin, symptoms, active bleeding, cardiac disease and local threshold rather than fatigue alone.",
       "Suspected adrenal crisis requires hydrocortisone 100 mg IV immediately, IV fluids, glucose and electrolyte correction, and endocrine/critical-care involvement without waiting for cortisol results; Thiamine.",
       "Thyroid storm, DKA, sepsis, ACS and severe electrolyte disturbance require disease-specific emergency treatment and admission.",
-      "Discharge only when unstable causes are excluded, follow-up and red-flag return advice are explicit, and urgent outpatient pathways are arranged for unexplained weight loss, anaemia or persistent systemic symptoms.",
-      "(Tintinalli; Rosen)"
+      "Discharge only when unstable causes are excluded, follow-up and red-flag return advice are explicit, and urgent outpatient pathways are arranged for unexplained weight loss, anaemia or persistent systemic symptoms. (Tintinalli; Rosen)"
      ]
     },
     {
@@ -6972,8 +6920,7 @@
       "For a blocked or displaced tracheostomy follow the tracheostomy emergency algorithm, call anaesthesia and ENT immediately, give oxygen to face and tracheostomy, suction and remove or replace the inner cannula, check capnography, and do not blindly reinsert a tube through a fresh tract because false passage can be fatal; O2 face + tracheostomy.",
       "Stop feeds or infusions when feeding-tube or line misplacement is suspected, do not force flushing or reinsertion against resistance or pain, and confirm position by approved pH, capnography, X-ray or contrast methods according to device type.",
       "Line sepsis requires cultures from line and peripheral vein, antibiotics within 1 hour when septic, and specialist advice on line removal.",
-      "Blocked urinary catheter with retention requires bladder scan and aseptic catheter change or urology help.",
-      "(Tintinalli; device pathways; Rosen)"
+      "Blocked urinary catheter with retention requires bladder scan and aseptic catheter change or urology help. (Tintinalli; device pathways; Rosen)"
      ]
     },
     {
@@ -7119,8 +7066,7 @@
       "Give titrated IV benzodiazepines such as lorazepam or diazepam for agitation, rigidity and hyperthermia, start aggressive external cooling when temperature is above about 39°C, give IV fluids, and correct electrolytes and acidosis.",
       "Cyproheptadine may be considered only on poison-centre advice when oral or nasogastric administration is safe; it must not delay benzodiazepines, cooling or ICU care.",
       "Avoid antipsychotics, bromocriptine, succinylcholine, prolonged physical restraint and other drugs that worsen hyperthermia or rigidity.",
-      "Refractory hyperthermia or rigidity requires ICU sedation, paralysis with non-depolarising agents and ventilation.",
-      "(Goldfrank Toxicology; Tintinalli; Rosen)"
+      "Refractory hyperthermia or rigidity requires ICU sedation, paralysis with non-depolarising agents and ventilation. (Goldfrank Toxicology; Tintinalli; Rosen)"
      ]
     },
     {
@@ -7197,8 +7143,7 @@
       "Give oxygen and bronchodilators for inhalation injury, copious irrigation for eye or skin chemical burns, and specific antidotes only under specialist advice; organophosphate poisoning may require atropine titrated to drying of secretions and pralidoxime under toxicology direction; O2/bronchodilator inhalation; Antiemetic/fluids.",
       "Potassium iodide, decorporation therapy and radiation dose assessment are specialist decisions based on isotope, timing and exposure, not routine ED treatment.",
       "Obtain blood gas, lactate, ECG, glucose, CXR for inhalation injury, cholinesterase only through specialist pathways, and serial CBC with lymphocyte count for significant radiation exposure.",
-      "Admit symptomatic inhalation, burns, systemic toxicity, high-dose radiation exposure or uncertain contamination, with isolation and notification under local CBRNE protocol.",
-      "(Goldfrank Toxicology; CBRNE guidance; Tintinalli; Rosen)"
+      "Admit symptomatic inhalation, burns, systemic toxicity, high-dose radiation exposure or uncertain contamination, with isolation and notification under local CBRNE protocol. (Goldfrank Toxicology; CBRNE guidance; Tintinalli; Rosen)"
      ]
     },
     {
@@ -14876,8 +14821,7 @@
       "Pleural effusions and fissural fluid",
       "Cardiothoracic ratio >0.50 on an erect PA film supports cardiomegaly.",
       "BNP <100 pg/mL or NT-proBNP <300 pg/mL makes acute heart failure unlikely.",
-      "Sit up, oxygen only if SpO2 <90%, CPAP for hypoxemic respiratory distress, furosemide 20-40 mg IV if diuretic-naive or 1-2 times the usual daily oral dose IV if already taking loop diuretics, and nitroglycerin 0.3-0.4 mg sublingual or infusion starting 10 micrograms/min only if systolic BP is adequate, commonly >110 mmHg.",
-      "(Source: ESC Heart Failure Guideline 2021, focused update 2023.)"
+      "Sit up, oxygen only if SpO2 <90%, CPAP for hypoxemic respiratory distress, furosemide 20-40 mg IV if diuretic-naive or 1-2 times the usual daily oral dose IV if already taking loop diuretics, and nitroglycerin 0.3-0.4 mg sublingual or infusion starting 10 micrograms/min only if systolic BP is adequate, commonly >110 mmHg. (Source: ESC Heart Failure Guideline 2021, focused update 2023.)"
      ]
     },
     {
@@ -14943,8 +14887,7 @@
       "Look for effusion, cavitation, abscess",
       "Add severity and treatment numbers: assess CURB-65/PSI, lactate and blood cultures in severe disease, and give antibiotics promptly, within 1 hour if septic shock.",
       "Example severe community-acquired pneumonia regimen is ceftriaxone 1-2 g IV daily plus azithromycin 500 mg IV/PO daily, adjusted to local resistance and allergy.",
-      "Target SpO2 94-98% for most adults, 88-92% if at risk of hypercapnia.",
-      "(Source: ATS/IDSA Community-Acquired Pneumonia Guideline 2019; Surviving Sepsis Campaign 2021.)"
+      "Target SpO2 94-98% for most adults, 88-92% if at risk of hypercapnia. (Source: ATS/IDSA Community-Acquired Pneumonia Guideline 2019; Surviving Sepsis Campaign 2021.)"
      ]
     },
     {
@@ -15010,8 +14953,7 @@
       "Ultrasound: anechoic/complex fluid, septations",
       "Light criteria for an exudate are pleural/serum protein ratio >0.5, pleural/serum LDH ratio >0.6, or pleural LDH >2/3 the upper limit of normal serum LDH.",
       "In parapneumonic effusion, frank pus, positive Gram stain/culture, or pleural pH <7.20 generally requires drainage.",
-      "About 200-300 mL blunts the costophrenic angle on erect PA film; ultrasound should guide thoracentesis.",
-      "(Source: BTS Pleural Disease Guideline 2023; Tintinalli/Rosen.)"
+      "About 200-300 mL blunts the costophrenic angle on erect PA film; ultrasound should guide thoracentesis. (Source: BTS Pleural Disease Guideline 2023; Tintinalli/Rosen.)"
      ]
     },
     {
@@ -15076,8 +15018,7 @@
       "Subcutaneous emphysema, pneumothorax, effusion",
       "CT contrast: esophageal wall defect / extraluminal contrast",
       "Mackler triad is present in a minority, so its absence does not exclude Boerhaave syndrome.",
-      "Nil by mouth, urgent CT with IV contrast plus oral contrast as advised, broad-spectrum antibiotics such as piperacillin-tazobactam 4.5 g IV every 6 hours, IV PPI such as pantoprazole 40 mg, resuscitation, and immediate thoracic surgery/gastroenterology referral; consider antifungal cover with specialist advice.",
-      "(Source: WSES Guidelines for Esophageal Emergencies; Tintinalli/Rosen.)"
+      "Nil by mouth, urgent CT with IV contrast plus oral contrast as advised, broad-spectrum antibiotics such as piperacillin-tazobactam 4.5 g IV every 6 hours, IV PPI such as pantoprazole 40 mg, resuscitation, and immediate thoracic surgery/gastroenterology referral; consider antifungal cover with specialist advice. (Source: WSES Guidelines for Esophageal Emergencies; Tintinalli/Rosen.)"
      ]
     },
     {
@@ -15207,8 +15148,7 @@
       "CT aortogram whole aorta for extent",
       "If dissection is likely and the patient is hypertensive, reduce heart rate to <60/min and systolic BP to 100-120 mmHg before any vasodilator.",
       "Example: esmolol 500 micrograms/kg IV over 1 minute, then 50-200 micrograms/kg/min, or labetalol 10-20 mg IV repeated/titrated; add nitroprusside or another vasodilator only after beta-blockade.",
-      "Avoid beta-blockade/vasodilators and seek immediate surgery if hypotensive, ruptured or tamponade.",
-      "(Source: ACC/AHA Aortic Disease Guideline 2022.)"
+      "Avoid beta-blockade/vasodilators and seek immediate surgery if hypotensive, ruptured or tamponade. (Source: ACC/AHA Aortic Disease Guideline 2022.)"
      ]
     },
     {
@@ -15274,8 +15214,7 @@
       "CT defines fractures and visceral injury",
       "Flail chest is >=2 fractures in each of >=3 consecutive ribs with paradoxical movement, but hypoxemia is mainly from pulmonary contusion and pain/splinting.",
       "Oxygen to SpO2 94-98%, multimodal analgesia, regional block/epidural where appropriate, pulmonary hygiene and early mobilization; consider high-flow oxygen/NIV and surgical rib fixation in ventilator-dependent flail or severe displacement.",
-      "Elderly patients and >=3 rib fractures have higher pneumonia/mortality risk.",
-      "(Source: ATLS 10th edition; EAST Rib Fracture Guideline.)"
+      "Elderly patients and >=3 rib fractures have higher pneumonia/mortality risk. (Source: ATLS 10th edition; EAST Rib Fracture Guideline.)"
      ]
     },
     {
@@ -15339,8 +15278,7 @@
       "Normal cardiac silhouette, no vascular redistribution",
       "CT: dependent consolidation, ground glass",
       "Berlin ARDS requires onset within 1 week, bilateral opacities not fully explained by effusion/collapse/nodules, respiratory failure not fully explained by cardiac failure/fluid overload, and PaO2/FiO2 <=300 mmHg with PEEP/CPAP >=5 cmH2O: mild >200-300, moderate >100-200, severe <=100.",
-      "Ventilate with tidal volume about 6 mL/kg predicted body weight, plateau pressure <=30 cmH2O, SpO2 88-95%, and prone >=12 hours/day if PaO2/FiO2 <150 mmHg despite optimization.",
-      "(Source: Berlin Definition, JAMA 2012; ATS ARDS Guideline 2024.)"
+      "Ventilate with tidal volume about 6 mL/kg predicted body weight, plateau pressure <=30 cmH2O, SpO2 88-95%, and prone >=12 hours/day if PaO2/FiO2 <150 mmHg despite optimization. (Source: Berlin Definition, JAMA 2012; ATS ARDS Guideline 2024.)"
      ]
     },
     {
@@ -15469,8 +15407,7 @@
       "Supine: Rigler, falciform ligament, triangular air",
       "An erect chest film after sitting/standing about 10 minutes improves detection of subdiaphragmatic air, but CT is far more sensitive for small pneumoperitoneum.",
       "CT: tiny bubbles, site of perforation, free fluid",
-      "Nil by mouth, IV fluids, analgesia, broad-spectrum antibiotics such as piperacillin-tazobactam 4.5 g IV every 6 hours adjusted locally, and urgent surgical referral; do not delay theatre in peritonitis/septic shock for complete imaging.; resuscitation",
-      "(Source: WSES Intra-Abdominal Infection Guidelines; Tintinalli/Rosen.)"
+      "Nil by mouth, IV fluids, analgesia, broad-spectrum antibiotics such as piperacillin-tazobactam 4.5 g IV every 6 hours adjusted locally, and urgent surgical referral; do not delay theatre in peritonitis/septic shock for complete imaging. resuscitation (Source: WSES Intra-Abdominal Infection Guidelines; Tintinalli/Rosen.)"
      ]
     },
     {
@@ -15598,8 +15535,7 @@
       "Late signs: pneumatosis, portal gas, free fluid",
       "A normal lactate does not exclude mesenteric ischemia.",
       "Immediate biphasic CT angiography if suspicion is high, IV fluids, nil by mouth, broad-spectrum antibiotics, unfractionated heparin bolus/infusion unless contraindicated or immediate surgery dictates otherwise, and urgent vascular/general surgery referral.",
-      "Bowel can infarct within about 6 hours of complete arterial occlusion; pneumatosis/portal venous gas are late signs.",
-      "(Source: WSES Acute Mesenteric Ischemia Guideline; ESTES guidance.)"
+      "Bowel can infarct within about 6 hours of complete arterial occlusion; pneumatosis/portal venous gas are late signs. (Source: WSES Acute Mesenteric Ischemia Guideline; ESTES guidance.)"
      ]
     },
     {
@@ -15726,8 +15662,7 @@
       "Hydronephrosis grade, renal enlargement, stranding",
       "Alternative diagnoses on CT",
       "Stones <5 mm often pass, 5-10 mm passage is variable, and >10 mm rarely passes.",
-      "NSAID first line if safe, for example ketorolac 15-30 mg IV or diclofenac 75 mg IM/rectal per local formulary, plus antiemetic and opioid rescue; tamsulosin 0.4 mg PO daily may help selected distal ureteric stones 5-10 mm.",
-      "(Source: EAU Urolithiasis Guideline; NICE NG118.)"
+      "NSAID first line if safe, for example ketorolac 15-30 mg IV or diclofenac 75 mg IM/rectal per local formulary, plus antiemetic and opioid rescue; tamsulosin 0.4 mg PO daily may help selected distal ureteric stones 5-10 mm. (Source: EAU Urolithiasis Guideline; NICE NG118.)"
      ]
     },
     {
@@ -15790,8 +15725,7 @@
       "AAST grade, blush, pseudoaneurysm, fluid volume",
       "Kidney: perfusion, urine leak on delayed phase",
       "Bladder: intra- vs extraperitoneal leak",
-      "Massive transfusion and tranexamic acid 1 g IV within 3 hours if bleeding, angioembolization for stable blush/high-grade solid-organ injury, surgery if unstable/peritonitis, and delayed excretory-phase CT if renal collecting-system injury is possible.",
-      "(Source: ATLS 10th edition; WSES Trauma guidance.)"
+      "Massive transfusion and tranexamic acid 1 g IV within 3 hours if bleeding, angioembolization for stable blush/high-grade solid-organ injury, surgery if unstable/peritonitis, and delayed excretory-phase CT if renal collecting-system injury is possible. (Source: ATLS 10th edition; WSES Trauma guidance.)"
      ]
     },
     {
@@ -15856,8 +15790,7 @@
       "Volume, temporal location, swirl sign",
       "Associated contusion / subdural blood",
       "Neurosurgical evacuation thresholds commonly used are epidural volume >30 mL, thickness >15 mm, midline shift >5 mm, GCS <=8, focal deficit or deterioration, but temporal location and clinical course can mandate surgery below these numbers.",
-      "Head elevation 30 degrees if not hypotensive, avoid hypoxia/hypotension, reverse coagulopathy, hyperosmolar therapy for herniation, and immediate neurosurgery.",
-      "(Source: Brain Trauma Foundation Guidelines, 4th edition.)"
+      "Head elevation 30 degrees if not hypotensive, avoid hypoxia/hypotension, reverse coagulopathy, hyperosmolar therapy for herniation, and immediate neurosurgery. (Source: Brain Trauma Foundation Guidelines, 4th edition.)"
      ]
     },
     {
@@ -15986,8 +15919,7 @@
       "Intraventricular extension, hematoma, hydrocephalus",
       "CTA: aneurysm site and size",
       "Modern CT within 6 hours of thunderclap headache is highly sensitive but the pathway must follow local protocol and scanner/reporting quality; if suspicion persists, CTA and/or lumbar puncture are used, with xanthochromia most reliable after about 12 hours.",
-      "Nimodipine 60 mg PO/NG every 4 hours for 21 days after aneurysmal SAH if BP permits, systolic BP generally <160 mmHg before aneurysm securement, urgent neurosurgery/interventional referral, and no routine tranexamic acid.",
-      "(Source: AHA/ASA Aneurysmal SAH Guideline 2023.)"
+      "Nimodipine 60 mg PO/NG every 4 hours for 21 days after aneurysmal SAH if BP permits, systolic BP generally <160 mmHg before aneurysm securement, urgent neurosurgery/interventional referral, and no routine tranexamic acid. (Source: AHA/ASA Aneurysmal SAH Guideline 2023.)"
      ]
     },
     {
@@ -16113,8 +16045,7 @@
       "Cisterns: suprasellar, ambient, quadrigeminal",
       "Herniation types: subfalcine, uncal, central, tonsillar",
       "Missing herniation treatment: call neurosurgery, head up 30 degrees, hypertonic saline 3% 250 mL IV over 10-20 minutes or 23.4% 30 mL via central access per local protocol, or mannitol 0.5-1 g/kg IV if appropriate; brief hyperventilation to PaCO2 30-35 mmHg is only a bridge in imminent herniation.",
-      "Maintain cerebral perfusion and avoid hypotension/hypoxia.",
-      "(Source: Brain Trauma Foundation Guidelines, 4th edition; Neurocritical Care Society guidance.)"
+      "Maintain cerebral perfusion and avoid hypotension/hypoxia. (Source: Brain Trauma Foundation Guidelines, 4th edition; Neurocritical Care Society guidance.)"
      ]
     },
     {
@@ -16243,8 +16174,7 @@
       "Brain window: hematoma, pneumocephalus, contusion",
       "Sinus proximity on venogram if indicated",
       "Surgical elevation/repair is considered when depression exceeds skull thickness, with open/contaminated wound, dural tear, pneumocephalus, hematoma, focal deficit or cosmetic deformity, especially over a venous sinus where elevation can cause major bleeding.",
-      "Sterile cover, do not probe, tetanus update, prophylactic antibiotics for open fracture such as cefazolin 2 g IV per local protocol, neurosurgery, and seizure prophylaxis only as advised, commonly levetiracetam for 7 days in high-risk traumatic brain injury.",
-      "(Source: Brain Trauma Foundation Guidelines, 4th edition.)"
+      "Sterile cover, do not probe, tetanus update, prophylactic antibiotics for open fracture such as cefazolin 2 g IV per local protocol, neurosurgery, and seizure prophylaxis only as advised, commonly levetiracetam for 7 days in high-risk traumatic brain injury. (Source: Brain Trauma Foundation Guidelines, 4th edition.)"
      ]
     },
     {
@@ -16307,8 +16237,7 @@
       "Lateral: dorsal tilt vs normal volar tilt",
       "Check scaphoid, ulna, carpal alignment",
       "Commonly accepted closed-reduction targets are radial shortening <5 mm, radial inclination >15 degrees, dorsal tilt <10 degrees and intra-articular step <2 mm, adjusted to age/function.",
-      "Hematoma block or sedation for reduction, post-reduction neurovascular check and films, sugar-tong/backslab, elevation, and urgent hand/orthopedic referral if median-nerve symptoms, open injury or unacceptable alignment.",
-      "(Source: AAOS Distal Radius Fracture Guideline; Tintinalli/Rosen.)"
+      "Hematoma block or sedation for reduction, post-reduction neurovascular check and films, sugar-tong/backslab, elevation, and urgent hand/orthopedic referral if median-nerve symptoms, open injury or unacceptable alignment. (Source: AAOS Distal Radius Fracture Guideline; Tintinalli/Rosen.)"
      ]
     },
     {
@@ -16372,8 +16301,7 @@
       "Intra- vs extracapsular, displacement, Garden grade",
       "Hip fracture surgery should be on the day of or day after admission once medically optimized, generally within 24-48 hours.",
       "Fascia iliaca block, for example ropivacaine 0.2% up to 30 mL within weight-based maximum, regular paracetamol, cautious opioid, tranexamic acid 1 g IV peri-operatively where protocol allows, VTE prophylaxis, delirium prevention and orthogeriatrics.",
-      "MRI is preferred if X-ray is normal but the patient cannot bear weight; CT.",
-      "(Source: NICE NG124 Hip Fracture; AAOS Hip Fracture Guideline.)"
+      "MRI is preferred if X-ray is normal but the patient cannot bear weight; CT. (Source: NICE NG124 Hip Fracture; AAOS Hip Fracture Guideline.)"
      ]
     },
     {
@@ -16496,9 +16424,8 @@
      "title": "How to read it",
      "items": [
       "Direction, associated fractures, joint congruity",
-      "Knee dislocation: ankle-brachial index <0.9, pulse deficit, expanding hematoma or ischemia requires immediate vascular surgery/CTA; even with normal ABI, serial vascular examination is required because intimal injury can thrombose later, and revascularization delay beyond about 6-8 hours threatens the limb.; peroneal nerve",
-      "Ankle mortise medial clear space >4 mm or greater than the superior clear space indicates talar shift/instability.; syndesmosis",
-      "(Source: ATLS 10th edition; EAST Knee Dislocation guidance.)"
+      "Knee dislocation: ankle-brachial index <0.9, pulse deficit, expanding hematoma or ischemia requires immediate vascular surgery/CTA; even with normal ABI, serial vascular examination is required because intimal injury can thrombose later, and revascularization delay beyond about 6-8 hours threatens the limb. peroneal nerve",
+      "Ankle mortise medial clear space >4 mm or greater than the superior clear space indicates talar shift/instability. syndesmosis (Source: ATLS 10th edition; EAST Knee Dislocation guidance.)"
      ]
     },
     {
@@ -16626,8 +16553,7 @@
       "Salter-Harris I-V classification",
       "Compare contralateral side if unsure",
       "Absent pulse with a pink hand still needs urgent orthopedics and close compartment observation; a pale pulseless hand or compartment syndrome is an emergency.",
-      "Salter-Harris III/IV injuries need anatomic reduction to reduce growth-arrest risk, and inconsistent mechanism/pattern requires safeguarding assessment.",
-      "(Source: AAOS Pediatric Supracondylar Humerus Guideline; Tintinalli/Rosen.)"
+      "Salter-Harris III/IV injuries need anatomic reduction to reduce growth-arrest risk, and inconsistent mechanism/pattern requires safeguarding assessment. (Source: AAOS Pediatric Supracondylar Humerus Guideline; Tintinalli/Rosen.)"
      ]
     },
     {
@@ -16756,8 +16682,7 @@
       "Prevertebral width vs vertebral body",
       "CT: rim-enhancing collection, airway narrowing",
       "Prevertebral soft-tissue widening is concerning at >7 mm at C2 and >14 mm in children or >22 mm in adults at C6, but flexion/expiration falsely thickens tissues.",
-      "Do not instrument the throat or send an unstable airway to CT; ENT/anesthesia-controlled airway, antibiotics such as ceftriaxone 2 g IV in adults or 50 mg/kg IV in children maximum 2 g, plus local cover for retropharyngeal abscess, and drainage if organized collection/airway compromise.",
-      "(Source: Tintinalli/Rosen; Harriet Lane.)"
+      "Do not instrument the throat or send an unstable airway to CT; ENT/anesthesia-controlled airway, antibiotics such as ceftriaxone 2 g IV in adults or 50 mg/kg IV in children maximum 2 g, plus local cover for retropharyngeal abscess, and drainage if organized collection/airway compromise. (Source: Tintinalli/Rosen; Harriet Lane.)"
      ]
     },
     {
@@ -16820,8 +16745,7 @@
       "Air trapping, atelectasis, mediastinal shift",
       "CT/bronchoscopy if radiolucent and suspected",
       "Esophageal button battery is a time-critical emergency: removal ideally within 2 hours.",
-      "If the child is >12 months old, ingestion was <12 hours ago and there are no perforation symptoms, honey 10 mL every 10 minutes up to 6 doses en route may be given without delaying transport/removal; sucralfate is an in-hospital alternative per specialist advice.",
-      "(Source: NASPGHAN Button Battery Guideline; Tintinalli/Rosen.)"
+      "If the child is >12 months old, ingestion was <12 hours ago and there are no perforation symptoms, honey 10 mL every 10 minutes up to 6 doses en route may be given without delaying transport/removal; sucralfate is an in-hospital alternative per specialist advice. (Source: NASPGHAN Button Battery Guideline; Tintinalli/Rosen.)"
      ]
     },
     {
@@ -16886,8 +16810,7 @@
       "ETT tip should be 3-5 cm above the carina with the head neutral and confirmed by waveform capnography.",
       "CVC tip should be in the lower SVC/cavoatrial junction, not in the right atrium.",
       "Nasogastric tube position must be confirmed before use; aspirate pH <=5.5 supports gastric placement, otherwise X-ray by trained checker.",
-      "Trace chest-drain side holes inside the chest and pacemaker leads to right atrial appendage/right ventricular apex without fracture/displacement.",
-      "(Source: NPSA Nasogastric Tube guidance; Tintinalli/Rosen.)"
+      "Trace chest-drain side holes inside the chest and pacemaker leads to right atrial appendage/right ventricular apex without fracture/displacement. (Source: NPSA Nasogastric Tube guidance; Tintinalli/Rosen.)"
      ]
     },
     {
@@ -17207,9 +17130,9 @@
       "Activate the cath lab for primary PCI immediately; do not wait for troponin",
       "Aspirin 162-325 mg chewed plus a P2Y12 inhibitor and heparin per local PCI protocol, e.g. ticagrelor 180 mg PO and heparin 70-100 units/kg IV bolus; prasugrel 60 mg PO if eligible, or clopidogrel 600 mg PO; heparin 70-100 units/kg IV if no glycoprotein IIb/IIIa inhibitor",
       "Nitroglycerin 0.3-0.4 mg SL only if no hypotension; treat VF/pulseless VT with defibrillation and standard ACLS",
-      "If primary PCI cannot be achieved within 120 min of diagnosis, give fibrinolysis within 10 min if no contraindication (clopidogrel, not ticagrelor/prasugrel, with lytic).; for example weight-based tenecteplase 30-50 mg IV, half dose if age >=75 years",
+      "If primary PCI cannot be achieved within 120 min of diagnosis, give fibrinolysis within 10 min if no contraindication (clopidogrel, not ticagrelor/prasugrel, with lytic). for example weight-based tenecteplase 30-50 mg IV, half dose if age >=75 years",
       "Prasugrel is contraindicated after prior stroke/TIA.",
-      "Give oxygen only if SpO2 <90% (target 90-94% in ACS).; (Source: ESC Acute Coronary Syndromes Guideline 2023.)"
+      "Give oxygen only if SpO2 <90% (target 90-94% in ACS). (Source: ESC Acute Coronary Syndromes Guideline 2023.)"
      ]
     },
     {
@@ -17310,8 +17233,7 @@
      "items": [
       "ST elevation at least 1 mm in at least 2 contiguous lateral leads among I, aVL, V5 and V6",
       "Reciprocal ST depression in III and aVF supports a true occlusion",
-      "Posterior leads V7-V9 and serial ECGs help when the standard 12 leads are borderline",
-      "(Source: ESC Acute Coronary Syndromes Guideline 2023; Fourth Universal Definition of MI.)"
+      "Posterior leads V7-V9 and serial ECGs help when the standard 12 leads are borderline (Source: ESC Acute Coronary Syndromes Guideline 2023; Fourth Universal Definition of MI.)"
      ]
     },
     {
@@ -17538,8 +17460,7 @@
      "items": [
       "Type A: biphasic T waves in V2-V3; Type B: deep symmetric T-wave inversion in V2-V3, sometimes extending to V1 and V4-V6",
       "Preserved R-wave progression, no pathologic Q waves and no significant ST elevation (under 1 mm)",
-      "History of recent angina, currently pain-free, with normal or minimally raised troponin",
-      "(Source: ESC ACS Guideline 2023; Tintinalli/Rosen.)"
+      "History of recent angina, currently pain-free, with normal or minimally raised troponin (Source: ESC ACS Guideline 2023; Tintinalli/Rosen.)"
      ]
     },
     {
@@ -17592,8 +17513,7 @@
      "items": [
       "Upsloping ST depression greater than 1 mm at the J point in precordial leads V1-V6",
       "Tall, prominent, symmetric T waves in the same leads",
-      "ST elevation 1-2 mm in aVR is common; QRS is usually not widened",
-      "(Source: ESC ACS Guideline 2023.)"
+      "ST elevation 1-2 mm in aVR is common; QRS is usually not widened (Source: ESC ACS Guideline 2023.)"
      ]
     },
     {
@@ -17703,8 +17623,7 @@
      "items": [
       "LBBB: QRS at least 120 ms, broad monophasic R in I/aVL/V5-V6, absent septal q waves, discordant ST-T",
       "Modified Sgarbossa: concordant ST elevation at least 1 mm in any lead, or concordant ST depression at least 1 mm in V1-V3",
-      "Or discordant ST elevation at least 25 percent of the preceding S-wave depth (ST/S ratio at most -0.25)",
-      "(Source: ESC ACS Guideline 2023; Smith et al. modified Sgarbossa criteria.)"
+      "Or discordant ST elevation at least 25 percent of the preceding S-wave depth (ST/S ratio at most -0.25) (Source: ESC ACS Guideline 2023; Smith et al. modified Sgarbossa criteria.)"
      ]
     },
     {
@@ -17763,8 +17682,7 @@
       "Secondary ST depression/T inversion in V1-V3 is expected; concordant ST elevation there is abnormal",
       "New RBBB with ischemic symptoms is high risk but is not by itself a STEMI equivalent; look for concordant ST elevation, Sgarbossa-type changes, instability or refractory pain for immediate reperfusion.",
       "Complete RBBB is QRS >=120 ms, incomplete RBBB 100-119 ms.",
-      "Treat PE, hyperkalemia or sodium-channel toxicity if those are the cause.",
-      "(Source: ESC ACS Guideline 2023; AHA ECG standardization.)"
+      "Treat PE, hyperkalemia or sodium-channel toxicity if those are the cause. (Source: ESC ACS Guideline 2023; AHA ECG standardization.)"
      ]
     },
     {
@@ -17980,8 +17898,7 @@
       "Concave ST elevation with J-point elevation at least 1 mm, notching or slurring, most marked in V2-V5",
       "Tall upright T waves, no reciprocal ST depression, no pathologic Q waves",
       "Typically a young athletic man; pattern is stable over serial ECGs",
-      "Early repolarization syndrome risk pattern is J-point elevation >=1 mm in at least 2 contiguous inferior and/or lateral leads, especially with horizontal/descending ST segment, syncope or family sudden death; that needs cardiology assessment rather than simple reassurance.",
-      "(Source: AHA/ACC/HRS Ventricular Arrhythmias Guideline; ESC Ventricular Arrhythmias Guideline 2022.)"
+      "Early repolarization syndrome risk pattern is J-point elevation >=1 mm in at least 2 contiguous inferior and/or lateral leads, especially with horizontal/descending ST segment, syncope or family sudden death; that needs cardiology assessment rather than simple reassurance. (Source: AHA/ACC/HRS Ventricular Arrhythmias Guideline; ESC Ventricular Arrhythmias Guideline 2022.)"
      ]
     },
     {
@@ -18034,8 +17951,7 @@
      "items": [
       "Sokolow-Lyon: S in V1 plus R in V5 or V6 at least 35 mm; Cornell: R in aVL plus S in V3 over 28 mm in men, over 20 mm in women; R wave in aVL >=11 mm as an LVH voltage criterion; Cornell product >2440 mm.ms",
       "Strain: downsloping ST depression with asymmetric T-wave inversion in I, aVL, V5-V6, opposite the main QRS direction",
-      "Left axis deviation, left atrial enlargement and QRS widening up to 110 ms may accompany it",
-      "(Source: AHA ECG Standardization; ESC Hypertension/Valvular guidance.)"
+      "Left axis deviation, left atrial enlargement and QRS widening up to 110 ms may accompany it (Source: AHA ECG Standardization; ESC Hypertension/Valvular guidance.)"
      ]
     },
     {
@@ -18090,8 +18006,7 @@
       "Apical HCM: giant T-wave inversion at least 10 mm in V3-V5 with high QRS voltage",
       "HCM imaging diagnosis is maximal wall thickness >=15 mm, or >=13 mm with family history/genetic disease; Left atrial enlargement, conduction disease and pre-excitation may coexist; diagnosis is confirmed by echo/CMR.",
       "Left-ventricular outflow gradient >=30 mmHg is obstruction and >=50 mmHg is the usual threshold for septal-reduction consideration if symptomatic despite therapy.",
-      "AF in HCM generally requires anticoagulation irrespective of CHA2DS2-VASc score.",
-      "(Source: ESC Cardiomyopathies Guideline 2023.)"
+      "AF in HCM generally requires anticoagulation irrespective of CHA2DS2-VASc score. (Source: ESC Cardiomyopathies Guideline 2023.)"
      ]
     },
     {
@@ -18201,8 +18116,7 @@
       "Echo: pericardial effusion with right atrial/ventricular diastolic collapse and plethoric IVC",
       "Pulsus paradoxus is an inspiratory systolic BP fall >10 mmHg.",
       "Fluids are only a bridge, commonly 250-500 mL, and can worsen tamponade if overused; definitive treatment is urgent pericardiocentesis or surgical drainage.",
-      "Avoid positive-pressure ventilation if possible before drainage, and avoid nitrates, diuretics and beta-blockers.",
-      "(Source: ESC Pericardial Diseases Guideline 2015; Tintinalli/Rosen.)"
+      "Avoid positive-pressure ventilation if possible before drainage, and avoid nitrates, diuretics and beta-blockers. (Source: ESC Pericardial Diseases Guideline 2015; Tintinalli/Rosen.)"
      ]
     },
     {
@@ -18256,7 +18170,7 @@
       "Sinus tachycardia is the commonest finding; new RBBB, right axis deviation and P pulmonale may occur",
       "S1Q3T3 pattern and T-wave inversion in V1-V4 and/or III/aVF indicate RV strain",
       "Diagnosis by CT pulmonary angiography, or V/Q and leg ultrasound/echo when CT is not possible; D-dimer only in low/intermediate probability",
-      "RV/LV ratio >0.9-1.0 on CT/echo marks RV dysfunction.; (Source: ESC Pulmonary Embolism Guideline 2019.)"
+      "RV/LV ratio >0.9-1.0 on CT/echo marks RV dysfunction. (Source: ESC Pulmonary Embolism Guideline 2019.)"
      ]
     },
     {
@@ -18308,7 +18222,7 @@
     {
      "title": "Diagnosis is based on",
      "items": [
-      "RV hypertrophy criteria include right axis deviation >+110 degrees, R in V1 >=7 mm or R/S ratio >1 in V1, deep S in V5-V6 and P pulmonale >2.5 mm in lead II.; right axis deviation itself is over +90 degrees; ST depression/T inversion in V1-V4 and inferior leads",
+      "RV hypertrophy criteria include right axis deviation >+110 degrees, R in V1 >=7 mm or R/S ratio >1 in V1, deep S in V5-V6 and P pulmonale >2.5 mm in lead II. right axis deviation itself is over +90 degrees; ST depression/T inversion in V1-V4 and inferior leads",
       "RBBB or incomplete RBBB may accompany RV hypertrophy; echo estimates pulmonary pressures and RV function (Source: AHA ECG Standardization; ESC Pulmonary Hypertension Guideline 2022.)"
      ]
     },
@@ -18420,8 +18334,7 @@
       "ST depression, flattened or inverted T waves and prominent U waves, best seen in V2-V4",
       "Apparent QU prolongation; the true QT may be normal once the U wave is separated",
       "Ectopy, AF, VT or torsades may occur; confirm serum potassium and magnesium",
-      "Severe hypokalemia is <2.5 mmol/L or any level with arrhythmia/ECG changes.",
-      "(Source: Tintinalli/Rosen; ESC Ventricular Arrhythmias Guideline 2022.)"
+      "Severe hypokalemia is <2.5 mmol/L or any level with arrhythmia/ECG changes. (Source: Tintinalli/Rosen; ESC Ventricular Arrhythmias Guideline 2022.)"
      ]
     },
     {
@@ -18475,8 +18388,7 @@
       "Shortened ST segment and QTc, often under 350 ms in severe cases",
       "Osborn-like J waves, flattened T waves, PR prolongation or AV block may occur at high levels",
       "Confirm corrected/ionized calcium, PTH, vitamin D, renal function and medication review",
-      "Severity by corrected calcium is mild <12 mg/dL, moderate 12-14 mg/dL and severe >14 mg/dL, with symptoms and ionized calcium deciding urgency.",
-      "(Source: Endocrine Society/Tintinalli hypercalcemia guidance.)"
+      "Severity by corrected calcium is mild <12 mg/dL, moderate 12-14 mg/dL and severe >14 mg/dL, with symptoms and ionized calcium deciding urgency. (Source: Endocrine Society/Tintinalli hypercalcemia guidance.)"
      ]
     },
     {
@@ -18530,8 +18442,7 @@
       "Prolonged ST segment with long QTc (over 450 ms in men, over 470 ms in women) and usually normal T-wave width",
       "Flattened/inverted T waves may occur; confirm ionized calcium, magnesium, phosphate and PTH",
       "Chvostek/Trousseau signs support but do not confirm the diagnosis",
-      "Use ionized calcium when albumin/acid-base status is abnormal.",
-      "(Source: Tintinalli/Rosen; endocrine guidance.)"
+      "Use ionized calcium when albumin/acid-base status is abnormal. (Source: Tintinalli/Rosen; endocrine guidance.)"
      ]
     },
     {
@@ -18641,8 +18552,7 @@
       "Prolonged QTc over 470 ms with prominent U waves; bradycardia and hypertension (Cushing response) may coexist",
       "Confirm with urgent CT head and neurology/neurosurgery input; check potassium, magnesium and calcium",
       "Correct potassium to >4.0 mmol/L and magnesium to >2 mg/dL, stop QT-prolonging drugs, and give magnesium sulfate 2 g IV over 10-15 minutes for torsades.",
-      "Urgent head CT and neurosurgical/neurology input come before cath-lab activation when coma, hypertension, bradycardia or focal neurology suggests intracranial catastrophe, even if troponin is raised.",
-      "(Source: Tintinalli/Rosen; AHA/ASA SAH and ICH guidelines.)"
+      "Urgent head CT and neurosurgical/neurology input come before cath-lab activation when coma, hypertension, bradycardia or focal neurology suggests intracranial catastrophe, even if troponin is raised. (Source: Tintinalli/Rosen; AHA/ASA SAH and ICH guidelines.)"
      ]
     },
     {
@@ -18859,8 +18769,7 @@
       "Sinus tachycardia: rate over 100, normal P axis (upright I, II, aVF), gradual warm-up/cool-down, P before each QRS",
       "Atrial tachycardia: ectopic P morphology, often long RP interval, may have AV block without terminating",
       "Compare P morphology with an old ECG and use vagal maneuvers/adenosine response diagnostically",
-      "Multifocal atrial tachycardia has at least 3 P-wave morphologies and is treated by correcting hypoxia, potassium >4.0 mmol/L and magnesium >2 mg/dL; rate control with verapamil/diltiazem or beta-blocker only if BP and heart-failure status permit.",
-      "(Source: ACC/AHA/HRS SVT Guideline; Tintinalli/Rosen.)"
+      "Multifocal atrial tachycardia has at least 3 P-wave morphologies and is treated by correcting hypoxia, potassium >4.0 mmol/L and magnesium >2 mg/dL; rate control with verapamil/diltiazem or beta-blocker only if BP and heart-failure status permit. (Source: ACC/AHA/HRS SVT Guideline; Tintinalli/Rosen.)"
      ]
     },
     {
@@ -18913,8 +18822,7 @@
      "items": [
       "Irregularly irregular ventricular rhythm with no discrete P waves and fibrillatory baseline",
       "QRS usually narrow unless aberrancy, bundle branch block or pre-excitation; rate often 110-170",
-      "Assess duration, anticoagulation status, CHA2DS2-VA score (ESC 2024), thyroid function, electrolytes and echo",
-      "(Source: ESC Atrial Fibrillation Guideline 2024; AHA ACLS Tachycardia Algorithm.)"
+      "Assess duration, anticoagulation status, CHA2DS2-VA score (ESC 2024), thyroid function, electrolytes and echo (Source: ESC Atrial Fibrillation Guideline 2024; AHA ACLS Tachycardia Algorithm.)"
      ]
     },
     {
@@ -18967,8 +18875,7 @@
      "items": [
       "Atrial rate about 300 per minute with sawtooth flutter waves best seen in II, III, aVF and V1, no isoelectric baseline",
       "Ventricular rate often 150 with 2:1 conduction; variable block gives irregular response",
-      "Adenosine or vagal maneuvers increase block and unmask flutter waves without terminating typical flutter",
-      "(Source: ESC Atrial Fibrillation Guideline 2024; ACC/AHA/HRS SVT Guideline.)"
+      "Adenosine or vagal maneuvers increase block and unmask flutter waves without terminating typical flutter (Source: ESC Atrial Fibrillation Guideline 2024; ACC/AHA/HRS SVT Guideline.)"
      ]
     },
     {
@@ -19078,8 +18985,7 @@
       "Shortest pre-excited RR interval <=250 ms marks high risk.",
       "Stable pre-excited AF treatment is procainamide 10-15 mg/kg IV over 30-60 minutes with BP/QRS monitoring, or ibutilide 1 mg IV over 10 minutes, repeatable once, 0.01 mg/kg if <60 kg, where available and QT permits.",
       "Avoid adenosine, beta-blockers, verapamil/diltiazem and digoxin; amiodarone is not first line.",
-      "Unstable patients need immediate cardioversion/defibrillation.",
-      "(Source: ESC Supraventricular Tachycardia Guideline 2019; ACC/AHA/HRS SVT Guideline.)"
+      "Unstable patients need immediate cardioversion/defibrillation. (Source: ESC Supraventricular Tachycardia Guideline 2019; ACC/AHA/HRS SVT Guideline.)"
      ]
     },
     {
@@ -19294,8 +19200,7 @@
      "items": [
       "QTc at most 330 ms is diagnostic in the right context; 330-360 ms with symptoms, family history or pathogenic variant supports it",
       "Tall, narrow, peaked T waves with a very short or absent ST segment",
-      "Confirm measurement manually at normal heart rates and repeat after correcting electrolytes; before labeling congenital disease",
-      "(Source: ESC Ventricular Arrhythmias Guideline 2022.)"
+      "Confirm measurement manually at normal heart rates and repeat after correcting electrolytes; before labeling congenital disease (Source: ESC Ventricular Arrhythmias Guideline 2022.)"
      ]
     },
     {
@@ -19348,8 +19253,7 @@
      "items": [
       "PAC: early abnormal P wave with narrow QRS, aberrancy, or blocked non-conducted P wave deforming the T wave",
       "PVC: early wide QRS over 120 ms without preceding P wave, discordant ST-T and usually a full compensatory pause",
-      "Quantify burden with Holter/patch monitoring and assess LV function with echo when frequent",
-      "(Source: ESC Ventricular Arrhythmias Guideline 2022.)"
+      "Quantify burden with Holter/patch monitoring and assess LV function with echo when frequent (Source: ESC Ventricular Arrhythmias Guideline 2022.)"
      ]
     },
     {
@@ -19402,8 +19306,7 @@
      "items": [
       "VT clues: AV dissociation, capture/fusion beats, extreme axis, precordial concordance, QRS over 140 ms (RBBB-like) or over 160 ms (LBBB-like)",
       "aVR algorithm: initial R wave, initial r/q over 40 ms, notched downstroke, or vi/vt ratio at most 1 favour VT",
-      "Monomorphic VT is regular and uniform; polymorphic VT varies beat to beat; fascicular VT is relatively narrow (100-140 ms) with RBBB and axis deviation in a young patient",
-      "(Source: AHA ACLS Tachycardia Algorithm; ESC Ventricular Arrhythmias Guideline 2022.)"
+      "Monomorphic VT is regular and uniform; polymorphic VT varies beat to beat; fascicular VT is relatively narrow (100-140 ms) with RBBB and axis deviation in a young patient (Source: AHA ACLS Tachycardia Algorithm; ESC Ventricular Arrhythmias Guideline 2022.)"
      ]
     },
     {
@@ -19512,8 +19415,7 @@
       "First-degree AV block is PR >200 ms with every P conducted; constant.",
       "PR >300 ms can cause pacemaker-syndrome-like symptoms from loss of AV synchrony.",
       "Isolated asymptomatic first-degree block needs no pacing; monitor/refer if syncope, bifascicular block, wide QRS, acute MI, Lyme disease, hyperkalemia or progression.",
-      "Review AV-nodal blockers.",
-      "(Source: ACC/AHA/HRS Bradycardia Guideline 2018; ESC Pacing Guideline 2021.)"
+      "Review AV-nodal blockers. (Source: ACC/AHA/HRS Bradycardia Guideline 2018; ESC Pacing Guideline 2021.)"
      ]
     },
     {
@@ -19727,8 +19629,7 @@
      "items": [
       "Complete AV dissociation: regular PP and regular RR intervals with no relationship, atrial rate faster than ventricular rate",
       "Narrow escape 40-60 per minute suggests junctional origin; wide escape 20-40 suggests ventricular/infranodal origin",
-      "Capture beats exclude complete block; if ventricular rate exceeds atrial rate, consider accelerated junctional/ventricular rhythm instead",
-      "(Source: AHA ACLS Bradycardia Algorithm 2020; ESC Pacing Guideline 2021.)"
+      "Capture beats exclude complete block; if ventricular rate exceeds atrial rate, consider accelerated junctional/ventricular rhythm instead (Source: AHA ACLS Bradycardia Algorithm 2020; ESC Pacing Guideline 2021.)"
      ]
     },
     {
@@ -19781,8 +19682,7 @@
      "items": [
       "Junctional escape: narrow QRS 40-60 per minute, absent/inverted/retrograde P waves, AV dissociation or inverted P after QRS",
       "Accelerated junctional rhythm 60-100; junctional tachycardia over 100",
-      "Idioventricular rhythm: wide QRS 20-40 escape, accelerated idioventricular rhythm 50-100 with gradual onset, often after MI reperfusion",
-      "(Source: AHA ACLS Bradycardia Algorithm 2020; Tintinalli/Rosen.)"
+      "Idioventricular rhythm: wide QRS 20-40 escape, accelerated idioventricular rhythm 50-100 with gradual onset, often after MI reperfusion (Source: AHA ACLS Bradycardia Algorithm 2020; Tintinalli/Rosen.)"
      ]
     },
     {
@@ -19837,8 +19737,7 @@
       "Failure to sense: spikes march through intrinsic beats inappropriately; oversensing: inhibition by T waves, myopotentials or EMI causing pauses",
       "Pacemaker-mediated tachycardia: rapid regular pacing at the upper tracking rate in dual-chamber devices; device interrogation is still urgent",
       "Add runaway pacemaker: generator/component or battery end-of-life malfunction causing rapid pacing spikes, often about 150-200/min or faster, with captured wide-complex tachycardia alternating with non-captured spikes, refractory to antiarrhythmics/cardioversion while the device keeps firing and able to precipitate VF; pacing at very high rate (>180-200/min) from generator failure.",
-      "Apply a magnet over the generator immediately, call cardiology/device team and resuscitation help, defibrillate VF/pulseless VT with pads away from the generator, and if magnet/reprogramming fails arrange emergent generator replacement/removal or lead transection by specialists with temporary pacing backup if pacing-dependent; magnet may not control it; treat as unstable tachycardia with expert input.",
-      "(Source: BMJ Case Reports runaway pacemaker review; J Emerg Med runaway pacemaker review; ESC Pacing Guideline 2021.)"
+      "Apply a magnet over the generator immediately, call cardiology/device team and resuscitation help, defibrillate VF/pulseless VT with pads away from the generator, and if magnet/reprogramming fails arrange emergent generator replacement/removal or lead transection by specialists with temporary pacing backup if pacing-dependent; magnet may not control it; treat as unstable tachycardia with expert input. (Source: BMJ Case Reports runaway pacemaker review; J Emerg Med runaway pacemaker review; ESC Pacing Guideline 2021.)"
      ]
     },
     {
@@ -19891,8 +19790,7 @@
      "items": [
       "Arm lead reversal: inverted P/QRS/T in lead I, positive aVR, swapped II/III and aVR/aVL, but normal precordial R-wave progression",
       "Dextrocardia: inverted lead I, positive aVR, right axis deviation and reversed R-wave progression with dominant S waves across V1-V6",
-      "Confirm dextrocardia with right-sided precordial leads V3R-V6R and imaging/clinical examination",
-      "(Source: AHA ECG Standardization; Tintinalli/Rosen.)"
+      "Confirm dextrocardia with right-sided precordial leads V3R-V6R and imaging/clinical examination (Source: AHA ECG Standardization; Tintinalli/Rosen.)"
      ]
     },
     {
@@ -21337,5 +21235,13 @@
    "iconBackground": "#242DD4BF",
    "timers": []
   }
- ]
+ ],
+ "remoteConfig": {
+  "subscriptionServerUrl": "",
+  "contentUpdateUrl": "https://raw.githubusercontent.com/elbzar/resus-ed-content/main/content.json",
+  "imagesBaseUrl": "https://raw.githubusercontent.com/elbzar/resus-ed-content/main/",
+  "appUpdateUrl": "",
+  "appLatestVersionCode": 11300,
+  "appLatestVersionName": "1.13.0"
+ }
 }
